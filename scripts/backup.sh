@@ -21,7 +21,7 @@ echo "━━━ LingoDaily backup $TS ━━━"
 echo "[1/3] local tarball"
 mkdir -p "$BACKUP_DIR"
 if tar --exclude="Chinese/build" --exclude="Chinese/.dart_tool" \
-       --exclude="Chinese/data/raw" --exclude="Chinese/android/.gradle" \
+       --exclude="Chinese/data/raw" --exclude="Chinese/.venv" --exclude="Chinese/android/.gradle" \
        --exclude="Chinese/android/build" --exclude="Chinese/android/app/build" \
        -czf "$BACKUP_DIR/chinese_$TS.tar.gz" -C /mnt/storage/projects Chinese; then
   echo "  ok  chinese_$TS.tar.gz ($(du -h "$BACKUP_DIR/chinese_$TS.tar.gz" | cut -f1))"
@@ -51,7 +51,7 @@ fi
 echo "[3/3] Google Drive"
 if rclone sync "$PROJECT_DIR" "gdrive:" --drive-root-folder-id "$GDRIVE_FOLDER_ID" \
      --exclude "build/**" --exclude ".dart_tool/**" --exclude ".git/**" \
-     --exclude "data/raw/**" --exclude "android/.gradle/**" --exclude "android/build/**" \
+     --exclude "data/raw/**" --exclude ".venv/**" --exclude "android/.gradle/**" --exclude "android/build/**" \
      --exclude "android/app/build/**" --exclude ".secrets/**" --exclude "android/key.properties" \
      --exclude "*.keystore" --exclude "*.jks" --exclude "releases/**" \
      --exclude "lib/l10n/app_localizations*.dart" 2>&1 | tail -3; then
