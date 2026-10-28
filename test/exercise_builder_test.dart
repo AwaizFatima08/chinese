@@ -231,6 +231,26 @@ void koreanTests() {
       expect(romanizeHangul('설날'), 'seollal');
     });
 
+    test('no question offers two options that mean the same thing', () {
+      String key(String m) => m
+          .toLowerCase()
+          .replaceAll(RegExp(r'\([^)]*\)'), '')
+          .replaceAll(RegExp(r'\s+'), ' ')
+          .trim();
+      final thanks = content.allWords.firstWhere((w) => w.lemma == '감사합니다');
+      for (var seed = 0; seed < 40; seed++) {
+        final steps = builder.forReview([thanks.id], seed: seed);
+        for (final c in steps.whereType<ChoiceExercise>()) {
+          if (c.kind == ChoiceKind.meaningWord ||
+              c.kind == ChoiceKind.listenWord) {
+            continue;
+          }
+          final keys = c.options.map(key).toList();
+          expect(keys.toSet().length, keys.length, reason: '${c.options}');
+        }
+      }
+    });
+
     test('speech is judged by jamo with the dictionary form accepted', () {
       final tools = KoreanTools();
       final word = content.allWords.firstWhere((w) => w.lemma == '먹다');
