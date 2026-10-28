@@ -304,7 +304,8 @@ class KoreanTools implements LanguageTools {
   List<String> segment(String text) {
     final tiles = <String>[];
     for (final raw in text.split(RegExp(r'\s+'))) {
-      final t = raw.replaceAll(_edge, '');
+      // Quotes inside a token (무소유’라는) are dropped so a tile is just the word.
+      final t = raw.replaceAll(RegExp('[“”‘’"\']'), '').replaceAll(_edge, '');
       if (t.isNotEmpty) tiles.add(t);
     }
     return tiles;

@@ -24,6 +24,7 @@ from __future__ import annotations
 import bz2
 import glob
 import json
+import math
 import os
 import re
 import sys
@@ -90,6 +91,68 @@ def zipf(word: str, pos: str) -> float:
     if pos in ("verb", "adjective") and word.endswith("다") and len(word) > 2:
         z = max(z, zipf_frequency(word[:-1], "ko"))
     return z or 1.0
+
+
+LEMMA_COUNTS = os.path.join(RAW, "lemma_counts.json")
+
+
+def lemma_counts(rows: list[dict]) -> dict[str, int]:
+    """How often each word is used, counted by the MeCab Korean tagger over the dictionary's example
+    sentences and Tatoeba (~150k sentences). Keys are "form|N/V/A/M" (noun, verb stem, adjective stem,
+    adverb) and "form|XV" (a noun followed by the verb-maker 하/되). Cached in data/raw/ko."""
+    if os.path.exists(LEMMA_COUNTS):
+        with open(LEMMA_COUNTS, encoding="utf-8") as f:
+            return json.load(f)
+    import MeCab
+    import mecab_ko_dic
+    tagger = MeCab.Tagger(getattr(mecab_ko_dic, "MECAB_ARGS", ""))
+    sentences = [ex for r in rows for ex in r["dict_examples"]]
+    with bz2.open(os.path.join(RAW, "kor_sentences.tsv.bz2"), "rt", encoding="utf-8") as f:
+        for line in f:
+            parts = line.rstrip("\n").split("\t")
+            if len(parts) >= 3:
+                sentences.append(parts[2])
+    cnt: dict[str, int] = defaultdict(int)
+    for sentence in sentences:
+        node = tagger.parseToNode(sentence)
+        prev = None
+        while node:
+            tag = node.feature.split(",")[0]
+            surf = node.surface
+            if surf:
+                if tag == "NNG":  # common nouns only: names (지수) are not vocabulary
+                    cnt[f"{surf}|N"] += 1
+                elif tag == "VV":
+                    cnt[f"{surf}|V"] += 1
+                elif tag == "VA":
+                    cnt[f"{surf}|A"] += 1
+                elif tag == "MAG":
+                    cnt[f"{surf}|M"] += 1
+                elif tag.startswith("XSV") and prev:
+                    cnt[f"{prev}|XV"] += 1
+                prev = surf if tag == "NNG" else (prev if tag.startswith("XSV") else None)
+            node = node.next
+    with open(LEMMA_COUNTS, "w", encoding="utf-8") as f:
+        json.dump(cnt, f, ensure_ascii=False)
+    log(f"lemma counts: {len(cnt)} forms from {len(sentences)} sentences")
+    return cnt
+
+
+def usage(r: dict, counts: dict[str, int]) -> int:
+    """Corpus count of a headword's own use (not the use of a look-alike string)."""
+    lem, pos = r["lemma"], r["pos"]
+    g = counts.get
+    if pos == "noun":
+        return g(f"{lem}|N", 0)
+    if pos in ("verb", "adjective"):
+        if lem.endswith(("하다", "되다")) and len(lem) > 2:
+            base = lem[:-2]
+            n = g(f"{base}|XV", 0)
+            return n // 2 if lem.endswith("되다") else n  # passives are less useful than the active verb
+        return g(f"{lem[:-1]}|{'V' if pos == 'verb' else 'A'}", 0)
+    if pos == "adverb":
+        return g(f"{lem}|M", 0)
+    return 0
 
 
 def split_meanings(text: str) -> list[str]:
@@ -229,12 +292,13 @@ def load_translations() -> dict[str, str]:
         return json.load(f)
 
 
-def dict_candidates(w: dict) -> list[str]:
-    """Dictionary example sentences for [w] that suit its level, shortest first."""
+def dict_candidates(w: dict, extra: int = 0) -> list[str]:
+    """Dictionary example sentences for [w] that suit its level, shortest first. [extra] widens the
+    length limit for basic words whose dictionary examples are all long (동생, 몸, 마을)."""
     out = []
     for ex in w["_dict_examples"]:
         toks = tokens(ex)
-        if not (3 <= len(toks) <= DICT_SENTENCE_MAX[w["lvl"]]) or len(ex) > 70:
+        if not (3 <= len(toks) <= DICT_SENTENCE_MAX[w["lvl"]] + extra) or len(ex) > 70 + 6 * extra:
             continue
         if re.search(r"[A-Za-z0-9]", ex) or KO_BLOCK.search(ex) or NAMES.search(ex):
             continue
@@ -431,8 +495,10 @@ def main() -> None:
     by_lemma = {r["lemma"]: r for r in rows}
     core = load_core()
 
+    counts = lemma_counts(rows)
     for r in rows:
-        r["z"] = zipf(r["lemma"], r["pos"])
+        # Corpus use first; the old wordfreq score only breaks ties (and ranks words the corpus never saw).
+        r["z"] = math.log10(1 + usage(r, counts)) + 0.05 * zipf(r["lemma"], r["pos"])
 
     seen: set[str] = set()
     picked: dict[int, list[dict]] = {n: [] for n in range(1, 7)}
@@ -559,6 +625,8 @@ def main() -> None:
         if chosen[w["id"]]:
             continue
         cands = dict_candidates(w)
+        if not cands:
+            cands = dict_candidates(w, extra=4)  # a longer sentence beats none
         done = [c for c in cands if c in translations]
         if done:
             ko = done[0]

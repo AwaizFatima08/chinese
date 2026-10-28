@@ -259,3 +259,10 @@
 -중심하다
 -중심되다
 -어떠하다
+-지수
+-대다
+작품|work; piece of art|
+상대|opponent; the other party|
+국가|country; state|
+지지|support; approval|
+이루다|achieve; form|
