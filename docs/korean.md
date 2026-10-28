@@ -49,3 +49,14 @@ A word is linked to a sentence only if a token in it is a real form of the word 
 
 ## Automated tests added
 `test/korean_flow_test.dart`: word-order tiles rebuild every Korean sentence, one-syllable words are not linked to unrelated sentences, every sentence has a translation and romanization, ten full lessons (stars, words, time), typing Hangul (right, wrong, Skip, no German letter keys). Question builder test: no two options mean the same.
+
+## Device test results
+**Oppo CPH2743, Android 16, 7.5 GB, font 1.15, density 540, Google TTS + Gboard (2026-10-28/29, debug build, bot-driven plus manual):**
+- Onboarding, TOPIK 1 path (147 lessons), lesson 1 played to "Lesson complete": passed. Recall questions answered from the pack key all marked right.
+- Korean TTS speaks (Google voice); the onboarding page says "teacher voice is ready".
+- Speech: Google recognizer starts with ko-KR; the offline Korean pack is not installed, so it needs the internet. "I did not hear anything" path works. **A real voice has not been tried.**
+- Typing step shown with the Korean-keyboard hint and Skip. **Typing real Hangul on a device not tried** (adb cannot type Hangul); covered by widget tests.
+- Grammar lesson (은/는) at 1.5× text: explanation, shadow examples, multiple choice and word-order (Hangul tiles with romanization) all work; the Check button needs a scroll at 1.5× text with zoomed display (same layout as other languages).
+- Language switch Korean → German → Korean keeps each language's progress; app restart keeps progress; Speak English tab opens; About lists the Korean credits and the licence dialog shows the Korean licence.
+- Found and fixed: duplicate-meaning options ("thank you" / "thank you (formal)"), yes (네) linked to a "you" sentence, one-syllable verbs linked to unrelated sentences, Progress screen showing "Characters written" for a language without handwriting (now "Lessons done").
+- Not yet run: S9 tablet, Samsung A12 (1.3× font, 339 dp), a real spoken answer, real Hangul typing.

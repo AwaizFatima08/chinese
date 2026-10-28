@@ -194,6 +194,8 @@ def token_has(token: str, lemma: str, pos: str) -> bool:
         return False
     if token == lemma:
         return True
+    if pos in ("interjection", "adverb", "determiner", "particle"):
+        return False  # these never take particles (네 "yes" is not the 네가 of "you")
     if not token.startswith(lemma):
         return False
     rest = token[len(lemma):]
@@ -455,6 +457,8 @@ def main() -> None:
                 continue
             r = {"lemma": c["lemma"], "pos": "phrase", "lvl": 1, "m": c["m"], "pron": c["lemma"],
                  "origin": "", "z": 9.0, "dict_examples": []}
+        if c["lemma"] in ("네", "아니요"):
+            r = {**r, "pos": "interjection"}  # the dictionary lists 네 first as the pronoun "you"
         make(r, 1, core_note=c["note"], core_m=c["m"] or None, core_order=c["order"])
     # One-syllable words outside the core list are mostly homonym traps (이 tooth, 시 city):
     # keep only the clearly useful ones.

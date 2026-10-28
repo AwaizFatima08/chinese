@@ -137,7 +137,7 @@ S = [
  ("progTotalTime", "Time studied", {}),
  ("progTimeValue", "{h}h {m}m", {"h": "int", "m": "int"}),
  ("progWordsLearned", "Words learned", {}), ("progWordsMastered", "Mastered", {}),
- ("progCharsWritten", "Characters written", {}),
+ ("progCharsWritten", "Characters written", {}), ("progLessonsDone", "Lessons done", {}),
  ("progWeek", "This week", {}),
  ("progLevels", "Levels", {}),
  ("progBrowse", "Browse all words", {}),
