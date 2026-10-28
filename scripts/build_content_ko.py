@@ -105,12 +105,13 @@ def syl(ini: int, med: int, fin: int) -> str:
     return chr(0xAC00 + ini * 588 + med * 28 + fin)
 
 
-def stems(lemma: str, pos: str) -> list[str]:
+def stems(lemma: str, pos: str, weak: bool = False) -> list[str]:
     """Prefixes a sentence token may start with when it contains [lemma]."""
     if pos not in ("verb", "adjective") or not lemma.endswith("다") or len(lemma) < 2:
         return [lemma]
     stem = lemma[:-1]
     out = [stem]
+    weak_out: list[str] = []
     if stem.endswith("하"):
         out += [stem[:-1] + "해", stem[:-1] + "했", stem[:-1] + "합"]
     last = decompose(stem[-1])
@@ -120,37 +121,77 @@ def stems(lemma: str, pos: str) -> list[str]:
         if fin == 0:
             # 가다 → 가요/갔다, 오다 → 와요, 쓰다 → 써요, 주다 → 줘요, 되다 → 돼요, 하다 handled above
             out.append(base + syl(ini, med, 20))  # +ㅆ past
+            contracted = []
             if med == 18:  # ㅡ drop: 쓰 → 써/썼, 크 → 커
-                out += [base + syl(ini, 4, 0), base + syl(ini, 0, 0)]
+                contracted += [syl(ini, 4, 0), syl(ini, 0, 0)]
             if med == 8:  # 오 → 와
-                out.append(base + syl(ini, 9, 0))
+                contracted.append(syl(ini, 9, 0))
             if med == 13:  # 우 → 워
-                out.append(base + syl(ini, 14, 0))
+                contracted.append(syl(ini, 14, 0))
             if med == 20 and ini != 11:  # 이 → 여 (기다리다 → 기다려)
-                out.append(base + syl(ini, 6, 0))
+                contracted.append(syl(ini, 6, 0))
             if med == 11:  # 되 → 돼
-                out.append(base + syl(ini, 15, 0))
+                contracted.append(syl(ini, 10, 0))
+            for c in contracted:  # 봐, 와, 써, 줘, 돼 and their past forms 봤, 왔, 썼, 줬, 됐
+                out += [base + c, base + chr(ord(c) + 20)]
         else:
-            if fin == 17:  # ㅂ irregular: 덥 → 더워/더우
-                out.append(base + syl(ini, med, 0))
-            if fin == 7:  # ㄷ irregular: 듣 → 들어
-                out.append(base + syl(ini, med, 8))
-            if fin == 19:  # ㅅ irregular: 짓 → 지어
-                out.append(base + syl(ini, med, 0))
-            if fin == 27:  # ㅎ irregular: 그렇 → 그래/그러
-                out.append(base + syl(ini, med, 0))
+            # Irregular verbs drop or change their final consonant before a vowel ending
+            # (덥→더워, 듣→들어, 짓→지어, 그렇→그래). These forms are ambiguous (입→이), so they are
+            # "weak": only counted when a vowel-initial syllable follows.
+            if fin == 17:
+                weak_out.append(base + syl(ini, med, 0))
+            if fin == 7:
+                weak_out.append(base + syl(ini, med, 8))
+            if fin == 19:
+                weak_out.append(base + syl(ini, med, 0))
+            if fin == 27:
+                weak_out.append(base + syl(ini, med, 0))
             if fin == 8 and len(stem) >= 2 and stem[-1] == "르":  # 모르다 → 몰라
                 pass
         if len(stem) >= 2 and stem.endswith("르"):  # 르 irregular: 모르 → 몰라/몰ㄹ
             prev = decompose(stem[-2])
             if prev:
                 out.append(stem[:-2] + syl(prev[0], prev[1], 8))
-    return out
+    return weak_out if weak else out
+
+
+# Endings that may follow a conjugated one-syllable verb stem inside one token.
+ENDINGS = {"", "요", "다", "는", "은", "을", "고", "지", "서", "면", "도", "야", "죠", "네", "니", "나", "까",
+           "자", "세요", "어요", "아요", "습니다", "니다", "ㅂ니다", "으니", "으면", "으며", "어서", "아서", "지만",
+           "는데", "은데", "게", "기", "고요", "지요", "어", "아", "으세요", "으셨", "셨", "시", "으시", "려고",
+           "려면", "러", "라고", "냐고", "다고", "자고", "습니까", "니까", "ㄴ데", "던", "을까", "을까요", "까요",
+           "었어요", "았어요", "었다", "았다", "었고", "았고", "었는데", "았는데", "었습니다", "았습니다", "었으면",
+           "었던", "았던", "었어", "았어", "었지만", "았지만", "으니까", "으러", "으려고", "으면서", "면서", "어도",
+           "아도", "어야", "아야", "어요?", "아요?", "어?", "아?", "어라", "아라", "을", "ㄹ"}
+ENDING_SYLLABLES = set("아어워와우운울으은을애에여웠았었오")
+COPULA = ("이에요", "예요", "입니다", "입니까", "이다", "이었", "였", "이야", "이라", "인데", "이고", "이며", "이죠", "이니")
 
 
 def token_has(token: str, lemma: str, pos: str) -> bool:
+    if lemma == "이다":
+        return token.endswith(COPULA)
     if pos in ("verb", "adjective"):
-        return any(token.startswith(s) for s in stems(lemma, pos) if len(s) >= 1)
+        forms = [f for f in stems(lemma, pos) if f]
+        weak = [f for f in stems(lemma, pos, weak=True) if f]
+        for f in weak:  # irregular stem + a vowel-initial ending syllable (듣 → 들어, 덥 → 더워)
+            if token.startswith(f) and len(token) > len(f):
+                if token[len(f)] in ENDING_SYLLABLES:
+                    return True
+        if len(lemma) > 2:  # two-syllable stems or longer: a shared prefix is distinctive enough
+            return any(token.startswith(f) for f in forms)
+        # One-syllable stems collide with many words (좋→조금, 크→카드, 입→이거), so the
+        # token must be a conjugated form followed only by a normal ending.
+        for f in forms:
+            if token.startswith(f) and token[len(f):] in ENDINGS:
+                return True
+            # syllable-final consonants merge with the ending: 갑니다 (가+ㅂ니다), 간/갈 (가+ㄴ/ㄹ)
+            d = decompose(f[-1]) if f else None
+            if d and d[2] == 0 and token.startswith(f[:-1]):
+                for fin, rest in ((17, "니다"), (4, ""), (8, ""), (4, "데"), (17, "니까")):
+                    merged = f[:-1] + syl(d[0], d[1], fin)
+                    if token == merged + rest or token.startswith(merged) and token[len(merged):] in ENDINGS:
+                        return True
+        return False
     if token == lemma:
         return True
     if not token.startswith(lemma):
@@ -455,7 +496,7 @@ def main() -> None:
     word_by_id = {w["id"]: w for w in words}
     by_first: dict[str, list[int]] = defaultdict(list)  # first syllable of a token → candidate words
     for w in words:
-        for s in stems(w["l"], w["pos"][0]):
+        for s in stems(w["l"], w["pos"][0]) + stems(w["l"], w["pos"][0], weak=True):
             if s:
                 by_first[s[0]].append(w["id"])
 

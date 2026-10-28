@@ -14,12 +14,12 @@ Same line as Chinese and German: six levels, units of vocabulary lessons + a gra
 | t5 | TOPIK 5 · Skilled use | 1,700 | 고급 |
 | t6 | TOPIK 6 · Mastery | 1,700 | 고급 (rarer remainder) |
 
-7,550 words, 60 grammar points (10 per level), ~7,100 example sentences; 368 words have none.
+7,550 words, 60 grammar points (10 per level), ~7,100 example sentences; 322 words have none.
 
 ## Sources and licences (all text; credited in About)
 - **Korean Basic Dictionary (한국어기초사전)**, National Institute of Korean Language, bulk JSON export from krdict.korean.go.kr (`dicBatchDownload?seq=220`). Provides headwords, the learner level (초급/중급/고급), part of speech, English equivalents, pronunciation respelling and Sino-Korean origin. **CC BY-SA** (stated on its Copyright Policy page; copy in `assets/licenses/ko-krdict-cc-by-sa.txt`). Share-alike applies to the pack's derived text: the pack data stays CC BY-SA and is attributed in About; app code is unaffected.
 - **Tatoeba** Korean–English pairs (CC BY 2.0 FR), 2,300+ words get one.
-- **Dictionary example sentences** (CC BY-SA) for the 4,850 words Tatoeba does not cover, with English translations written by AI sub-agents (`content_src/ko/dict_sentences_en.json`, 4,852 sentences; 44 violent or sexual ones were left untranslated and are not used). Spot-checked, not reviewed by a Korean speaker.
+- **Dictionary example sentences** (CC BY-SA) for the 4,850 words Tatoeba does not cover, with English translations written by AI sub-agents (`content_src/ko/dict_sentences_en.json`, 4,941 sentences; about 90 violent or sexual ones were left untranslated and are not used). Spot-checked, not reviewed by a Korean speaker.
 - **wordfreq** with **mecab-ko-dic**: frequency ordering inside a level.
 - Authored by HomiLabs: `content_src/ko/core.txt` (level-1 words first), `sentences.txt` (59 polite starter sentences), `grammar_*.py` (60 points), `dict_sentences_en.json` (English translations of dictionary example sentences, AI-assisted).
 
@@ -43,3 +43,9 @@ Deterministic. `data/raw/ko/pending_translation.json` lists dictionary sentences
 - Dictionary example sentences are in plain written style (-다), not polite -요; levels 1–2 prefer polite Tatoeba/authored sentences.
 - The phone needs a Korean TTS voice (Google Text-to-Speech has one) and speech recognition for Korean; self-check fallback exists.
 - Level difficulty follows the dictionary's three-way grading, not TOPIK's exact word lists.
+
+## Matching words to sentences (fixed 2026-10-29)
+A word is linked to a sentence only if a token in it is a real form of the word (`token_has` in `build_content_ko.py`). One-syllable verb stems are ambiguous (좋→조금, 크→카드, 입→이거), so they need a conjugated form plus a known ending; irregular stems that drop a final consonant (듣→들어, 덥→더워) count only before an ending syllable; 이다 matches only copula endings. `test/korean_flow_test.dart` guards the worst cases.
+
+## Automated tests added
+`test/korean_flow_test.dart`: word-order tiles rebuild every Korean sentence, one-syllable words are not linked to unrelated sentences, every sentence has a translation and romanization, ten full lessons (stars, words, time), typing Hangul (right, wrong, Skip, no German letter keys). Question builder test: no two options mean the same.
