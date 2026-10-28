@@ -14,11 +14,12 @@ Same line as Chinese and German: six levels, units of vocabulary lessons + a gra
 | t5 | TOPIK 5 · Skilled use | 1,700 | 고급 |
 | t6 | TOPIK 6 · Mastery | 1,700 | 고급 (rarer remainder) |
 
-7,550 words, 60 grammar points (10 per level), ~3,000 example sentences.
+7,550 words, 60 grammar points (10 per level), ~7,100 example sentences; 368 words have none.
 
 ## Sources and licences (all text; credited in About)
 - **Korean Basic Dictionary (한국어기초사전)**, National Institute of Korean Language, bulk JSON export from krdict.korean.go.kr (`dicBatchDownload?seq=220`). Provides headwords, the learner level (초급/중급/고급), part of speech, English equivalents, pronunciation respelling and Sino-Korean origin. **CC BY-SA** (stated on its Copyright Policy page; copy in `assets/licenses/ko-krdict-cc-by-sa.txt`). Share-alike applies to the pack's derived text: the pack data stays CC BY-SA and is attributed in About; app code is unaffected.
 - **Tatoeba** Korean–English pairs (CC BY 2.0 FR), 2,300+ words get one.
+- **Dictionary example sentences** (CC BY-SA) for the 4,850 words Tatoeba does not cover, with English translations written by AI sub-agents (`content_src/ko/dict_sentences_en.json`, 4,852 sentences; 44 violent or sexual ones were left untranslated and are not used). Spot-checked, not reviewed by a Korean speaker.
 - **wordfreq** with **mecab-ko-dic**: frequency ordering inside a level.
 - Authored by HomiLabs: `content_src/ko/core.txt` (level-1 words first), `sentences.txt` (59 polite starter sentences), `grammar_*.py` (60 points), `dict_sentences_en.json` (English translations of dictionary example sentences, AI-assisted).
 
