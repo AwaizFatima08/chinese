@@ -60,3 +60,10 @@ A word is linked to a sentence only if a token in it is a real form of the word 
 - Language switch Korean → German → Korean keeps each language's progress; app restart keeps progress; Speak English tab opens; About lists the Korean credits and the licence dialog shows the Korean licence.
 - Found and fixed: duplicate-meaning options ("thank you" / "thank you (formal)"), yes (네) linked to a "you" sentence, one-syllable verbs linked to unrelated sentences, Progress screen showing "Characters written" for a language without handwriting (now "Lessons done").
 - Not yet run: S9 tablet, Samsung A12 (1.3× font, 339 dp), a real spoken answer, real Hangul typing.
+
+## Word order inside a level (changed 2026-10-29)
+Words come in order of real use. `build_content_ko.py` tags the ~150,000 example sentences (the dictionary's and Tatoeba's) with the MeCab Korean tagger (`mecab-python3` + `mecab-ko-dic`) and counts each word by part of speech: common nouns, verb stems, adjective stems, adverbs, and `X하다`/`X되다` verbs by how often the noun is followed by 하/되 (passives count half). The counts are cached in `data/raw/ko/lemma_counts.json`. This replaced the wordfreq score, which counted short morphemes such as 이어, 이에, 어이 and put them at the top of TOPIK 3–5. wordfreq now only breaks ties. TOPIK 3 now starts 선생, 정부, 부모, 사회, 지역, 사건…
+Because word ids follow this order, changing it renumbers the pack: fine before release, but once Korean ships the order must not change (ids are stored in users' progress).
+
+## Device test, second round (Oppo, 2026-10-29)
+TOPIK 3 lesson 1 played to completion (8 words, 6 minutes): meeting, recall (correct answers from the pack key accepted), shadow, typing (skipped), word order ("Correct!"), sentences. Example sentences for 7,477 of 7,550 words (73 without). The test player once tapped the debug ad banner and opened YouTube; ad nodes are now ignored by the scripts. Still not run: S9, A12, a real spoken answer, real Hangul typing.
