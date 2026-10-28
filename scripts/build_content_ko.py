@@ -270,6 +270,23 @@ def load_core() -> list[dict]:
     return rows
 
 
+def load_meaning_overrides() -> tuple[dict[str, tuple[list[str], str]], set[str]]:
+    """meanings.txt: lemma|meanings|note replaces the dictionary's first sense; "-lemma" drops a word."""
+    over: dict[str, tuple[list[str], str]] = {}
+    drop: set[str] = set()
+    with open(os.path.join(SRC, "meanings.txt"), encoding="utf-8") as f:
+        for line in f:
+            line = line.rstrip("\n")
+            if not line or line.startswith("#"):
+                continue
+            if line.startswith("-"):
+                drop.add(line[1:])
+                continue
+            lemma, meaning, note = line.split("|")
+            over[lemma] = ([m.strip() for m in meaning.split(";") if m.strip()], note)
+    return over, drop
+
+
 def load_authored_sentences() -> list[tuple[str, str, int]]:
     out = []
     with open(os.path.join(SRC, "sentences.txt"), encoding="utf-8") as f:
@@ -363,6 +380,11 @@ def load_grammar() -> list[dict]:
 # ----------------------------------------------------------------------- main
 def main() -> None:
     rows = load_dictionary()
+    overrides, dropped = load_meaning_overrides()
+    rows = [r for r in rows if r["lemma"] not in dropped]
+    for r in rows:
+        if r["lemma"] in overrides:
+            r["m"], r["override_note"] = overrides[r["lemma"]]
     by_lemma = {r["lemma"]: r for r in rows}
     core = load_core()
 
@@ -379,7 +401,7 @@ def main() -> None:
         seen.add(lemma)
         w = {"l": lemma, "s": lemma, "m": core_m or r["m"], "pos": [r["pos"]], "lvl": level,
              "y": romanize(r["pron"], lemma), "t": r["origin"] or lemma,
-             "x": core_note or (f"Sino-Korean: {r['origin']}" if r["origin"] else ""),
+             "x": core_note or r.get("override_note") or (f"Sino-Korean: {r['origin']}" if r["origin"] else ""),
              "_z": r["z"], "_core": core_order, "_dict_examples": r["dict_examples"]}
         picked[level].append(w)
 
