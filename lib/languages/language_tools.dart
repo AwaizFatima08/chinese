@@ -1,3 +1,4 @@
+import '../core/util/hangul.dart';
 import '../core/util/pinyin.dart';
 import 'models.dart';
 import 'pinyin_lookup.dart';
@@ -20,7 +21,11 @@ abstract class LanguageTools {
 
   /// Tools for the language of [pack], built from its [words].
   static LanguageTools forPack(LanguagePack pack, Iterable<Word> words) =>
-      pack.id == 'zh' ? ChineseTools(PinyinLookup(words)) : TextTools(words);
+      switch (pack.id) {
+        'zh' => ChineseTools(PinyinLookup(words)),
+        'ko' => KoreanTools(),
+        _ => TextTools(words),
+      };
 }
 
 /// Chinese: judged by sound through pinyin, tiles are dictionary words.
@@ -261,6 +266,111 @@ class TextTools implements LanguageTools {
       for (final h in said) {
         if (_sameToken(h, target.first)) return SpeechMatch.close;
         if (target.first.length >= 4 && distance(h, target.first) <= 1) {
+          return SpeechMatch.close;
+        }
+      }
+    }
+    return SpeechMatch.miss;
+  }
+
+  @override
+  double similarity(String target, String heard) {
+    final t = tokens(target);
+    final h = tokens(heard);
+    if (t.isEmpty || h.isEmpty) return 0;
+    var prev = List<int>.filled(h.length + 1, 0);
+    for (var i = 1; i <= t.length; i++) {
+      final cur = List<int>.filled(h.length + 1, 0);
+      for (var j = 1; j <= h.length; j++) {
+        cur[j] = _sameToken(t[i - 1], h[j - 1])
+            ? prev[j - 1] + 1
+            : (prev[j] > cur[j - 1] ? prev[j] : cur[j - 1]);
+      }
+      prev = cur;
+    }
+    return prev[h.length] / t.length;
+  }
+}
+
+/// Korean: words are spaced (with their particles attached), the recogniser
+/// returns Hangul, and answers are judged by jamo so a single wrong letter
+/// inside a syllable still counts as close.
+class KoreanTools implements LanguageTools {
+  static final RegExp _edge = RegExp(
+    r"""^[\s"'“”‘’()\[\]{}.,;:!?…~-]+|[\s"'“”‘’()\[\]{}.,;:!?…~-]+$""",
+  );
+
+  @override
+  List<String> segment(String text) {
+    final tiles = <String>[];
+    for (final raw in text.split(RegExp(r'\s+'))) {
+      final t = raw.replaceAll(_edge, '');
+      if (t.isNotEmpty) tiles.add(t);
+    }
+    return tiles;
+  }
+
+  @override
+  String? romanizeTile(String tile) =>
+      tile.runes.any((r) => decomposeHangul(r) != null)
+      ? romanizeHangul(tile)
+      : null;
+
+  /// Hangul tokens only, punctuation removed.
+  static List<String> tokens(String s) => [
+    for (final t
+        in s.replaceAll(RegExp(r'[^가-힣\s]'), ' ').split(RegExp(r'\s+')))
+      if (t.isNotEmpty) t,
+  ];
+
+  /// Edit distance over jamo; two syllables that differ in one letter are 1 apart.
+  static int jamoDistance(String a, String b) {
+    final x = jamo(a);
+    final y = jamo(b);
+    var prev = List<int>.generate(y.length + 1, (i) => i);
+    for (var i = 1; i <= x.length; i++) {
+      final cur = List<int>.filled(y.length + 1, 0)..[0] = i;
+      for (var j = 1; j <= y.length; j++) {
+        final cost = x[i - 1] == y[j - 1] ? 0 : 1;
+        cur[j] = [
+          prev[j] + 1,
+          cur[j - 1] + 1,
+          prev[j - 1] + cost,
+        ].reduce((p, q) => p < q ? p : q);
+      }
+      prev = cur;
+    }
+    return prev[y.length];
+  }
+
+  /// The dictionary form without 다, so 먹다 also accepts 먹어요 / 먹었어요.
+  static String stem(String lemma) => lemma.length >= 2 && lemma.endsWith('다')
+      ? lemma.substring(0, lemma.length - 1)
+      : lemma;
+
+  static bool _sameToken(String a, String b) {
+    if (a == b) return true;
+    final allow = a.length >= 2 && b.length >= 2 ? 1 : 0;
+    return jamoDistance(a, b) <= allow;
+  }
+
+  @override
+  SpeechMatch matchWord({required Word word, required String heard}) {
+    final target = tokens(word.lemma);
+    final said = tokens(heard);
+    if (target.isEmpty || said.isEmpty) return SpeechMatch.miss;
+    final joined = said.join(' ');
+    if (joined.contains(target.join(' '))) return SpeechMatch.exact;
+    final s = stem(word.lemma);
+    if (s != word.lemma && said.any((t) => t.startsWith(s))) {
+      return SpeechMatch.exact;
+    }
+    if (target.length == 1) {
+      for (final h in said) {
+        if (_sameToken(h, target.first)) return SpeechMatch.close;
+        if (s.length >= 2 &&
+            h.length >= s.length &&
+            jamoDistance(h.substring(0, s.length), s) <= 1) {
           return SpeechMatch.close;
         }
       }

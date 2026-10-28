@@ -1,0 +1,3 @@
+Korean pack credits
+
+Headwords, learner levels, English meanings, pronunciation and Sino-Korean origins: Korean Basic Dictionary (한국어기초사전), National Institute of Korean Language, CC BY-SA (https://krdict.korean.go.kr). Example sentences: Tatoeba (CC BY 2.0 FR, https://tatoeba.org) and HomiLabs. Word order by frequency: wordfreq (Apache 2.0 / CC BY-SA 4.0) with mecab-ko-dic (Apache 2.0). Grammar notes: HomiLabs. Romanization follows the Revised Romanization of Korean.

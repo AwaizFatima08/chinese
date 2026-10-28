@@ -4,6 +4,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../../../core/providers.dart';
+
 import '../../../core/theme/app_theme.dart';
 import '../../../core/widgets/speak_button.dart';
 import '../../../core/widgets/tone_text.dart';
@@ -28,8 +30,13 @@ class _TypeViewState extends ConsumerState<TypeView> {
   bool _checked = false;
   bool _correct = false;
 
-  /// Letters a non-German keyboard makes awkward.
-  static const _special = ['ä', 'ö', 'ü', 'ß'];
+  /// Letters a non-German keyboard makes awkward; only for Latin-script packs.
+  static const _germanSpecial = ['ä', 'ö', 'ü', 'ß'];
+
+  List<String> get _special =>
+      ref.read(contentProvider).value?.pack.script == 'latin'
+      ? _germanSpecial
+      : const [];
 
   @override
   void initState() {
@@ -69,6 +76,16 @@ class _TypeViewState extends ConsumerState<TypeView> {
     );
   }
 
+  void _skip() {
+    final word = widget.exercise.word;
+    _focus.unfocus();
+    setState(() {
+      _checked = true;
+      _correct = false;
+    });
+    widget.onAnswered(false, reveal: word.text);
+  }
+
   void _check() {
     final word = widget.exercise.word;
     final ok = fold(_controller.text) == fold(word.text);
@@ -86,6 +103,7 @@ class _TypeViewState extends ConsumerState<TypeView> {
     final l = context.l10n;
     final scheme = context.scheme;
     final word = widget.exercise.word;
+    final hangul = ref.read(contentProvider).value?.pack.script == 'hangul';
     final canCheck = _controller.text.trim().isNotEmpty && !_checked;
     final capitalSlip =
         _checked &&
@@ -168,7 +186,16 @@ class _TypeViewState extends ConsumerState<TypeView> {
             filled: true,
           ),
         ),
-        const SizedBox(height: 12),
+        if (hangul && !_checked) ...[
+          const SizedBox(height: 8),
+          Text(
+            l.exTypeKorean,
+            textAlign: TextAlign.center,
+            style: context.text.bodySmall?.copyWith(
+              color: scheme.onSurfaceVariant,
+            ),
+          ),
+        ],
         const SizedBox(height: 20),
         if (_checked) ...[
           Center(
@@ -189,11 +216,13 @@ class _TypeViewState extends ConsumerState<TypeView> {
               ],
             ),
           ),
-        ] else
+        ] else ...[
           FilledButton(
             onPressed: canCheck ? _check : null,
             child: Text(l.lessonCheck),
           ),
+          if (hangul) TextButton(onPressed: _skip, child: Text(l.commonSkip)),
+        ],
       ],
     );
   }

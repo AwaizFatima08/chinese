@@ -56,5 +56,10 @@ flutter:
     - assets/content/de/sentences.json
     - assets/content/de/grammar.json
     - assets/content/de/levels/
+    - assets/content/ko/pack.json
+    - assets/content/ko/vocab.json
+    - assets/content/ko/sentences.json
+    - assets/content/ko/grammar.json
+    - assets/content/ko/levels/
     - assets/speak/
     - assets/licenses/

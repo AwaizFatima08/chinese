@@ -178,11 +178,18 @@ class ExerciseBuilder {
 
   /// Up to [limit] words worth spelling out, mixing short and longer ones.
   List<Word> _typingPicks(List<Word> words, int limit, Random rnd) {
+    // Latin-script words need a few letters to be worth typing; Hangul words
+    // are typed syllable by syllable, so two syllables are already a task.
+    final latin = content.pack.script == 'latin';
     final spellable = [
       for (final w in words)
-        if (w.lemma.length >= 3 &&
-            w.lemma.length <= 16 &&
-            RegExp(r'^[A-Za-zÄÖÜäöüß]+$').hasMatch(w.lemma))
+        if (latin
+            ? w.lemma.length >= 3 &&
+                  w.lemma.length <= 16 &&
+                  RegExp(r'^[A-Za-zÄÖÜäöüß]+$').hasMatch(w.lemma)
+            : w.lemma.length >= 2 &&
+                  w.lemma.length <= 8 &&
+                  RegExp(r'^[가-힣]+$').hasMatch(w.lemma))
           w,
     ]..shuffle(rnd);
     return spellable.take(limit).toList();

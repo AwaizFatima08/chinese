@@ -111,6 +111,7 @@ S = [
  ("exArticleChoose", "Which article goes with this noun?", {}),
  ("exTypeTitle", "Type what you hear", {}),
  ("exTypeField", "Type the word", {}),
+ ("exTypeKorean", "Switch your keyboard to Korean (한국어) to type. No Korean keyboard? Skip this one.", {}),
  ("exTypeSpelled", "Spelled: {text}", {"text": "String"}),
  ("exTypeHint", "Nouns start with a capital letter.", {}),
  ("exSpokenNothing", "I did not hear anything. Try again.", {}),
