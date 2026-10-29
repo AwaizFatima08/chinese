@@ -6,24 +6,26 @@ Console app id 4974727162267848659. Privacy policy: https://tools.homilabs.org/l
 Lingo15: Learn A Language
 
 ## Short description (max 80)
-Chinese, German and English speaking practice in short lessons, 15 min a day.
+Chinese, German, Korean and English speaking: short lessons, 15 min a day.
 
 ## Full description (max 4000)
-Lingo15 teaches Chinese and German in short daily lessons, and helps English speakers sound clearer. Fifteen minutes a day: listen, speak, write and review, then stop. No streak pressure, no endless scrolling.
+Lingo15 teaches Chinese, German and Korean in short daily lessons, and helps English speakers sound clearer. Fifteen minutes a day: listen, speak, write and review, then stop. No streak pressure, no endless scrolling.
 
-THREE WAYS TO USE IT
+FOUR WAYS TO USE IT
 - Learn Chinese (Mandarin) from HSK 1 to HSK 6
 - Learn German from A1 to C2
+- Learn Korean from TOPIK 1 to TOPIK 6
 - Polish your spoken English: pronunciation, word stress, intonation and conversation
 
-CHINESE AND GERMAN
+CHINESE, GERMAN AND KOREAN
 - Chinese with pinyin, tone colours and stroke-by-stroke writing
 - German with der, die and das colour coding
+- Korean with romanization, Hangul typing, grammar notes and over 7,000 words, from first greetings to formal and professional Korean
 - Switch language any time in Settings. Your progress is kept for each language.
 
 LEARN BY HEARING AND SPEAKING
 - Every word and sentence is read aloud by your phone's voice, at normal or slow speed
-- Say the word yourself and get a quick check of your pronunciation
+- Say the word yourself and get a quick check of your pronunciation (Chinese, German and Korean)
 - Shadow whole sentences to build rhythm and confidence
 
 SPEAK ENGLISH MORE CLEARLY

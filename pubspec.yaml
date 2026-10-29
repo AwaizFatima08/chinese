@@ -1,7 +1,7 @@
 name: lingodaily
 description: "Lingo15 - learn Chinese (HSK 1-6) and German (A1-C2) by listening, speaking, reading and writing in 15 minutes a day. Built to host more languages."
 publish_to: 'none'
-version: 1.1.0+2
+version: 1.2.0+3
 
 environment:
   sdk: ^3.11.0

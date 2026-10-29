@@ -1,6 +1,6 @@
 # Lingo15 — learn languages in 15 minutes a day
 
-Flutter **Android** app (package `com.homilabs.lingo15`, never change after the first Play upload). Three languages are in the app: Chinese (HSK 1–6), German (CEFR A1–C2) and, on branch `feature/korean`, Korean (TOPIK 1–6); built to host more. Free, supported by AdMob ads. Working title: change `android:label`, `app_en.arb` (`appName`) and the icon script if renamed.
+Flutter **Android** app (package `com.homilabs.lingo15`, never change after the first Play upload). Three languages are in the app: Chinese (HSK 1–6), German (CEFR A1–C2) and Korean (TOPIK 1–6, version 1.2.0, see `docs/revision-3.md`); built to host more. Free, supported by AdMob ads. Working title: change `android:label`, `app_en.arb` (`appName`) and the icon script if renamed.
 
 ## Locations
 - Root: `/mnt/storage/projects/Chinese`
@@ -32,7 +32,7 @@ Flutter **Android** app (package `com.homilabs.lingo15`, never change after the 
 ## Account and cloud backup (added 2026-10-17, version 1.1.0)
 Optional Google sign-in with a merge-based backup in Firestore, see `docs/firebase.md` and `docs/revision-2.md`. Code: `lib/data/backup.dart` (pure merge), `lib/core/services/{auth_service,cloud_store,firebase_setup}.dart`, `lib/features/account/`. Needs `android/app/google-services.json` (gitignored); without it Firebase init fails quietly and the account section is hidden. Public pages: tools.homilabs.org/lingo15/.
 
-## Korean pack (branch feature/korean, next release)
+## Korean pack (merged into main for 1.2.0)
 TOPIK 1–6, 7,550 words from the Korean Basic Dictionary (CC BY-SA, credited in About), 60 grammar points, Hangul typing, jamo-based speech judging (`KoreanTools`). Details and build steps: `docs/korean.md`; pipeline `scripts/build_content_ko.py` (needs the venv with wordfreq + mecab-ko-dic); English translations of dictionary sentences in `content_src/ko/dict_sentences_en.json`.
 
 ## Speak English (shipped in 1.1.0)
@@ -42,7 +42,7 @@ Speak tab (`lib/features/speak/`, `docs/speak.md`): offline pronunciation, stres
 `scripts/fetch_sources.sh` → `data/raw/` (gitignored) → `python3 scripts/build_content.py` → `assets/content/zh/` (committed). Authored files: `content_src/zh/pack.json`, `content_src/zh/grammar.json`. Output is deterministic; lesson ids are stored in users' progress, so never reorder words by hand. Sources and licences: `assets/licenses/`, About screen.
 
 ## Commands
-- Tests: `flutter test` (134, both languages, includes whole lessons played through the UI at 339 dp / 1.3× text) · Analyze: `flutter analyze`
+- Tests: `flutter test` (154, both languages, includes whole lessons played through the UI at 339 dp / 1.3× text) · Analyze: `flutter analyze`
 - Debug build: `nice -n 10 flutter build apk --debug`
 - Release: see `docs/release.md`
 - Icons: `python3 tool/make_icons.py`
