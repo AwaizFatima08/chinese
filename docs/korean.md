@@ -67,3 +67,9 @@ Because word ids follow this order, changing it renumbers the pack: fine before 
 
 ## Device test, second round (Oppo, 2026-10-29)
 TOPIK 3 lesson 1 played to completion (8 words, 6 minutes): meeting, recall (correct answers from the pack key accepted), shadow, typing (skipped), word order ("Correct!"), sentences. Example sentences for 7,477 of 7,550 words (73 without). The test player once tapped the debug ad banner and opened YouTube; ad nodes are now ignored by the scripts. Still not run: S9, A12, a real spoken answer, real Hangul typing.
+
+## Device test, third round (S9 and A12, 2026-10-29)
+- **Galaxy Tab S9 FE (portrait):** fresh install, onboarding in Korean, lesson 1 played to "Lesson complete" (6 words, 5 minutes); lesson cards, Path (six TOPIK chips, 147 lessons in TOPIK 1) and Progress ("Lessons done") look right in the centred tablet column. Landscape and split-screen not tested. Battery was 14-17% (charging).
+- **Samsung A12 (3.8 GB, 1.3x font, 339 dp):** lesson 1 played to completion (6 minutes), no crashes or errors in the log. Found and fixed: a long romanized word (annyeonghaseyo) broke mid-word at 1.3x text; single-word romanization now shrinks to fit one line (`RomanText`).
+- Removed kissing sentences from the course (family-suitable app); 77 of 7,550 words have no example sentence.
+- Still not tried by a person: spoken answers (Google's Korean recogniser needs the internet on these phones), real Hangul typing, voice quality, Korean-speaker review.
