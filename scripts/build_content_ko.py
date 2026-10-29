@@ -66,7 +66,7 @@ POS_RANK = {"noun": 0, "verb": 1, "adjective": 2, "adverb": 3, "pronoun": 4, "nu
 HANGUL = re.compile(r"^[가-힣]+$")
 CJK = re.compile(r"[一-鿿]")
 # Crude or sensitive words: never taught, and sentences containing them are skipped.
-KO_BLOCK = re.compile(r"(씨발|시발|씹|좆|개새끼|병신|섹스|성교|자살|강간|성폭행|살인|마약|창녀|매춘|포르노|음란|테러|학살|고문)")
+KO_BLOCK = re.compile(r"(키스|입맞춤|섹시|야한|씨발|시발|씹|좆|개새끼|병신|섹스|성교|자살|강간|성폭행|살인|마약|창녀|매춘|포르노|음란|테러|학살|고문)")
 EN_BLOCK = re.compile(r"\b(vulgar|offensive|slur|derogatory|obscene|sexual|prostitut|rape|porn|erotic|genital|penis|vagina)\b", re.I)
 PARTICLES = ["은", "는", "이", "가", "을", "를", "에", "의", "도", "와", "과", "로", "으로", "에서", "에게", "한테",
              "부터", "까지", "만", "이나", "나", "처럼", "보다", "하고", "밖에", "마다", "께", "께서", "이랑", "랑",

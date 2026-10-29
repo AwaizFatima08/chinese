@@ -56,7 +56,7 @@ void main() {
           final joined = e.answerTiles.join(' ');
           final expected = e.fullText
               .replaceAll(RegExp('[“”‘’"\']'), '')
-              .replaceAll(RegExp(r'[.,!?…~]'), ' ')
+              .replaceAll(RegExp(r'[.,!?…~;:()]'), ' ')
               .trim()
               .split(RegExp(r'\s+'))
               .join(' ');
