@@ -1,0 +1,92 @@
+# Level-1 words that must come first, in teaching order. One per line:
+# lemma|meanings (; separated)|note   — meanings only needed when the dictionary lacks the word.
+안녕하세요|hello; good day (polite)|Greeting to anyone, any time of day
+안녕히 가세요|goodbye (to someone leaving)|
+안녕히 계세요|goodbye (to someone staying)|
+감사합니다|thank you (formal)|
+고맙습니다|thank you|
+죄송합니다|I am sorry (formal)|
+네|yes|Polite 'yes'; also 'I see'
+아니요|no|Polite 'no'
+저|I; me (humble)|Use with people you are polite to
+나|I; me (casual)|With close friends and family
+우리||
+이것|this (thing)|이거 in speech
+그것|that (thing, near you)|그거 in speech
+저것|that (thing, over there)|저거 in speech
+이|this|Before a noun: 이 책 (this book)
+그|that (near you)|Before a noun: 그 사람 (that person)
+저기||
+여기||
+거기||
+무엇||
+누구|who|
+어디||
+언제||
+왜||
+어떻게|how|
+하나|I; me (casual)|With close friends and family
+둘||
+셋||
+넷||
+다섯||
+여섯||
+일곱||
+여덟||
+아홉||
+열||
+일|one (Sino-Korean)|For dates, money, minutes, phone numbers
+이|two (Sino-Korean)|
+삼|three (Sino-Korean)|
+사||
+오||
+육||
+칠||
+팔||
+구||
+십||
+백||
+천||
+만||
+사람||
+이름||
+학생||
+선생님||
+친구||
+한국|Korea|
+한국어|Korean (language)|
+영어|English (language)|
+집||
+학교||
+회사||
+물||
+밥||
+커피||
+차|tea; car|
+시간||
+오늘||
+내일||
+어제||
+지금||
+아침||
+점심||
+저녁||
+이다||
+있다||
+없다||
+하다||
+가다||
+오다||
+먹다||
+마시다||
+보다||
+듣다||
+말하다||
+읽다||
+쓰다||
+사다||
+좋다||
+크다||
+작다||
+많다||
+좋아하다||

@@ -178,11 +178,18 @@ class ExerciseBuilder {
 
   /// Up to [limit] words worth spelling out, mixing short and longer ones.
   List<Word> _typingPicks(List<Word> words, int limit, Random rnd) {
+    // Latin-script words need a few letters to be worth typing; Hangul words
+    // are typed syllable by syllable, so two syllables are already a task.
+    final latin = content.pack.script == 'latin';
     final spellable = [
       for (final w in words)
-        if (w.lemma.length >= 3 &&
-            w.lemma.length <= 16 &&
-            RegExp(r'^[A-Za-zÄÖÜäöüß]+$').hasMatch(w.lemma))
+        if (latin
+            ? w.lemma.length >= 3 &&
+                  w.lemma.length <= 16 &&
+                  RegExp(r'^[A-Za-zÄÖÜäöüß]+$').hasMatch(w.lemma)
+            : w.lemma.length >= 2 &&
+                  w.lemma.length <= 8 &&
+                  RegExp(r'^[가-힣]+$').hasMatch(w.lemma))
           w,
     ]..shuffle(rnd);
     return spellable.take(limit).toList();
@@ -489,6 +496,38 @@ class ExerciseBuilder {
     return '${space > 20 ? cut.substring(0, space) : cut}…';
   }
 
+  /// Meaning reduced to its core ("thank you (formal)" and "thank you" are the
+  /// same answer), so two options never both look right.
+  static String _key(String meaning) => meaning
+      .toLowerCase()
+      .replaceAll(RegExp(r'\([^)]*\)'), '')
+      .replaceAll(RegExp(r'^to\s+'), '')
+      .replaceAll(RegExp(r'[^a-z0-9äöüß ]'), ' ')
+      .replaceAll(RegExp(r'\s+'), ' ')
+      .trim();
+
+  final Map<int, Set<String>> _meaningKeys = {};
+
+  /// Core keys of a word's first two meanings, computed once per word.
+  Set<String> _keysOf(Word w) => _meaningKeys.putIfAbsent(w.id, () {
+    final out = <String>{};
+    for (final m in w.meanings.take(2)) {
+      final k = _key(m);
+      if (k.isNotEmpty) out.add(k);
+    }
+    return out;
+  });
+
+  /// Whether [w] could be mistaken for a correct answer to [target]: same
+  /// core meaning as any of its meanings.
+  bool _sameMeaning(Word target, Word w) {
+    final keys = _keysOf(target);
+    for (final k in _keysOf(w)) {
+      if (keys.contains(k)) return true;
+    }
+    return false;
+  }
+
   List<Word> _distractors(Word target, int n, Random rnd) {
     final pool = <Word>[
       ...?_byLevel[target.level],
@@ -499,6 +538,7 @@ class ExerciseBuilder {
     for (final w in pool) {
       if (w.id == target.id || w.text == target.text) continue;
       if (_short(w.primaryMeaning) == targetMeaning) continue;
+      if (_sameMeaning(target, w)) continue;
       var score = rnd.nextDouble();
       if (w.length == target.length) score += 1.5;
       if (w.partsOfSpeech.isNotEmpty &&
@@ -511,12 +551,15 @@ class ExerciseBuilder {
     scored.sort((a, b) => b.$1.compareTo(a.$1));
     final picked = <Word>[];
     final seenLabels = <String>{targetMeaning, target.text};
+    final seenKeys = <String>{..._keysOf(target)};
     for (final (_, w) in scored) {
       final m = _short(w.primaryMeaning);
       if (seenLabels.contains(m) || seenLabels.contains(w.text)) continue;
+      if (_keysOf(w).any(seenKeys.contains)) continue;
       seenLabels
         ..add(m)
         ..add(w.text);
+      seenKeys.addAll(_keysOf(w));
       picked.add(w);
       if (picked.length == n) break;
     }

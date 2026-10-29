@@ -11,6 +11,12 @@
       "name": "German",
       "nativeName": "Deutsch",
       "flag": "🇩🇪"
+    },
+    {
+      "id": "ko",
+      "name": "Korean",
+      "nativeName": "한국어",
+      "flag": "🇰🇷"
     }
   ],
   "comingSoon": [
@@ -19,12 +25,6 @@
       "name": "Japanese",
       "nativeName": "日本語",
       "flag": "🇯🇵"
-    },
-    {
-      "id": "ko",
-      "name": "Korean",
-      "nativeName": "한국어",
-      "flag": "🇰🇷"
     },
     {
       "id": "ar",

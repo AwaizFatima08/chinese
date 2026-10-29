@@ -1,6 +1,6 @@
 # Lingo15 — learn languages in 15 minutes a day
 
-Flutter **Android** app (package `com.homilabs.lingo15`, never change after the first Play upload). Two languages ship: Chinese (HSK 1–6) and German (CEFR A1–C2); built to host more. Free, supported by AdMob ads. Working title: change `android:label`, `app_en.arb` (`appName`) and the icon script if renamed.
+Flutter **Android** app (package `com.homilabs.lingo15`, never change after the first Play upload). Three languages are in the app: Chinese (HSK 1–6), German (CEFR A1–C2) and, on branch `feature/korean`, Korean (TOPIK 1–6); built to host more. Free, supported by AdMob ads. Working title: change `android:label`, `app_en.arb` (`appName`) and the icon script if renamed.
 
 ## Locations
 - Root: `/mnt/storage/projects/Chinese`
@@ -32,7 +32,10 @@ Flutter **Android** app (package `com.homilabs.lingo15`, never change after the 
 ## Account and cloud backup (added 2026-10-17, version 1.1.0)
 Optional Google sign-in with a merge-based backup in Firestore, see `docs/firebase.md` and `docs/revision-2.md`. Code: `lib/data/backup.dart` (pure merge), `lib/core/services/{auth_service,cloud_store,firebase_setup}.dart`, `lib/features/account/`. Needs `android/app/google-services.json` (gitignored); without it Firebase init fails quietly and the account section is hidden. Public pages: tools.homilabs.org/lingo15/.
 
-## Speak English (branch feature/speak-english, revision 3)
+## Korean pack (branch feature/korean, next release)
+TOPIK 1–6, 7,550 words from the Korean Basic Dictionary (CC BY-SA, credited in About), 60 grammar points, Hangul typing, jamo-based speech judging (`KoreanTools`). Details and build steps: `docs/korean.md`; pipeline `scripts/build_content_ko.py` (needs the venv with wordfreq + mecab-ko-dic); English translations of dictionary sentences in `content_src/ko/dict_sentences_en.json`.
+
+## Speak English (shipped in 1.1.0)
 Speak tab (`lib/features/speak/`, `docs/speak.md`): offline pronunciation, stress, vocabulary, sentence, twister, scripted role-play and accent/intonation practice (`prosody.dart` compares the learner's recording with the TTS model voice: pitch, rhythm, pace; `record` package for capture). Content authored in `content_src/speak/*.py` -> `python3 scripts/build_speak_content.py` -> `assets/speak/*.json` (IPA from CMUdict, credited in About). Progress is stored as language `en`. No live AI by decision; on-device LLM is a documented later experiment.
 
 ## Content pipeline

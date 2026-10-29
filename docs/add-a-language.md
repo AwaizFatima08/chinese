@@ -1,6 +1,6 @@
 # Adding a language
 
-Worked example: German (`scripts/build_content_de.py`, `content_src/de/`). Chinese is the other reference (`scripts/build_content.py`). Both use `scripts/packlib.py` to build levels, units and lessons.
+Worked examples: German (`scripts/build_content_de.py`, `content_src/de/`) and Korean (`scripts/build_content_ko.py`, `docs/korean.md`: a non-Latin script with romanization, typing instead of strokes and its own `LanguageTools`). Chinese is the other reference (`scripts/build_content.py`). Both use `scripts/packlib.py` to build levels, units and lessons.
 
 A language is a **content pack** plus one registry line. No Dart changes are needed unless the language needs a new kind of exercise.
 

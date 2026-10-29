@@ -4,6 +4,8 @@ import 'package:lingodaily/features/lesson/exercise_builder.dart';
 import 'package:lingodaily/languages/language_content.dart';
 import 'package:lingodaily/languages/models.dart';
 import 'package:lingodaily/languages/language_tools.dart';
+import 'package:lingodaily/languages/pinyin_lookup.dart';
+import 'package:lingodaily/core/util/hangul.dart';
 
 import 'helpers/file_bundle.dart';
 
@@ -22,10 +24,11 @@ int seconds(Exercise e) => switch (e) {
 };
 
 void main() {
-  for (final lang in ['zh', 'de']) {
+  for (final lang in ['zh', 'de', 'ko']) {
     group('pack $lang', () => packTests(lang));
   }
   germanTests();
+  koreanTests();
 }
 
 void germanTests() {
@@ -120,9 +123,9 @@ void packTests(String lang) {
       expect(content.grammar.length, 62);
       expect(content.levels['hsk1']!.lessons.length, 34);
     } else {
-      expect(content.words.length, greaterThan(5500));
+      expect(content.words.length, greaterThan(lang == 'ko' ? 7000 : 5500));
       expect(content.grammar.length, 60);
-      expect(content.levelByNumber(1)!.info.id, 'a1');
+      expect(content.levelByNumber(1)!.info.id, lang == 'ko' ? 't1' : 'a1');
     }
   });
 
@@ -193,5 +196,91 @@ void packTests(String lang) {
   test('review builds a choice per word', () {
     final ex = builder.forReview([1, 2, 3, 4, 5], seed: 1);
     expect(ex.whereType<ChoiceExercise>().length, 5);
+  });
+}
+
+void koreanTests() {
+  group('Korean specifics', () {
+    late LanguageContent content;
+    late ExerciseBuilder builder;
+
+    setUpAll(() async {
+      content = await LanguageContent.load('ko', bundle: FileAssetBundle());
+      builder = ExerciseBuilder(
+        content,
+        LanguageTools.forPack(content.pack, content.words.values),
+      );
+    });
+
+    test('every word is Hangul with a romanization and a meaning', () {
+      expect(content.allWords.length, greaterThan(7000));
+      for (final w in content.allWords) {
+        expect(RegExp(r'^[가-힣 ]+$').hasMatch(w.text), isTrue, reason: w.text);
+        expect(w.romanization, isNotEmpty, reason: w.text);
+        expect(w.meanings, isNotEmpty, reason: w.text);
+        expect(w.meanings.first, isNot(startsWith('(')), reason: w.text);
+      }
+    });
+
+    test('romanization follows the Revised Romanization sound rules', () {
+      expect(romanizeHangul('한국어'), 'hangugeo');
+      expect(romanizeHangul('감사합니다'), 'gamsahamnida');
+      expect(romanizeHangul('같이'), 'gachi');
+      expect(romanizeHangul('독립'), 'dongnip');
+      expect(romanizeHangul('좋아요'), 'joayo');
+      expect(romanizeHangul('설날'), 'seollal');
+    });
+
+    test('no question offers two options that mean the same thing', () {
+      String key(String m) => m
+          .toLowerCase()
+          .replaceAll(RegExp(r'\([^)]*\)'), '')
+          .replaceAll(RegExp(r'\s+'), ' ')
+          .trim();
+      final thanks = content.allWords.firstWhere((w) => w.lemma == '감사합니다');
+      for (var seed = 0; seed < 40; seed++) {
+        final steps = builder.forReview([thanks.id], seed: seed);
+        for (final c in steps.whereType<ChoiceExercise>()) {
+          if (c.kind == ChoiceKind.meaningWord ||
+              c.kind == ChoiceKind.listenWord) {
+            continue;
+          }
+          final keys = c.options.map(key).toList();
+          expect(keys.toSet().length, keys.length, reason: '${c.options}');
+        }
+      }
+    });
+
+    test('speech is judged by jamo with the dictionary form accepted', () {
+      final tools = KoreanTools();
+      final word = content.allWords.firstWhere((w) => w.lemma == '먹다');
+      expect(tools.matchWord(word: word, heard: '먹다'), SpeechMatch.exact);
+      expect(tools.matchWord(word: word, heard: '먹어요'), SpeechMatch.exact);
+      expect(tools.matchWord(word: word, heard: '학교'), SpeechMatch.miss);
+      final school = content.allWords.firstWhere((w) => w.lemma == '학교');
+      expect(tools.matchWord(word: school, heard: '학교에 가요'), SpeechMatch.exact);
+      expect(tools.matchWord(word: school, heard: '학고'), SpeechMatch.close);
+      expect(tools.similarity('저는 학생이에요', '저는 학생이에요'), 1);
+      expect(tools.similarity('저는 학생이에요', '저는'), closeTo(0.5, 0.01));
+      expect(tools.segment('저는 학교에 가요.'), ['저는', '학교에', '가요']);
+      expect(tools.romanizeTile('학교에'), 'hakgyoe');
+    });
+
+    test(
+      'vocabulary lessons include Hangul typing, no articles or strokes',
+      () {
+        final level = content.levels.values.first;
+        final lesson = level.units.first.lessons.first;
+        final steps = builder.forLesson(lesson, seed: 1);
+        expect(steps.whereType<TypeExercise>(), isNotEmpty);
+        expect(steps.whereType<WriteExercise>(), isEmpty);
+        expect(
+          steps.whereType<ChoiceExercise>().where(
+            (c) => c.kind == ChoiceKind.article,
+          ),
+          isEmpty,
+        );
+      },
+    );
   });
 }

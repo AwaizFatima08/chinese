@@ -40,3 +40,16 @@ ls -la "$RAW/de"
 mkdir -p data/raw/en
 [ -f data/raw/en/cmudict.dict ] || curl -sL -o data/raw/en/cmudict.dict https://raw.githubusercontent.com/cmusphinx/cmudict/master/cmudict.dict
 [ -f data/raw/en/cmudict-LICENSE ] || curl -sL -o data/raw/en/cmudict-LICENSE https://raw.githubusercontent.com/cmusphinx/cmudict/master/LICENSE
+
+# ---- Korean pack (data/raw/ko) ------------------------------------------------
+#   Korean Basic Dictionary bulk JSON (National Institute of Korean Language, CC BY-SA)
+#   and Tatoeba Korean sentences with English links (CC BY 2.0 FR).
+#   Build with: .venv/bin/pip install wordfreq mecab-python3 mecab-ko-dic &&
+#               .venv/bin/python scripts/build_content_ko.py
+mkdir -p data/raw/ko/krdict_dl
+cd data/raw/ko
+[ -f krdict_dl/krdict_json.zip ] || curl -sSL -A "Mozilla/5.0" -o krdict_dl/krdict_json.zip "https://krdict.korean.go.kr/dicBatchDownload?seq=220"
+[ -d krdict_dl/extracted ] || unzip -q krdict_dl/krdict_json.zip -d krdict_dl/extracted
+curl -sSL -o kor_sentences.tsv.bz2 https://downloads.tatoeba.org/exports/per_language/kor/kor_sentences.tsv.bz2
+curl -sSL -o kor-eng_links.tsv.bz2 https://downloads.tatoeba.org/exports/per_language/kor/kor-eng_links.tsv.bz2
+cd ../../..

@@ -65,11 +65,19 @@ class ProgressScreen extends ConsumerWidget {
           ),
           const SizedBox(height: 12),
           _StatRow(
-            _Stat(
-              icon: Icons.draw_rounded,
-              label: l.progCharsWritten,
-              value: '${p.charactersWritten.length}',
-            ),
+            // Only packs that teach handwriting count characters written.
+            content.pack.hasStrokeWriting
+                ? _Stat(
+                    icon: Icons.draw_rounded,
+                    label: l.progCharsWritten,
+                    value: '${p.charactersWritten.length}',
+                  )
+                : _Stat(
+                    icon: Icons.task_alt_rounded,
+                    label: l.progLessonsDone,
+                    value:
+                        '${p.lessons.values.where((x) => x.stars > 0).length}',
+                  ),
             _Stat(
               icon: Icons.replay_rounded,
               label: l.progDue,

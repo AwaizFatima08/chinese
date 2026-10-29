@@ -146,28 +146,37 @@ class _RomanTextState extends ConsumerState<RomanText> {
     }
     final base = widget.style ?? DefaultTextStyle.of(context).style;
     final colors = context.appColors;
+    final Widget text;
     if (!settings.toneColors) {
-      return Text(
+      text = Text(
         widget.romanization,
         style: base,
         textAlign: widget.textAlign,
       );
-    }
-    final parts = widget.romanization.split(' ');
-    return Text.rich(
-      TextSpan(
-        style: base,
-        children: [
-          for (var i = 0; i < parts.length; i++) ...[
-            TextSpan(
-              text: parts[i],
-              style: TextStyle(color: colors.toneColor(toneOfMarked(parts[i]))),
-            ),
-            if (i < parts.length - 1) const TextSpan(text: ' '),
+    } else {
+      final parts = widget.romanization.split(' ');
+      text = Text.rich(
+        TextSpan(
+          style: base,
+          children: [
+            for (var i = 0; i < parts.length; i++) ...[
+              TextSpan(
+                text: parts[i],
+                style: TextStyle(
+                  color: colors.toneColor(toneOfMarked(parts[i])),
+                ),
+              ),
+              if (i < parts.length - 1) const TextSpan(text: ' '),
+            ],
           ],
-        ],
-      ),
-      textAlign: widget.textAlign,
-    );
+        ),
+        textAlign: widget.textAlign,
+      );
+    }
+    // One long word (annyeonghaseyo) shrinks to fit rather than breaking in
+    // the middle at large text sizes.
+    return widget.romanization.contains(' ')
+        ? text
+        : FittedBox(fit: BoxFit.scaleDown, child: text);
   }
 }

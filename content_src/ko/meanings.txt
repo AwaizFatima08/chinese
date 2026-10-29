@@ -1,0 +1,268 @@
+# Meaning overrides for words where the dictionary's first sense is not the everyday one.
+# lemma|meanings (; separated)|note
+# Lines starting with "-" remove a word from the course.
+다하다|use up; run out|
+들다|enter; hold; cost|
+안|not (before a verb); inside|안 가요 = I do not go
+말|word; language; speech|
+내다|put out; pay; show|
+같다|be the same; be like|
+더|more|
+아니|no; not|
+아니다|be not|
+아니야|no (casual)|
+안되다|not work out; be a pity|
+보기|example; viewing|
+좋아|good; okay (casual)|
+잘하다|do well; be good at|
+전하다|pass on; convey|
+못하다|cannot do; be bad at|
+개|dog; (counter for things)|
+한번|once; one time; just try|
+같아지다|become the same|
+안내되다|be guided|
+생각되다|be thought; seem|
+분|minute; person (polite)|
+명|person (counter for people)|
+살|age (years old); flesh|
+-명하다
+어서|quickly; hurry; please come in|
+위|top; above; on|
+같이|together; like; as|
+날다|fly|
+가지|kind; branch; eggplant|
+또|again; also|
+이상|more than; above; abnormality|
+걸다|hang; make (a phone call); put on|
+정말|really; truly|
+자신|self; confidence|
+달|month; moon|
+가장|most; the -est|
+모두|everyone; all|
+사실|fact; truth; actually|
+바로|right away; exactly|
+그냥|just; as it is|
+찾아보다|look up; look for|
+진짜|real; really|
+동안|during; for (a period)|
+마음|heart; mind|
+정도|degree; about; extent|
+영화|movie; film|
+치다|hit; play (an instrument); take (a test)|
+놓다|put down; let go|
+어떤|which; some; what kind of|
+눈|eye; snow|
+이번|this time|
+이야기|story; talk|
+밖|outside|
+감사|thanks; gratitude|
+현재|now; the present|
+계속|continuously; keep on|
+불다|blow|
+아직|still; yet|
+별|star|
+여자아이|girl|
+남자아이|boy|
+다음날|the next day|
+싫다|be unwanted; dislike|
+새|new; bird|
+시키다|order; make (someone) do|
+배|stomach; boat; pear|
+참|really; truly|
+-도시하다
+경기|game; match|
+모습|appearance; look|
+사이|between; gap; relationship|
+한둘|one or two|
+이용|use|
+머리|head; hair|
+부분|part|
+안녕|hello; goodbye (casual)|
+안녕하다|be well|
+의미|meaning|
+이미|already|
+전화|telephone; phone call|
+괜찮다|be okay; be fine|
+드리다|give (to a senior)|
+하루|one day|
+그럼|then; in that case|
+아무|any; anyone|
+자리|seat; place|
+얘기|talk; story|
+역시|as expected; also|
+행복|happiness|
+책|book|
+거리|street; distance|
+거의|almost|
+기분|mood; feeling|
+먼저|first; before|
+교수|professor|
+대부분|most; most of|
+사업|business; enterprise|
+서로|each other|
+대회|competition; contest|
+센터|centre|
+어느|which|
+국제|international|
+힘들다|be hard; be tiring|
+말씀|words (honorific)|
+무료|free of charge|
+이르다|be early|
+잘못|mistake; wrongly|
+특히|especially|
+돌다|turn; go around|
+아래|below; under|
+부르다|call; sing|
+생활|life; living|
+일부|part; some|
+지방|region; countryside|
+영상|video; image|
+저희|we; us (humble)|
+찍다|take (a photo); stamp|
+걱정|worry|
+늘|always|
+늘다|increase; improve|
+오래|for a long time|
+일어나다|get up; happen|
+짓다|build; make; write|
+그담|next|
+감다|close (eyes); wash (hair)|
+치료|treatment|
+낮|daytime|
+동생|younger sibling|
+빼다|take out; subtract|
+깨다|wake up; break|
+나이|age|
+놀다|play; have fun|
+달리다|run|
+바람|wind|
+다리|leg; bridge|
+스스로|oneself; by oneself|
+국내|domestic; inside the country|
+동시|at the same time|
+땅|land; ground|
+제일|the most; best|
+지도|map|
+가운데|middle|
+그때|at that time|
+나중|later|
+미안|being sorry|
+소개|introduction|
+소개하다|introduce|
+소개되다|be introduced|
+얼마|how much|
+재밌다|be fun; be interesting|
+그대로|as it is|
+뛰다|run; jump|
+시민|citizen|
+시험|exam; test|
+궁금하다|be curious|
+마치다|finish|
+잃다|lose|
+자주|often|
+큰어머니|aunt (father's older brother's wife)|
+가슴|chest; heart|
+기타|guitar; others|
+인기|popularity|
+전기|electricity; biography|
+전부|all; everything|
+그리다|draw; paint|
+생기다|appear; come about|
+약간|a little|
+최근|recently|
+부인|wife (honorific)|
+분명하다|be clear|
+학원|private academy|
+묻다|ask|
+벌써|already|
+오빠|older brother (of a girl)|
+연락|contact|
+연락하다|get in touch|
+신청|application|
+이사|moving house|
+만약|if|
+벌다|earn|
+요리|cooking; dish|
+지나다|pass|
+그만|stop; enough|
+높이|height|
+차례|turn; order|
+졸업|graduation|
+내리다|get off; fall; go down|
+매다|tie|
+변호사|lawyer|
+별로|not really (with a negative)|
+성격|personality|
+안내|guide; information|
+주문|order (at a shop)|
+지내다|spend time; get along|
+낫다|be better; get well|
+사장|company president; boss|
+너희|you (plural)|
+돌아가다|go back|
+바뀌다|change; be changed|
+아프다|hurt; be sick|
+밑|bottom; under|
+주무시다|sleep (honorific)|
+주일|week|
+지키다|keep; protect|
+계시다|be (honorific)|
+빠지다|fall into; fall out|
+올리다|raise; put up|
+끼다|wear (glasses, gloves)|
+유리|glass|
+성적|grades; results|
+즐기다|enjoy|
+제목|title|
+낳다|give birth|
+신호|signal|
+싸다|be cheap; wrap|
+아가씨|young woman|
+틀다|turn on|
+접다|fold|
+밝다|be bright|
+끊다|cut; hang up; quit|
+알아보다|find out; recognise|
+우선|first; first of all|
+평소|usual times|
+걸리다|take (time); be caught|
+교환|exchange|
+단순|simplicity|
+뜨다|rise; open (eyes)|
+통화|phone call|
+따로|separately|
+움직이다|move|
+환영|welcome|
+가까이|near|
+익숙하다|be familiar|
+가리키다|point to|
+고향|hometown|
+자식|child|
+전공|major (field of study)|
+세우다|stand up; build; stop|
+켜다|turn on|
+꺼내다|take out|
+신부|bride|
+맞추다|adjust; match; order|
+어울리다|suit; go well with|
+키우다|raise; grow|
+이기다|win|
+그분|that person (polite)|
+식당|restaurant|
+심하다|be severe|
+인형|doll|
+짜다|be salty; squeeze|
+남기다|leave behind|
+선배|senior|
+열리다|open; be held|
+-이리되다
+-중심하다
+-중심되다
+-어떠하다
+-지수
+-대다
+작품|work; piece of art|
+상대|opponent; the other party|
+국가|country; state|
+지지|support; approval|
+이루다|achieve; form|

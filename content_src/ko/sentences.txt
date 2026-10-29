@@ -1,0 +1,60 @@
+# Authored example sentences for the first levels: polite style, short. ko|en|level
+저는 학생이에요.|I am a student.|1
+이름이 뭐예요?|What is your name?|1
+제 이름은 민수예요.|My name is Minsu.|1
+만나서 반갑습니다.|Nice to meet you.|1
+저는 한국 사람이 아니에요.|I am not Korean.|1
+이것은 책이에요.|This is a book.|1
+그것은 뭐예요?|What is that?|1
+여기가 학교예요.|This is the school.|1
+화장실이 어디예요?|Where is the toilet?|1
+지금 몇 시예요?|What time is it now?|1
+오늘은 월요일이에요.|Today is Monday.|1
+저는 물을 마셔요.|I drink water.|1
+밥을 먹어요.|I eat rice.|1
+커피를 좋아해요.|I like coffee.|1
+학교에 가요.|I go to school.|1
+집에 와요.|I come home.|1
+친구를 만나요.|I meet a friend.|1
+한국어를 공부해요.|I study Korean.|1
+책을 읽어요.|I read a book.|1
+음악을 들어요.|I listen to music.|1
+영화를 봐요.|I watch a movie.|1
+날씨가 좋아요.|The weather is good.|1
+이 가방은 커요.|This bag is big.|1
+사과가 맛있어요.|The apple is delicious.|1
+시간이 없어요.|I have no time.|1
+돈이 있어요?|Do you have money?|1
+선생님은 친절해요.|The teacher is kind.|1
+우리는 친구예요.|We are friends.|1
+내일 만나요.|See you tomorrow.|1
+어제 비가 왔어요.|It rained yesterday.|1
+얼마예요?|How much is it?|1
+이거 주세요.|Please give me this one.|1
+천천히 말해 주세요.|Please speak slowly.|1
+다시 한번 말해 주세요.|Please say it once more.|1
+잘 모르겠어요.|I do not know.|1
+괜찮아요.|It is okay.|1
+저는 아침에 일찍 일어나요.|I get up early in the morning.|2
+주말에 보통 뭐 해요?|What do you usually do at the weekend?|2
+어제 친구하고 영화를 봤어요.|Yesterday I watched a movie with a friend.|2
+내일 시험이 있어서 공부해야 해요.|I have an exam tomorrow, so I have to study.|2
+이 옷은 조금 비싸요.|These clothes are a little expensive.|2
+버스를 타고 회사에 가요.|I take the bus to work.|2
+한국 음식을 먹어 봤어요?|Have you tried Korean food?|2
+김치는 맵지만 맛있어요.|Kimchi is spicy but delicious.|2
+저는 수영을 할 수 있어요.|I can swim.|2
+사진을 찍어도 돼요?|May I take a photo?|2
+지하철역까지 걸어서 십 분 걸려요.|It takes ten minutes to walk to the subway station.|2
+방이 깨끗하고 조용해요.|The room is clean and quiet.|2
+약속 시간에 늦었어요.|I was late for the appointment.|2
+전화번호를 가르쳐 주세요.|Please tell me your phone number.|2
+창문을 열어 주세요.|Please open the window.|2
+배가 아파서 병원에 갔어요.|My stomach hurt, so I went to the hospital.|2
+날씨가 추우니까 코트를 입으세요.|It is cold, so put on a coat.|2
+저는 매일 운동해요.|I exercise every day.|2
+한국 노래를 자주 들어요.|I often listen to Korean songs.|2
+부모님께 편지를 썼어요.|I wrote a letter to my parents.|2
+생일 축하해요!|Happy birthday!|2
+길을 잃어버렸어요.|I got lost.|2
+여행을 가고 싶어요.|I want to go travelling.|2
