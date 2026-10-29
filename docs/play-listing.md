@@ -38,6 +38,7 @@ SPEAK ENGLISH MORE CLEARLY
 LEARN TO WRITE
 - Trace Chinese characters stroke by stroke, with hints and an animated stroke order
 - Type German words and practise the special letters ä, ö, ü and ß
+- Type Korean words in Hangul
 - Pick the right article for every German noun
 
 SHORT LESSONS THAT STICK
