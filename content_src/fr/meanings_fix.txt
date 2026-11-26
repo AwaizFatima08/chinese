@@ -1,0 +1,22 @@
+# pos|word|meanings: hand fixes, loaded after meanings.txt (never overwritten by fr_apply_review.py)
+noun|cœur|heart
+noun|piscine|swimming pool
+noun|carotte|carrot
+noun|écharpe|scarf
+noun|yaourt|yoghurt
+verb|télécharger|to download
+adjective|d'habitude|usually
+interjection|félicitations|congratulations
+noun|internet|internet
+noun|immeuble|building; block of flats
+noun|classe|class; grade
+noun|toilettes|toilet; restroom
+noun|salon|living room; lounge
+noun|billet|ticket; banknote
+verb|laver|to wash
+noun|ticket|ticket; receipt
+noun|croissant|croissant
+noun|marché|market
+noun|sang|blood
+noun|tennis|tennis
+adverb|tout droit|straight ahead

@@ -24,11 +24,12 @@ int seconds(Exercise e) => switch (e) {
 };
 
 void main() {
-  for (final lang in ['zh', 'de', 'ko']) {
+  for (final lang in ['zh', 'de', 'ko', 'fr']) {
     group('pack $lang', () => packTests(lang));
   }
   germanTests();
   koreanTests();
+  frenchTests();
 }
 
 void germanTests() {
@@ -104,6 +105,108 @@ void germanTests() {
   });
 }
 
+void frenchTests() {
+  group('French specifics', () {
+    late LanguageContent content;
+    late ExerciseBuilder builder;
+
+    setUpAll(() async {
+      content = await LanguageContent.load('fr', bundle: FileAssetBundle());
+      builder = ExerciseBuilder(
+        content,
+        LanguageTools.forPack(content.pack, content.words.values),
+      );
+    });
+
+    test('the pack declares its articles, accent keys and accent folding', () {
+      expect(content.pack.articles, ['un', 'une']);
+      expect(content.pack.specialKeys, contains('é'));
+      expect(content.pack.specialKeys, contains('ç'));
+      expect(content.pack.typingFold, 'accents');
+      expect(content.pack.ttsLocale, 'fr-FR');
+      expect(content.pack.hasRomanization, isFalse);
+    });
+
+    test('nouns carry un or une, the lemma and a note for odd plurals', () {
+      final nouns = content.allWords.where((w) => w.article != null);
+      expect(nouns.length, greaterThan(2800));
+      for (final w in nouns) {
+        expect(w.text, '${w.article} ${w.lemma}');
+        expect(const {'un', 'une'}, contains(w.article));
+      }
+      expect(
+        nouns.where((w) => w.note.startsWith('Plural: les ')).length,
+        greaterThan(30),
+      );
+      final maison = content.allWords.firstWhere((w) => w.lemma == 'maison');
+      expect(maison.text, 'une maison');
+      final chat = content.allWords.firstWhere((w) => w.lemma == 'chat');
+      expect(chat.text, 'un chat');
+    });
+
+    test(
+      'every word has a meaning, no romanization, and level 1 has examples',
+      () {
+        for (final w in content.allWords) {
+          expect(w.meanings, isNotEmpty, reason: w.text);
+          expect(w.meanings.first.trim(), isNotEmpty, reason: w.text);
+          expect(w.romanization, isEmpty);
+        }
+        final a1 = content.allWords.where((w) => w.level == 1);
+        final withExample = a1.where((w) => w.exampleIds.isNotEmpty).length;
+        expect(withExample, greaterThan(a1.length * 0.97));
+      },
+    );
+
+    test('vocabulary lessons practise articles and spelling, not strokes', () {
+      var articles = 0;
+      var typed = 0;
+      var strokes = 0;
+      for (final lesson in content.levelByNumber(1)!.lessons) {
+        if (lesson.type != LessonType.vocab) continue;
+        final ex = builder.forLesson(lesson, seed: 7);
+        articles += ex
+            .whereType<ChoiceExercise>()
+            .where((e) => e.kind == ChoiceKind.article)
+            .length;
+        typed += ex.whereType<TypeExercise>().length;
+        strokes += ex.whereType<WriteExercise>().length;
+      }
+      expect(articles, greaterThan(30));
+      expect(typed, greaterThan(80));
+      expect(strokes, 0);
+    });
+
+    test('article questions offer un and une with one right answer', () {
+      // the first A2 lesson holds numbers and phrases; take one with nouns
+      final lesson = content
+          .levelByNumber(2)!
+          .lessons
+          .where((l) => l.type == LessonType.vocab)
+          .firstWhere(
+            (l) => l.wordIds.any((id) => content.words[id]!.article != null),
+          );
+      final ex = builder
+          .forLesson(lesson, seed: 3)
+          .whereType<ChoiceExercise>()
+          .where((e) => e.kind == ChoiceKind.article);
+      expect(ex, isNotEmpty);
+      for (final e in ex) {
+        expect(e.options, ['un', 'une']);
+        expect(e.options[e.answerIndex], e.word.article);
+      }
+    });
+
+    test('grammar points have 3 or 4 examples, quizzes and order tiles', () {
+      expect(content.grammar.length, 60);
+      for (final g in content.grammar.values) {
+        expect(g.examples.length, inInclusiveRange(3, 4), reason: g.id);
+        expect(g.id, startsWith('f'));
+      }
+    });
+  });
+}
+
 void packTests(String lang) {
   late LanguageContent content;
   late ExerciseBuilder builder;
@@ -142,9 +245,10 @@ void packTests(String lang) {
           expect(ex, isNotEmpty, reason: lesson.id);
           for (final e in ex) {
             if (e is ChoiceExercise) {
+              // gender questions offer the articles only (French: un, une)
               expect(
                 e.options.length,
-                greaterThanOrEqualTo(3),
+                greaterThanOrEqualTo(e.kind == ChoiceKind.article ? 2 : 3),
                 reason: '${lesson.id} ${e.kind} ${e.word.text}',
               );
               expect(

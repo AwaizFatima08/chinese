@@ -10,6 +10,18 @@
   "hasTones": false,
   "hasStrokeWriting": false,
   "hasGender": true,
+  "articles": [
+    "der",
+    "die",
+    "das"
+  ],
+  "specialKeys": [
+    "ä",
+    "ö",
+    "ü",
+    "ß"
+  ],
+  "typingFold": "de",
   "typingPractice": true,
   "hasRomanization": false,
   "colorCoding": "genders",

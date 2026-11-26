@@ -6,26 +6,28 @@ Console app id 4974727162267848659. Privacy policy: https://tools.homilabs.org/l
 Lingo15: Learn A Language
 
 ## Short description (max 80)
-Chinese, German, Korean and English speaking: short lessons, 15 min a day.
+Chinese, German, Korean, French and English speaking in 15 min a day.
 
 ## Full description (max 4000)
-Lingo15 teaches Chinese, German and Korean in short daily lessons, and helps English speakers sound clearer. Fifteen minutes a day: listen, speak, write and review, then stop. No streak pressure, no endless scrolling.
+Lingo15 teaches Chinese, German, Korean and French in short daily lessons, and helps English speakers sound clearer. Fifteen minutes a day: listen, speak, write and review, then stop. No streak pressure, no endless scrolling.
 
-FOUR WAYS TO USE IT
+FIVE WAYS TO USE IT
 - Learn Chinese (Mandarin) from HSK 1 to HSK 6
 - Learn German from A1 to C2
 - Learn Korean from TOPIK 1 to TOPIK 6
+- Learn French from A1 to C2
 - Polish your spoken English: pronunciation, word stress, intonation and conversation
 
-CHINESE, GERMAN AND KOREAN
+CHINESE, GERMAN, KOREAN AND FRENCH
 - Chinese with pinyin, tone colours and stroke-by-stroke writing
 - German with der, die and das colour coding
 - Korean with romanization, Hangul typing, grammar notes and over 7,000 words, from first greetings to formal and professional Korean
+- French with un and une colour coding, accent keys, over 6,000 words and 60 grammar points, from first greetings to advanced French
 - Switch language any time in Settings. Your progress is kept for each language.
 
 LEARN BY HEARING AND SPEAKING
 - Every word and sentence is read aloud by your phone's voice, at normal or slow speed
-- Say the word yourself and get a quick check of your pronunciation (Chinese, German and Korean)
+- Say the word yourself and get a quick check of your pronunciation (Chinese, German, Korean and French)
 - Shadow whole sentences to build rhythm and confidence
 
 SPEAK ENGLISH MORE CLEARLY
@@ -39,7 +41,8 @@ LEARN TO WRITE
 - Trace Chinese characters stroke by stroke, with hints and an animated stroke order
 - Type German words and practise the special letters ä, ö, ü and ß
 - Type Korean words in Hangul
-- Pick the right article for every German noun
+- Type French words with accent keys (é, è, ç, œ and more)
+- Pick the right article for every German and French noun
 
 SHORT LESSONS THAT STICK
 - Each lesson takes about 10 minutes and the app gently reminds you to stop at 15

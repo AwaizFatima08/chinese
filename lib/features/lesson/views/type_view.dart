@@ -13,6 +13,40 @@ import '../../../l10n/l10n.dart';
 import '../exercise.dart';
 import 'view_support.dart';
 
+/// Comparison form: case-insensitive, extra spaces ignored, and the
+/// transliterations ae/oe/ue/ss accepted for ä/ö/ü/ß.
+String foldGerman(String s) => s
+    .trim()
+    .toLowerCase()
+    .replaceAll(RegExp(r'\s+'), ' ')
+    .replaceAll('ä', 'ae')
+    .replaceAll('ö', 'oe')
+    .replaceAll('ü', 'ue')
+    .replaceAll('ß', 'ss');
+
+const _accentFrom = 'àâäéèêëîïôöùûüÿçœæ';
+const _accentTo = 'aaaeeeeiioouuuyc';
+
+/// Comparison form for French: as [fold], and a missing accent is accepted
+/// (the learner is told to mind it). œ and æ become oe and ae.
+String foldAccents(String s) {
+  final b = StringBuffer();
+  for (final ch in s.trim().toLowerCase().replaceAll('’', "'").runes) {
+    final c = String.fromCharCode(ch);
+    final i = _accentFrom.indexOf(c);
+    if (c == 'œ') {
+      b.write('oe');
+    } else if (c == 'æ') {
+      b.write('ae');
+    } else if (i >= 0 && i < _accentTo.length) {
+      b.write(_accentTo[i]);
+    } else {
+      b.write(c);
+    }
+  }
+  return b.toString().replaceAll(RegExp(r'\s+'), ' ');
+}
+
 /// Spelling practice: hear a word and type it.
 class TypeView extends ConsumerStatefulWidget {
   const TypeView({super.key, required this.exercise, required this.onAnswered});
@@ -30,13 +64,13 @@ class _TypeViewState extends ConsumerState<TypeView> {
   bool _checked = false;
   bool _correct = false;
 
-  /// Letters a non-German keyboard makes awkward; only for Latin-script packs.
-  static const _germanSpecial = ['ä', 'ö', 'ü', 'ß'];
-
+  /// Letters a phone keyboard makes awkward (German umlauts, French
+  /// accents), as listed by the pack.
   List<String> get _special =>
-      ref.read(contentProvider).value?.pack.script == 'latin'
-      ? _germanSpecial
-      : const [];
+      ref.read(contentProvider).value?.pack.specialKeys ?? const [];
+
+  String get _foldMode =>
+      ref.read(contentProvider).value?.pack.typingFold ?? '';
 
   @override
   void initState() {
@@ -53,16 +87,14 @@ class _TypeViewState extends ConsumerState<TypeView> {
     super.dispose();
   }
 
-  /// Comparison form: case-insensitive, extra spaces ignored, and the
-  /// transliterations ae/oe/ue/ss accepted for ä/ö/ü/ß.
-  static String fold(String s) => s
-      .trim()
-      .toLowerCase()
-      .replaceAll(RegExp(r'\s+'), ' ')
-      .replaceAll('ä', 'ae')
-      .replaceAll('ö', 'oe')
-      .replaceAll('ü', 'ue')
-      .replaceAll('ß', 'ss');
+  String _compare(String s) =>
+      _foldMode == 'accents' ? foldAccents(s) : foldGerman(s);
+
+  /// The typed text equals the word letter for letter (case aside), so no
+  /// accent was missed.
+  bool get _exactAccents =>
+      _controller.text.trim().toLowerCase().replaceAll('’', "'") ==
+      widget.exercise.word.text.toLowerCase();
 
   void _insert(String letter) {
     final value = _controller.value;
@@ -88,7 +120,7 @@ class _TypeViewState extends ConsumerState<TypeView> {
 
   void _check() {
     final word = widget.exercise.word;
-    final ok = fold(_controller.text) == fold(word.text);
+    final ok = _compare(_controller.text) == _compare(word.text);
     _focus.unfocus();
     setState(() {
       _checked = true;
@@ -105,10 +137,13 @@ class _TypeViewState extends ConsumerState<TypeView> {
     final word = widget.exercise.word;
     final hangul = ref.read(contentProvider).value?.pack.script == 'hangul';
     final canCheck = _controller.text.trim().isNotEmpty && !_checked;
+    final accentSlip =
+        _checked && _correct && _foldMode == 'accents' && !_exactAccents;
     final capitalSlip =
         _checked &&
         _correct &&
         word.article != null &&
+        _foldMode == 'de' &&
         _controller.text.trim().isNotEmpty &&
         _controller.text.trim().split(' ').last[0] ==
             _controller.text.trim().split(' ').last[0].toLowerCase();
@@ -208,6 +243,15 @@ class _TypeViewState extends ConsumerState<TypeView> {
                 ),
                 if (word.note.isNotEmpty)
                   Text(word.note, style: context.text.bodyMedium),
+                if (accentSlip)
+                  Padding(
+                    padding: const EdgeInsets.only(top: 6),
+                    child: Text(
+                      l.exTypeAccents,
+                      textAlign: TextAlign.center,
+                      style: context.text.bodyMedium,
+                    ),
+                  ),
                 if (capitalSlip)
                   Padding(
                     padding: const EdgeInsets.only(top: 6),

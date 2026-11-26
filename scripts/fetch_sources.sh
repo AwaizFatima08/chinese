@@ -53,3 +53,18 @@ cd data/raw/ko
 curl -sSL -o kor_sentences.tsv.bz2 https://downloads.tatoeba.org/exports/per_language/kor/kor_sentences.tsv.bz2
 curl -sSL -o kor-eng_links.tsv.bz2 https://downloads.tatoeba.org/exports/per_language/kor/kor-eng_links.tsv.bz2
 cd ../../..
+
+# ---- French pack (data/raw/fr) ------------------------------------------------
+#   Lexique 3.83 (CC BY-SA 4.0: frequencies and every inflected form), English Wiktionary's
+#   French entries as data (kaikki.org, CC BY-SA 4.0: meanings, gender, plurals; ~590 MB) and
+#   Tatoeba French sentences with English links (CC BY 2.0 FR).
+#   FLELex (the CEFR-graded French list) is CC BY-NC-SA and must not be used in this app.
+#   Build with: .venv/bin/python scripts/build_content_fr.py   (see docs/french.md)
+mkdir -p "$RAW/fr"
+cd "$RAW/fr"
+[ -f Lexique383.zip ] || curl -sSL -o Lexique383.zip http://www.lexique.org/databases/Lexique383/Lexique383.zip
+[ -d lexique ] || unzip -q Lexique383.zip -d lexique
+[ -f kaikki-French.jsonl ] || curl -sSL -o kaikki-French.jsonl https://kaikki.org/dictionary/French/kaikki.org-dictionary-French.jsonl
+curl -sSL -o fra_sentences.tsv.bz2 https://downloads.tatoeba.org/exports/per_language/fra/fra_sentences.tsv.bz2
+curl -sSL -o fra-eng_links.tsv.bz2 https://downloads.tatoeba.org/exports/per_language/fra/fra-eng_links.tsv.bz2
+ls -la "$RAW/fr"

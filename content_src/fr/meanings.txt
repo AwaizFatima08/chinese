@@ -1,0 +1,3266 @@
+# pos|word|meanings (review pass): replaces the Wiktionary meanings
+phrase|salut|hi; hello; bye
+pronoun|quoi|what
+verb|être|to be
+verb|avoir|to have
+verb|faire|to do; to make
+verb|dire|to say; to tell
+verb|aller|to go
+verb|pouvoir|to be able to; can; may
+verb|savoir|to know; to know how to
+verb|vouloir|to want; to wish
+verb|prendre|to take; to catch
+verb|parler|to speak; to talk
+verb|suivre|to follow
+verb|passer|to pass; to spend time
+adjective|petit|small; little
+noun|jour|day
+verb|aimer|to like; to love
+verb|trouver|to find; to think
+adjective|bon|good; right
+verb|regarder|to look at; to watch
+verb|laisser|to leave; to let
+verb|donner|to give
+verb|attendre|to wait for; to expect
+verb|arriver|to arrive; to happen
+noun|vie|life
+adjective|seul|alone; only; lonely
+verb|rester|to stay; to remain
+noun|père|father
+noun|main|hand
+verb|sortir|to go out; to come out; to take out
+verb|comprendre|to understand; to include
+verb|partir|to leave; to go away
+noun|enfant|child
+verb|entendre|to hear
+noun|œil|eye
+verb|arrêter|to stop; to arrest
+noun|tête|head
+adjective|beau|beautiful; handsome; nice
+noun|coup|blow; hit; shot
+adjective|sûr|sure; certain; safe
+verb|tenir|to hold; to keep
+noun|dieu|god
+adjective|vrai|true; real
+noun|air|air; tune
+verb|chercher|to look for; to seek
+verb|revenir|to come back; to return
+noun|moment|moment; while
+noun|gens|people
+noun|monsieur|sir; Mr; gentleman
+verb|rendre|to give back; to make; to return
+verb|finir|to finish; to end
+noun|porte|door; gate
+noun|besoin|need
+verb|ouvrir|to open; to turn on
+verb|essayer|to try; to try on
+verb|jouer|to play; to gamble
+verb|commencer|to begin; to start
+adjective|jeune|young
+noun|côté|side
+verb|tirer|to pull; to shoot; to draw
+noun|mot|word; note
+verb|écouter|to listen to; to listen
+noun|fait|fact; act
+noun|raison|reason
+noun|place|place; square; seat
+noun|eau|water
+verb|sembler|to seem; to appear
+noun|histoire|story; history
+verb|retrouver|to find again; to meet up
+noun|chambre|bedroom; room
+noun|fils|son
+conjunction|car|because; for
+noun|accord|agreement; chord
+noun|pied|foot
+noun|travail|work; job
+adjective|juste|fair; right
+noun|argent|money; silver
+noun|affaire|matter; deal; business
+verb|travailler|to work; to study
+verb|lire|to read
+verb|poser|to put down; to ask; to pose
+verb|servir|to serve; to be useful
+verb|quitter|to leave; to quit
+verb|garder|to keep; to look after
+verb|plaire|to please; to appeal to
+noun|frère|brother
+verb|occuper|to occupy; to take up
+noun|peine|sorrow; difficulty; sentence
+verb|tourner|to turn; to rotate; to film
+noun|suite|continuation; sequel
+noun|train|train
+noun|point|point; full stop; dot
+noun|nouveau|newcomer; something new
+noun|fin|end; ending
+noun|garçon|boy; young man
+verb|jeter|to throw; to throw away
+noun|instant|moment; instant
+verb|envoyer|to send
+noun|façon|way; manner
+verb|payer|to pay; to pay for
+noun|madame|madam; Mrs; lady
+noun|type|type; guy; kind
+noun|tour|turn; tour; walk
+noun|feu|fire; traffic light
+noun|envie|desire; urge; envy
+verb|paraître|to seem; to appear
+noun|force|strength; force
+noun|ordre|order; command
+noun|bout|end; tip; bit
+adjective|mauvais|bad; wrong
+verb|manquer|to miss; to lack
+noun|chance|luck; chance
+noun|pays|country; land
+noun|lieu|place
+noun|route|road; route
+verb|fermer|to close; to shut
+verb|compter|to count; to intend
+noun|table|table
+verb|importer|to matter; to import
+verb|décider|to decide
+verb|recevoir|to receive; to get; to host
+verb|reprendre|to resume; to take back
+verb|acheter|to buy
+noun|cause|cause; reason
+verb|agir|to act
+noun|chef|boss; chef; leader
+noun|pièce|room; coin; piece
+verb|valoir|to be worth
+noun|fond|bottom; back
+noun|chien|dog
+noun|soleil|sun; sunshine
+noun|partie|part; game
+preposition|dès|from; as early as
+preposition|près|near; close
+verb|offrir|to offer; to give
+noun|lumière|light
+adverb|autant|as much; so much
+adverb|fort|strongly; loudly
+verb|battre|to beat; to hit
+verb|pousser|to push; to grow; to urge on
+noun|reste|rest; remainder
+noun|sorte|kind; sort
+noun|genre|kind; genre; gender
+noun|bois|wood; woods
+noun|droit|right; law
+noun|face|face; side
+noun|esprit|mind; spirit; wit
+verb|apporter|to bring
+adjective|pauvre|poor
+verb|prier|to pray; to beg
+noun|jeu|game; play
+verb|reconnaître|to recognize; to admit
+verb|permettre|to allow; to permit
+determiner|aucun|no; not any
+noun|journée|day
+verb|pleurer|to cry; to weep
+adverb|tellement|so; so much
+verb|disparaître|to disappear; to vanish
+verb|remettre|to put back; to postpone
+noun|café|coffee; cafe
+noun|chemin|path; way
+verb|emmener|to take; to take along
+verb|crier|to shout; to scream
+noun|parent|parent; relative
+adjective|cher|expensive; dear
+verb|frapper|to hit; to knock
+verb|préparer|to prepare; to make
+noun|service|service; favor
+pronoun|l'un|one
+noun|bruit|noise; rumor
+noun|regard|look; gaze
+noun|sens|meaning; sense; direction
+noun|cours|class; course
+noun|salle|room; hall
+verb|excuser|to excuse; to forgive
+verb|découvrir|to discover; to find out
+noun|papier|paper
+verb|sauver|to save; to rescue
+verb|ressembler|to resemble; to look like
+verb|approcher|to approach; to come near
+verb|revoir|to see again; to review
+noun|effet|effect
+verb|présenter|to introduce; to present
+noun|retour|return
+verb|couper|to cut
+noun|doigt|finger
+verb|taire|to keep quiet; to be silent
+noun|âme|soul; spirit
+verb|voler|to steal; to fly
+verb|empêcher|to prevent; to stop
+adjective|simple|simple; easy
+noun|docteur|doctor
+noun|papa|dad; daddy
+adjective|pareil|same; similar
+adjective|important|important; considerable
+noun|coin|corner; spot
+noun|attention|attention; care
+verb|répéter|to repeat; to rehearse
+noun|maître|master; teacher
+adjective|certain|certain; sure
+verb|ramener|to bring back; to take back
+verb|promettre|to promise
+verb|avancer|to advance; to move forward
+noun|parole|word; speech
+noun|rapport|report; relationship
+noun|bord|edge; side
+noun|milieu|middle; environment
+verb|amener|to bring
+adjective|difficile|difficult; hard
+verb|amuser|to amuse; to entertain
+verb|ignorer|to not know; to be unaware of; to ignore
+noun|dame|lady; queen
+noun|forme|shape; form; fitness
+verb|sauter|to jump; to skip
+noun|espèce|kind; species
+noun|peau|skin; hide
+noun|copain|friend; boyfriend
+noun|couleur|color
+noun|faute|mistake; fault
+verb|réussir|to succeed; to pass
+adjective|bas|low
+noun|image|picture; image
+adjective|content|happy; pleased
+verb|lâcher|to let go; to release
+noun|confiance|trust; confidence
+verb|casser|to break
+conjunction|sinon|otherwise; or else
+adverb|debout|standing; upright
+noun|ligne|line; route
+verb|habiter|to live; to inhabit
+verb|marier|to marry; to get married
+noun|or|gold
+verb|abandonner|to give up; to abandon
+verb|terminer|to finish; to end
+noun|capitaine|captain
+noun|impression|impression; feeling
+verb|mener|to lead
+adjective|drôle|funny; strange
+verb|assurer|to ensure; to insure; to assure
+noun|prix|price; prize
+verb|enlever|to remove; to take off
+adjective|faux|false; wrong; fake
+adjective|haut|high; tall
+adjective|grave|serious; grave
+adverb|exactement|exactly
+noun|nez|nose
+noun|signe|sign
+adverb|doucement|gently; softly
+noun|mariage|wedding; marriage
+noun|plan|plan; map
+verb|rejoindre|to join; to meet up with
+adjective|doux|soft; mild; gentle
+noun|robe|dress
+noun|chat|cat
+noun|cuisine|kitchen; cooking; cuisine
+adjective|malade|sick; ill
+noun|avion|plane; airplane
+adjective|chaud|hot; warm
+noun|pain|bread
+noun|clé|key; wrench
+noun|pluie|rain
+noun|chaise|chair
+noun|chaussure|shoe
+noun|chemise|shirt; folder
+noun|lait|milk
+noun|repas|meal
+noun|gare|train station; station
+noun|pomme|apple
+noun|neige|snow
+noun|déjeuner|lunch
+noun|viande|meat
+noun|œuf|egg
+noun|vélo|bike; bicycle
+noun|sel|salt
+noun|pull|sweater; pullover
+noun|banane|banana
+noun|petit déjeuner|breakfast
+phrase|tout à l'heure|later; a while ago
+phrase|ça fait|that makes; it has been
+conjunction|pourtant|yet; even so
+pronoun|celui|the one; that one
+pronoun|y|there; to it
+pronoun|se|oneself; each other
+verb|devoir|to have to; to owe; must
+verb|falloir|to be necessary; to have to
+verb|croire|to believe; to think
+verb|penser|to think; to reflect
+verb|demander|to ask; to request
+verb|connaître|to know; to be familiar with
+verb|perdre|to lose; to waste
+verb|tomber|to fall; to drop
+adjective|dernier|last; latest
+verb|porter|to wear; to carry
+verb|rentrer|to go home; to go back
+verb|oublier|to forget; to leave behind
+noun|corps|body; corpse
+verb|marcher|to walk; to work
+verb|répondre|to answer; to reply
+verb|monter|to go up; to climb
+verb|aider|to help
+verb|changer|to change; to exchange
+verb|montrer|to show; to point out
+adjective|plein|full; plenty of
+verb|retourner|to go back; to return; to turn over
+verb|descendre|to go down; to get off; to take down
+verb|gagner|to win; to earn
+verb|espérer|to hope
+noun|lettre|letter
+verb|courir|to run; to rush
+adjective|propre|own; clean
+noun|cheveu|hair
+noun|mer|sea
+noun|bureau|desk; office
+verb|conduire|to drive; to lead
+adjective|libre|free; available
+noun|journal|newspaper; diary
+noun|dos|back
+verb|chanter|to sing
+verb|vendre|to sell
+noun|patron|boss; owner
+noun|hôtel|hotel; mansion
+noun|voyage|trip; journey
+noun|arbre|tree
+noun|vent|wind
+noun|fleur|flower
+noun|carte|card; map; menu
+noun|fête|party; holiday; festival
+noun|bonheur|happiness; good luck
+noun|pierre|stone; rock
+noun|sujet|subject; topic
+noun|vue|view; sight; eyesight
+verb|échapper|to escape
+adjective|gentil|kind; nice
+verb|lancer|to throw; to launch
+noun|scène|stage; scene
+noun|propos|remark; subject
+verb|jurer|to swear
+verb|cesser|to stop; to cease
+verb|maintenir|to maintain; to keep
+noun|peuple|people; nation
+noun|sentiment|feeling; sentiment
+noun|boîte|box; can
+noun|garde|guard; custody
+verb|brûler|to burn
+noun|balle|ball; bullet
+verb|remarquer|to notice; to remark
+verb|remonter|to go back up; to cheer up
+noun|président|president; chairman
+verb|charger|to load; to charge; to entrust
+adjective|ancien|former; old
+adjective|entier|whole; entire
+noun|camp|camp; side
+noun|geste|gesture; move
+adjective|tranquille|quiet; calm
+noun|cour|courtyard; court
+noun|ombre|shadow; shade
+noun|médecin|doctor
+verb|serrer|to squeeze; to tighten
+verb|réfléchir|to think; to reflect
+verb|retenir|to hold back; to remember
+noun|bateau|boat; ship
+verb|tenter|to try; to tempt
+verb|rouler|to drive; to roll
+verb|risquer|to risk
+noun|secret|secret
+verb|obliger|to force; to oblige
+noun|trou|hole
+noun|aide|help
+noun|odeur|smell
+noun|réponse|answer; reply
+verb|éviter|to avoid
+verb|prévenir|to warn; to inform
+adjective|prochain|next
+noun|époque|era; period
+verb|protéger|to protect
+noun|présent|present; gift
+noun|dent|tooth
+noun|seigneur|lord
+preposition|sauf|except
+noun|avis|opinion; notice
+verb|filer|to dash off; to spin
+noun|moyen|way; means
+preposition|malgré|despite; in spite of
+adjective|vide|empty
+noun|courant|current; draft
+adjective|étrange|strange; odd
+verb|arranger|to arrange; to fix
+noun|pensée|thought
+verb|ajouter|to add
+noun|langue|language; tongue
+verb|adorer|to love; to adore
+noun|honte|shame
+noun|départ|departure; start
+verb|proposer|to suggest; to offer
+verb|emporter|to take away; to win
+verb|fumer|to smoke
+noun|goût|taste
+verb|deviner|to guess
+noun|marche|step; walk
+verb|apercevoir|to glimpse; to notice
+verb|traîner|to drag; to hang around
+verb|reposer|to put back; to rest
+verb|glisser|to slip; to slide
+noun|bête|animal; beast
+verb|utiliser|to use
+noun|intérêt|interest
+verb|retirer|to take off; to withdraw
+noun|soirée|evening; party
+verb|atteindre|to reach; to achieve
+noun|liberté|freedom; liberty
+adjective|terrible|terrible; awful
+noun|camarade|mate; classmate; comrade
+verb|calmer|to calm; to soothe
+verb|supposer|to suppose; to assume
+noun|poste|post office; mail
+verb|annoncer|to announce
+verb|appartenir|to belong
+noun|quartier|neighborhood; district
+noun|conseil|advice; council
+noun|appel|call; appeal
+verb|baisser|to lower; to turn down
+verb|traiter|to treat; to deal with
+verb|séparer|to separate
+noun|poche|pocket
+noun|sol|ground; floor; soil
+verb|recommencer|to start again; to start over
+verb|épouser|to marry
+verb|souhaiter|to wish; to hope
+noun|preuve|proof; evidence
+verb|attaquer|to attack
+verb|supporter|to put up with; to bear; to support
+verb|apparaître|to appear; to show up
+noun|douleur|pain; ache
+noun|genou|knee
+noun|droite|right side; right wing; straight line
+noun|passage|passage; crossing
+verb|poursuivre|to pursue; to continue; to chase
+noun|colère|anger; rage
+adjective|bizarre|strange; odd; weird
+verb|douter|to doubt; to suspect
+verb|sonner|to ring; to sound
+noun|rôle|role; part
+noun|ventre|belly; stomach
+preposition|hors|out of; outside
+verb|surprendre|to surprise
+verb|détruire|to destroy; to demolish
+noun|occasion|opportunity; occasion; chance
+noun|espoir|hope
+noun|front|forehead; front
+noun|fil|thread; wire; yarn
+verb|engager|to hire; to commit; to pledge
+adverb|dessus|on it; on top; above
+noun|cadeau|gift; present
+verb|allumer|to turn on; to light
+adjective|amoureux|in love
+verb|étonner|to surprise; to astonish
+verb|partager|to share; to divide
+verb|diriger|to lead; to manage; to direct
+verb|attraper|to catch; to trap
+verb|pardonner|to forgive; to pardon
+adjective|sec|dry
+verb|arracher|to pull out; to tear off; to uproot
+verb|profiter|to take advantage of; to enjoy
+noun|larme|tear; teardrop
+noun|champ|field
+noun|glace|ice cream; ice; mirror
+verb|mêler|to mix; to mingle
+noun|action|action; deed
+verb|prévoir|to plan; to foresee; to expect
+noun|hasard|chance; coincidence
+noun|bouteille|bottle
+verb|dégager|to clear; to free
+verb|avouer|to confess; to admit
+noun|moitié|half
+noun|retard|delay; lateness
+noun|course|race; errand; run
+verb|fuir|to flee; to run away; to leak
+noun|choix|choice; selection
+verb|tendre|to hold out; to stretch; to tighten
+noun|nature|nature
+verb|couler|to flow; to sink; to pour
+noun|machine|machine; engine
+noun|objet|object; item; purpose
+noun|entrée|entrance; entry; starter
+noun|avance|advance; lead
+noun|bande|strip; band; gang
+noun|mètre|meter
+verb|discuter|to discuss; to talk; to argue
+noun|calme|calm; peace
+verb|déranger|to bother; to disturb
+noun|vêtement|item of clothing; garment
+verb|ressentir|to feel; to sense
+verb|coller|to stick; to glue
+noun|campagne|countryside; campaign
+verb|éloigner|to move away; to distance
+noun|tas|pile; heap; loads
+verb|prêter|to lend
+verb|placer|to put; to place
+noun|billet|ticket; banknote; bill
+adjective|ouvert|open
+noun|malheur|misfortune; unhappiness; bad luck
+verb|appuyer|to press; to lean; to support
+verb|accrocher|to hang; to hook
+noun|pont|bridge
+verb|entraîner|to train; to coach
+noun|diable|devil
+noun|montagne|mountain
+verb|saisir|to grab; to seize; to grasp
+noun|cinéma|cinema; movies
+verb|remplir|to fill; to fill in; to fill up
+noun|arrière|back; rear
+verb|observer|to observe; to watch
+verb|écraser|to crush; to run over; to squash
+noun|rendez-vous|appointment; date; meeting
+verb|relever|to pick up; to raise; to note down
+noun|direction|direction; management
+noun|note|note; grade
+adverb|justement|precisely; just
+noun|chapeau|hat
+noun|trace|trace; track; mark
+noun|centre|center; middle
+noun|escalier|stairs; staircase
+verb|livrer|to deliver; to hand over
+noun|but|goal; aim
+noun|combat|fight; battle; combat
+verb|régler|to settle; to adjust; to pay
+noun|marché|market; deal
+noun|agent|agent; officer
+verb|fixer|to fasten; to set; to stare at
+verb|surveiller|to watch; to monitor; to supervise
+adjective|fier|proud
+noun|voisin|neighbor
+noun|tableau|painting; board; chart
+verb|blesser|to hurt; to wound; to injure
+noun|étoile|star
+verb|vérifier|to check; to verify
+noun|ferme|farm
+verb|causer|to cause; to chat
+noun|sécurité|safety; security
+verb|marquer|to mark; to score
+verb|éteindre|to turn off; to switch off; to put out
+noun|lendemain|next day; day after
+noun|ennui|trouble; boredom; worry
+noun|avocat|lawyer
+noun|recherche|search; research
+noun|fer|iron
+noun|expérience|experience; experiment
+noun|plage|beach
+verb|représenter|to represent
+noun|feuille|leaf; sheet
+verb|éclater|to burst; to break out; to explode
+verb|taper|to hit; to type; to knock
+noun|foi|faith
+noun|herbe|grass; herb; weed
+verb|gêner|to bother; to hinder; to embarrass
+noun|parti|political party; side
+verb|désirer|to want; to desire
+verb|téléphoner|to call; to phone
+noun|paquet|package; packet; pack
+noun|vol|theft; flight
+noun|voie|lane; track; way
+noun|magasin|shop; store
+noun|règle|rule; ruler
+noun|côte|coast; rib; slope
+noun|terrain|land; ground; field
+noun|dossier|file; folder
+verb|fatiguer|to tire; to wear out
+verb|considérer|to consider; to regard as
+noun|tort|wrong; fault
+verb|chasser|to hunt; to chase away
+verb|presser|to squeeze; to press; to hurry
+noun|adresse|address; skill
+verb|allonger|to lengthen; to lay down
+verb|libérer|to free; to release
+noun|système|system
+verb|moquer|to make fun of; to not care
+verb|parvenir|to manage to; to reach
+verb|rapporter|to bring back; to report; to yield
+verb|accorder|to grant; to give
+noun|volonté|will; willpower; wish
+noun|meilleur|better; best
+adverb|désormais|from now on; now
+adjective|désolé|sorry
+noun|témoin|witness
+verb|apprécier|to appreciate; to like
+verb|briser|to break; to shatter
+noun|ministre|minister
+verb|dépasser|to pass; to exceed; to overtake
+verb|déposer|to put down; to drop off; to deposit
+adverb|certainement|certainly; definitely
+noun|taille|size; height; waist
+pronoun|celui-ci|this one
+verb|attacher|to tie; to fasten; to attach
+verb|virer|to fire; to turn
+verb|piquer|to sting; to prick
+noun|horreur|horror; awful thing
+verb|signifier|to mean; to signify
+adjective|merveilleux|wonderful; marvelous
+noun|couple|couple; pair
+adjective|entendu|agreed; understood
+noun|mine|mine; pencil lead; appearance
+noun|foule|crowd; large number
+verb|saluer|to greet; to wave to
+noun|époux|husband; spouse
+verb|déclarer|to declare; to state
+noun|camion|truck; lorry
+verb|adresser|to address; to direct
+verb|grandir|to grow up; to grow
+noun|taxi|taxi; cab
+verb|éprouver|to feel; to experience; to test
+noun|passion|passion; enthusiasm
+noun|patte|paw; leg
+noun|manteau|coat; overcoat
+noun|chauffeur|driver; chauffeur
+verb|réserver|to book; to reserve
+noun|réunion|meeting; gathering
+noun|parc|park; playpen
+noun|collègue|colleague; coworker
+adjective|fermé|closed; shut
+noun|assiette|plate; dish
+noun|tasse|cup
+noun|orage|thunderstorm; storm
+noun|médicament|medicine; medication
+noun|canapé|sofa; couch
+noun|vendeur|salesman; shop assistant
+verb|cuisiner|to cook
+noun|brosse|brush
+noun|menu|menu; set meal
+noun|profession|profession; occupation
+noun|football|football; soccer
+noun|fourchette|fork
+noun|addition|bill; addition
+noun|boulangerie|bakery
+noun|lunettes|glasses; eyeglasses
+noun|titre|title; heading
+adjective|public|public
+noun|rencontre|meeting; encounter; match
+verb|confier|to entrust; to confide
+noun|costume|suit; costume
+noun|toilette|toilet; restroom
+verb|convenir|to suit; to agree; to be appropriate
+conjunction|soit|or; that is
+noun|amitié|friendship
+noun|chasse|hunting; hunt
+noun|secours|help; aid
+verb|nommer|to name; to appoint
+noun|somme|nap; snooze
+noun|étude|study; studies
+noun|télé|TV; television
+noun|poitrine|chest; breast
+verb|plonger|to dive; to plunge; to dip
+verb|soulever|to lift; to raise; to bring up
+noun|commandant|commander; captain
+noun|arrêt|stop; halt
+verb|balancer|to swing; to throw; to rock
+noun|souffle|breath; puff
+adverb|finalement|finally; in the end
+adjective|nombreux|many; numerous
+verb|renoncer|to give up; to renounce
+noun|gorge|throat; gorge
+noun|défense|defence; ban
+noun|sort|fate; destiny; spell
+noun|caisse|crate; cash register; checkout
+verb|pencher|to lean; to tilt
+verb|convaincre|to convince; to persuade
+verb|menacer|to threaten; to endanger
+noun|demande|request; demand; application
+adverb|aussitôt|immediately; at once
+adjective|sacré|sacred; holy
+verb|réaliser|to achieve; to realize; to direct
+verb|renvoyer|to send back; to fire; to return
+noun|saint|saint; holy man
+adverb|autrement|otherwise; differently
+verb|pendre|to hang; to dangle
+noun|bataille|battle; fight
+noun|directeur|director; manager; principal
+adverb|évidemment|obviously; of course
+adjective|idiot|stupid; idiotic
+verb|étendre|to stretch out; to spread; to hang out
+verb|enfuir|to flee; to run away
+verb|récupérer|to get back; to pick up; to recover
+noun|midi|noon; midday
+noun|queue|tail; line
+verb|prétendre|to claim; to allege
+verb|plaisanter|to joke; to kid
+verb|dessiner|to draw; to sketch; to design
+noun|valeur|value; worth
+pronoun|soi|oneself
+verb|avaler|to swallow; to gulp down
+noun|information|information; news
+noun|appareil|device; camera; appliance
+adverb|également|also; as well; equally
+noun|source|source; spring
+noun|résultat|result; outcome
+adjective|curieux|curious; strange
+verb|organiser|to organize; to arrange
+preposition|durant|during
+noun|terme|term; end; word
+noun|chaîne|chain; channel
+noun|article|article; item
+adjective|malheureux|unhappy; unfortunate
+noun|attaque|attack
+noun|usine|factory; plant
+verb|secouer|to shake
+verb|croiser|to pass; to cross; to run into
+verb|dépendre|to depend
+verb|abattre|to knock down; to shoot down; to cut down
+verb|respecter|to respect; to obey; to comply with
+adjective|vif|lively; bright; sharp
+verb|rompre|to break up; to break; to snap
+verb|vider|to empty; to clear out
+verb|prononcer|to pronounce; to say; to deliver
+noun|couverture|blanket; cover
+noun|piste|track; trail; lead
+noun|élève|pupil; student
+verb|accuser|to accuse; to blame
+noun|naissance|birth
+noun|croix|cross
+adjective|faible|weak; faint; small
+verb|obéir|to obey
+verb|soigner|to treat; to look after; to care for
+verb|effacer|to erase; to delete; to wipe
+verb|ravir|to delight; to charm
+noun|aile|wing; fender
+adjective|large|wide; broad
+verb|fouiller|to search; to rummage
+noun|peinture|painting; paint
+noun|grâce|grace; favour; thanks
+verb|rassurer|to reassure; to calm
+noun|cellule|cell
+verb|indiquer|to indicate; to show; to point out
+verb|révéler|to reveal; to show
+noun|parfum|perfume; scent; flavour
+verb|condamner|to sentence; to condemn
+noun|fauteuil|armchair; seat
+noun|génie|genius; genie
+adjective|précis|precise; specific; exact
+verb|trahir|to betray
+noun|flamme|flame
+verb|faillir|to almost do; to fail
+verb|fabriquer|to make; to manufacture
+noun|toile|canvas; cloth; web
+noun|poussière|dust
+noun|presse|press; newspapers
+adjective|commun|common; shared
+verb|assister|to attend; to assist; to help
+noun|boule|ball; scoop
+noun|corde|rope; string
+adjective|formidable|great; fantastic; wonderful
+noun|puissance|power; strength
+noun|plat|dish; course
+verb|imposer|to impose; to force
+verb|supplier|to beg; to implore
+noun|repos|rest; peace
+verb|rater|to miss; to fail
+verb|enterrer|to bury
+adjective|méchant|mean; naughty; nasty
+noun|humeur|mood; temper
+adjective|nerveux|nervous; tense; anxious
+noun|goutte|drop
+adjective|double|double; copy
+verb|dresser|to set up; to raise; to train
+noun|quart|quarter; quarter hour
+noun|compagnon|companion; partner
+noun|roman|novel
+noun|gâteau|cake
+verb|contenir|to contain; to hold; to restrain
+noun|alcool|alcohol; spirits
+verb|contenter|to satisfy; to settle for
+noun|unité|unit; unity
+verb|disposer|to have available; to arrange
+adverb|là-dedans|in there; inside
+verb|coincer|to jam; to wedge; to trap
+verb|nettoyer|to clean
+noun|palais|palace; palate
+noun|fortune|wealth; fortune; luck
+noun|trésor|treasure
+noun|aise|ease; comfort
+noun|moteur|engine; motor
+noun|rat|rat
+noun|dommage|shame; pity; damage
+adjective|social|social
+verb|lier|to tie; to link; to bind
+noun|siège|seat; headquarters; siege
+verb|demeurer|to remain; to stay; to live
+verb|étouffer|to suffocate; to choke; to muffle
+noun|monstre|monster
+verb|goûter|to taste; to try
+verb|verser|to pour; to pay
+verb|provoquer|to cause; to provoke
+verb|peser|to weigh
+adverb|rapidement|quickly; fast
+noun|lycée|high school
+noun|blague|joke; prank
+adjective|véritable|real; genuine; true
+noun|rang|row; rank
+noun|rideau|curtain
+verb|creuser|to dig; to hollow out
+noun|attente|wait; expectation
+verb|veiller|to stay up; to watch over
+adjective|brillant|shiny; brilliant
+noun|commissaire|police chief; commissioner
+noun|attitude|attitude; posture
+adjective|nul|rubbish; useless
+noun|hauteur|height; altitude
+verb|éclairer|to light; to illuminate; to enlighten
+noun|voleur|thief; robber
+noun|trait|line; feature; trait
+noun|kilomètre|kilometre
+verb|remuer|to stir; to move; to shake
+verb|établir|to establish; to set up; to draw up
+adjective|honnête|honest; decent
+noun|veille|eve; day before
+verb|joindre|to join; to attach; to contact
+verb|résoudre|to solve; to resolve
+verb|rattraper|to catch up; to make up for; to catch
+noun|style|style
+noun|rayon|ray; shelf; department
+noun|pire|worst; worse
+noun|région|region; area
+noun|tache|stain; spot
+adjective|égal|equal; even
+verb|céder|to give in; to yield; to give way
+adjective|aveugle|blind
+verb|habituer|to accustom; to get used to
+noun|abri|shelter
+noun|colline|hill
+noun|chasseur|hunter; fighter jet
+adjective|agréable|pleasant; nice
+noun|botte|boot; bunch
+noun|série|series; TV show
+verb|fournir|to provide; to supply
+noun|bouton|button; pimple
+noun|pot|pot; jar
+verb|repousser|to push back; to postpone; to reject
+noun|maîtresse|teacher; mistress
+adjective|inconnu|unknown; unfamiliar
+noun|mystère|mystery
+noun|drap|sheet
+noun|disque|record; disc
+verb|louer|to rent; to praise
+noun|souffrance|suffering; pain
+verb|conclure|to conclude; to finish
+verb|déchirer|to tear; to rip
+noun|portrait|portrait
+noun|frontière|border; frontier
+noun|laisse|leash
+noun|coupe|cut; cup; haircut
+verb|noter|to write down; to note; to grade
+noun|nourriture|food
+noun|choc|shock; impact
+adjective|affreux|awful; terrible; hideous
+noun|lien|link; bond; tie
+verb|rapprocher|to bring closer; to get closer
+adjective|génial|great; brilliant; awesome
+noun|inspecteur|inspector; detective
+noun|perte|loss; waste
+verb|rassembler|to gather; to assemble
+noun|fumée|smoke
+noun|charge|burden; load; charge
+noun|loup|wolf
+adjective|sauvage|wild
+adjective|particulier|particular; special; private
+verb|participer|to take part; to contribute
+noun|masse|mass; crowd
+noun|paysan|farmer; peasant
+noun|imbécile|idiot; fool
+noun|carrière|career; quarry
+noun|origine|origin
+verb|ordonner|to order; to command; to arrange
+verb|agiter|to wave; to shake; to stir up
+adjective|sourd|deaf; muffled
+noun|programme|program; schedule
+noun|examen|exam; examination
+verb|détacher|to detach; to untie; to remove
+adjective|complet|complete; full
+verb|contrôler|to check; to control
+adjective|mince|thin; slim
+verb|énerver|to annoy; to irritate
+adjective|superbe|superb; magnificent; gorgeous
+verb|foncer|to rush; to dash; to darken
+noun|cave|cellar; basement
+noun|principe|principle; rule
+verb|raser|to shave; to graze
+noun|vitre|windowpane; window
+noun|démon|demon; devil
+verb|lutter|to fight; to struggle
+noun|enquête|investigation; survey; inquiry
+noun|angoisse|anxiety; anguish
+noun|ouvrier|worker; laborer
+verb|franchir|to cross; to clear
+noun|centaine|about a hundred; hundred
+noun|propriétaire|owner; landlord
+noun|barbe|beard
+adjective|sage|wise; well-behaved; good
+adjective|coupable|guilty
+verb|inspirer|to inspire; to breathe in
+noun|éclat|fragment; shine; burst
+noun|douceur|gentleness; softness; sweetness
+noun|cercle|circle; club
+noun|caractère|character; personality; temper
+noun|mouche|fly
+noun|coffre|trunk; chest
+adjective|vain|pointless; vain; futile
+noun|soif|thirst
+noun|cuir|leather
+verb|claquer|to slam; to snap
+noun|pointe|point; tip
+noun|bêtise|stupidity; nonsense
+noun|territoire|territory; area
+verb|rejeter|to reject; to turn down; to throw back
+verb|effrayer|to scare; to frighten
+noun|procès|trial; lawsuit
+adjective|super|great; awesome
+verb|refermer|to close again; to shut
+verb|baigner|to bathe; to go swimming
+noun|clef|key
+noun|chant|song; singing
+noun|réserve|reserve; stock; storeroom
+noun|excuse|excuse; apology
+verb|inscrire|to enrol; to write down; to register
+adjective|brave|brave; decent
+noun|prise|socket; hold; catch
+noun|période|period; time
+noun|journaliste|journalist; reporter
+noun|race|breed; race
+verb|noyer|to drown; to flood
+noun|meuble|piece of furniture; furniture
+verb|viser|to aim; to target
+verb|détendre|to relax; to loosen
+verb|démarrer|to start; to start up
+noun|gaz|gas
+adjective|cruel|cruel; harsh
+adverb|certes|admittedly; of course; indeed
+verb|fonctionner|to work; to function
+verb|réclamer|to demand; to claim; to ask for
+verb|fâcher|to anger; to upset
+adjective|total|total; complete
+noun|gardien|guard; keeper
+noun|bâtiment|building
+noun|fleuve|river
+pronoun|grand-chose|much
+adverb|là-dessus|on that; about that
+verb|envahir|to invade; to overrun
+noun|domaine|field; area; estate
+noun|fuite|leak; escape; flight
+noun|matière|subject; material; matter
+verb|affirmer|to claim; to state; to assert
+adjective|fameux|famous; well-known
+adverb|franchement|frankly; honestly; really
+noun|assurance|insurance; confidence
+preposition|envers|towards
+noun|auteur|author; writer
+verb|pointer|to point; to clock in; to tick off
+noun|tendresse|tenderness; affection
+noun|essence|petrol; gasoline; essence
+verb|emprunter|to borrow; to take
+verb|tarder|to take long; to delay
+verb|débrouiller|to manage; to sort out
+noun|champagne|champagne
+noun|ménage|housework; household; couple
+adjective|rond|round; plump
+noun|commandement|command; order
+noun|créature|creature; being
+verb|parcourir|to travel through; to skim
+verb|éveiller|to awaken; to arouse
+noun|chagrin|sorrow; grief
+verb|renverser|to knock over; to spill; to run over
+verb|distinguer|to distinguish; to make out
+verb|exécuter|to carry out; to execute
+noun|plateau|tray; plateau
+noun|paradis|paradise; heaven
+adjective|solide|solid; sturdy; strong
+noun|roue|wheel
+verb|cogner|to hit; to bang; to knock
+noun|manque|lack; shortage
+verb|repasser|to iron; to come back
+verb|gâcher|to ruin; to spoil; to waste
+noun|activité|activity; occupation
+adjective|noble|noble; aristocratic
+verb|répandre|to spread; to spill; to scatter
+noun|chiffre|digit; figure
+verb|employer|to use; to employ
+noun|foyer|home; hearth
+verb|bloquer|to block; to jam
+adjective|digne|worthy; dignified
+noun|cuisse|thigh; leg
+verb|reprocher|to blame; to reproach
+noun|misère|poverty; misery
+noun|texte|text
+verb|débarquer|to land; to disembark; to unload
+verb|confondre|to mix up; to confuse
+verb|disputer|to argue; to compete in
+verb|embarquer|to board; to load
+noun|huile|oil
+verb|barrer|to block; to cross out
+noun|lecture|reading
+verb|envoler|to fly away; to take off
+verb|appliquer|to apply; to put on
+verb|évoquer|to mention; to evoke
+noun|hâte|haste; hurry
+verb|repérer|to spot; to locate
+verb|armer|to arm
+noun|paysage|landscape; scenery
+verb|épuiser|to exhaust; to use up
+noun|rumeur|rumour
+adjective|malin|clever; smart; cunning
+verb|opposer|to oppose; to contrast
+adjective|gai|cheerful; merry
+adjective|délicat|delicate; tricky; considerate
+verb|conserver|to keep; to preserve
+noun|sommet|top; summit; peak
+verb|figurer|to appear; to be listed
+noun|ordure|rubbish; garbage
+noun|semblant|pretence; semblance
+noun|échec|failure; setback
+noun|curé|priest; parish priest
+noun|poète|poet
+verb|informer|to inform; to notify
+noun|pression|pressure
+noun|linge|laundry; linen
+verb|estimer|to estimate; to consider
+noun|boue|mud
+noun|pompe|pump; push-up
+noun|employé|employee; clerk
+verb|surgir|to emerge; to appear suddenly; to arise
+adjective|net|clean; clear; neat
+noun|cabinet|office; cabinet
+adjective|maigre|thin; skinny; meagre
+verb|précipiter|to rush; to hurl; to speed up
+noun|tueur|killer
+noun|monnaie|change; currency
+noun|discussion|discussion; talk
+verb|craquer|to crack; to break down; to fall for
+adjective|pressé|in a hurry; urgent
+verb|sécher|to dry; to skip class
+verb|détourner|to divert; to turn away; to hijack
+verb|gonfler|to inflate; to swell; to blow up
+noun|bal|ball; dance
+noun|régime|diet; regime
+verb|signaler|to report; to point out; to signal
+adjective|élevé|high; raised
+adjective|prudent|careful; cautious
+noun|angle|angle; corner
+noun|crainte|fear; apprehension
+verb|recouvrir|to cover; to cover up
+noun|cage|cage
+noun|plante|plant
+noun|atelier|workshop; studio
+verb|décrocher|to pick up; to unhook; to land
+noun|habit|clothes; garment
+noun|allée|path; aisle
+noun|concours|competition; entrance exam
+verb|mouiller|to wet; to dampen
+verb|comporter|to include; to behave; to comprise
+noun|pêche|peach; fishing
+noun|placard|cupboard; closet
+noun|policier|police officer; policeman
+verb|enseigner|to teach
+verb|suggérer|to suggest; to propose
+noun|volant|steering wheel
+verb|raccrocher|to hang up
+verb|identifier|to identify
+verb|opérer|to operate on; to carry out
+verb|pourvoir|to provide; to fill
+noun|bagage|luggage; bag
+verb|plier|to fold; to bend
+noun|station|station; stop
+noun|carton|cardboard; cardboard box
+noun|banc|bench
+verb|vaincre|to defeat; to overcome
+noun|approche|approach
+noun|gaffe|blunder; gaffe
+noun|obscurité|darkness
+verb|ôter|to remove; to take off
+noun|défaut|fault; flaw
+noun|ballon|ball; balloon
+noun|canard|duck
+noun|accès|access; fit
+noun|marchand|merchant; dealer; seller
+noun|cabine|booth; cabin; cubicle
+adjective|gras|fatty; greasy; bold
+noun|tenue|outfit; clothing; conduct
+noun|veine|vein; luck
+verb|consacrer|to devote; to dedicate
+noun|allure|look; pace
+noun|tradition|tradition
+noun|usage|use; usage
+noun|produit|product
+noun|pile|battery; stack; heap
+verb|affronter|to face; to confront
+verb|buter|to stumble; to bump into
+noun|tribunal|court; tribunal
+adjective|aimable|kind; friendly
+verb|épargner|to spare; to save
+noun|intelligence|intelligence
+noun|cloche|bell
+noun|bague|ring
+verb|puer|to stink; to reek
+noun|culotte|underpants; panties
+noun|disposition|arrangement; availability; provision
+verb|désigner|to designate; to point out; to appoint
+noun|bloc|block; bloc
+verb|composer|to compose; to make up; to dial
+adjective|raisonnable|reasonable; sensible
+noun|blessé|injured person; casualty
+noun|accent|accent; stress; accent mark
+verb|percer|to pierce; to break through
+noun|matériel|equipment; material
+adjective|divin|divine; heavenly
+verb|fondre|to melt; to merge
+verb|vieillir|to age; to grow old
+verb|soumettre|to submit; to subject
+noun|comédie|comedy; play
+noun|empreinte|print; imprint; mark
+noun|couche|layer; diaper; coat
+noun|ascenseur|elevator; lift
+adjective|muet|mute; speechless; silent
+verb|essuyer|to wipe; to dry
+adjective|maudit|cursed; damned
+noun|liaison|link; affair; connection
+verb|chauffer|to heat; to warm up
+verb|retomber|to fall again; to fall back; to land
+noun|culture|culture; cultivation; farming
+adjective|physique|physical
+verb|exercer|to exercise; to practice; to exert
+verb|soupirer|to sigh; to long for
+noun|grille|grid; railing; gate
+noun|filet|net; fillet; trickle
+adjective|assis|seated; sitting
+verb|autoriser|to allow; to authorize
+verb|échouer|to fail; to run aground
+adjective|exprès|on purpose; express
+verb|tuer|to kill
+verb|soulager|to relieve; to soothe
+noun|poignée|handle; handful; handshake
+verb|augmenter|to increase; to raise
+adjective|habituel|usual; habitual
+verb|témoigner|to testify; to show
+noun|langage|language; speech
+noun|extérieur|outside; exterior
+verb|troubler|to disturb; to upset; to blur
+noun|exercice|exercise; practice
+noun|méthode|method; textbook
+noun|patient|patient
+noun|studio|studio; studio apartment
+verb|transmettre|to pass on; to transmit
+noun|cravate|tie; necktie
+verb|user|to wear out; to use up
+verb|constater|to notice; to note; to observe
+verb|impressionner|to impress; to awe
+noun|tir|shot; shooting
+adjective|populaire|popular; working-class
+verb|bourrer|to stuff; to cram
+adverb|jadis|formerly; long ago
+verb|parer|to ward off; to adorn
+adjective|humide|damp; humid
+noun|colonne|column; pillar
+noun|gendarme|gendarme; police officer
+verb|soucier|to care about; to worry about
+noun|marié|groom; bridegroom
+noun|permission|permission; leave
+adjective|étonnant|surprising; amazing
+noun|danseur|dancer
+noun|baron|baron
+adverb|auparavant|before; previously
+noun|courrier|mail; post
+verb|voiler|to veil; to hide
+noun|commerce|trade; commerce; shop
+verb|fréquenter|to frequent; to hang out with
+noun|file|line; queue
+adjective|civil|civil; civilian
+noun|cadre|frame; executive; setting
+noun|enterrement|funeral; burial
+noun|talon|heel
+verb|boucler|to fasten; to buckle; to lock up
+noun|désordre|mess; disorder
+verb|redresser|to straighten up; to straighten
+noun|revanche|revenge; rematch
+adjective|compliqué|complicated; complex
+adjective|ordinaire|ordinary; usual
+noun|blé|wheat
+noun|crédit|credit; loan
+noun|humanité|humanity; mankind
+adjective|moral|moral; ethical
+verb|dénoncer|to denounce; to report
+noun|boucle|loop; buckle
+noun|col|collar; mountain pass
+noun|récit|story; account; narrative
+noun|planche|board; plank
+adjective|féminin|feminine; female
+verb|approuver|to approve
+verb|contempler|to gaze at; to contemplate
+verb|fonder|to found; to base
+adjective|amusant|fun; funny; amusing
+noun|barre|bar; rod
+noun|regret|regret
+noun|tuyau|pipe; hose; tip
+verb|suspendre|to hang; to suspend
+noun|bâton|stick
+adverb|brusquement|suddenly; abruptly
+adjective|intime|close; intimate
+noun|bougie|candle
+noun|kilo|kilo; kilogram
+adjective|familier|familiar; informal
+adverb|uniquement|only; solely
+verb|réjouir|to delight; to rejoice
+noun|pipe|pipe
+noun|soie|silk
+adjective|chinois|Chinese
+verb|envisager|to consider; to plan
+noun|dessous|underside; bottom
+noun|voyou|thug; hooligan
+verb|embêter|to annoy; to bother
+verb|traduire|to translate
+noun|salade|salad; lettuce
+noun|population|population
+noun|lame|blade; wave
+noun|réveil|alarm clock; waking up
+verb|marrer|to laugh; to have fun
+noun|entretien|interview; maintenance; conversation
+pronoun|auquel|to which; to whom
+verb|siffler|to whistle; to hiss
+verb|concevoir|to design; to conceive; to devise
+noun|panier|basket
+noun|plafond|ceiling; upper limit
+adjective|fini|finished; over
+noun|motif|reason; motive; pattern
+adjective|discret|discreet; unobtrusive
+noun|grain|grain; touch
+adjective|familial|family
+noun|conduite|driving; behavior; conduct
+verb|enfiler|to put on; to slip on; to thread
+verb|tremper|to soak; to dip
+adjective|censé|supposed to
+noun|écart|gap; distance; deviation
+adjective|ivre|drunk
+noun|galerie|gallery; arcade
+noun|crème|cream
+verb|semer|to sow; to shake off
+verb|emparer|to seize; to take hold of
+noun|chapitre|chapter
+noun|cheminée|fireplace; chimney
+verb|pourrir|to rot; to decay
+verb|tailler|to cut; to trim; to sharpen
+verb|piger|to understand; to get it
+verb|déborder|to overflow; to spill over
+adjective|laid|ugly
+adjective|sain|healthy; sound
+verb|renseigner|to inform; to inquire
+noun|écriture|writing; handwriting
+noun|dizaine|about ten; ten or so
+adjective|serré|tight; close
+noun|cendre|ash; ashes
+noun|souris|mouse
+noun|habitant|inhabitant; resident
+noun|cercueil|coffin
+noun|tournée|tour; round of drinks
+noun|véhicule|vehicle
+verb|enregistrer|to record; to register
+adverb|réellement|really; actually
+noun|moto|motorcycle; motorbike
+verb|loger|to stay; to accommodate
+adjective|mortel|deadly; fatal; mortal
+verb|ressortir|to go out again; to stand out; to take out again
+noun|couronne|crown; wreath
+noun|rein|kidney; lower back
+verb|citer|to quote; to cite; to mention
+noun|flot|stream; flood
+verb|évanouir|to faint; to pass out
+noun|diamant|diamond
+noun|plaisanterie|joke; prank
+noun|inquiétude|worry; concern
+verb|gratter|to scratch; to scrape
+noun|marin|sailor
+noun|alliance|alliance; wedding ring
+noun|mouton|sheep; mutton
+adjective|glacé|icy; iced; frozen
+verb|correspondre|to match; to correspond; to write to
+noun|évidence|obvious fact; obviousness
+noun|plomb|lead; sinker
+verb|balayer|to sweep; to brush aside
+noun|cirque|circus
+verb|adopter|to adopt; to pass
+adjective|minuscule|tiny
+noun|proposition|proposal; suggestion; clause
+verb|dérouler|to take place; to unroll
+noun|four|oven
+noun|armoire|wardrobe; cupboard
+adverb|précisément|exactly; precisely
+verb|impliquer|to involve; to imply; to implicate
+verb|tracer|to draw; to trace
+noun|arabe|Arabic; Arab
+adjective|absent|absent; away
+verb|distraire|to distract; to entertain
+verb|déclencher|to trigger; to set off; to start
+noun|couvent|convent
+adjective|fixe|fixed; set
+verb|destiner|to intend; to mean for
+verb|développer|to develop; to expand; to unfold
+verb|guetter|to watch for; to lurk
+noun|renseignement|information; intelligence
+adjective|connu|known; well-known
+noun|barque|rowboat; small boat
+adjective|lâche|cowardly; loose; slack
+noun|brique|brick; carton
+noun|ténèbres|darkness; gloom
+noun|essai|try; test; essay
+noun|commission|committee; commission
+noun|certitude|certainty
+noun|matinée|morning
+noun|équilibre|balance
+noun|grève|strike
+noun|carnet|notebook; booklet
+verb|compliquer|to complicate
+verb|encourager|to encourage
+noun|poésie|poetry; poem
+verb|décoller|to take off; to peel off
+verb|aborder|to approach; to tackle; to touch on
+noun|paille|straw
+adverb|légèrement|slightly; lightly
+verb|mépriser|to despise; to scorn
+adjective|pourri|rotten; spoiled
+noun|terreur|terror
+noun|exécution|execution; carrying out
+verb|affecter|to affect; to assign; to feign
+noun|pâte|dough; paste
+noun|fierté|pride
+noun|économie|economy; savings
+verb|étaler|to spread out; to display
+noun|plainte|complaint; moan
+noun|guide|guide; guidebook
+noun|nuque|back of the neck; nape
+verb|défaire|to undo; to take apart; to defeat
+noun|annonce|announcement; advertisement
+noun|éclair|lightning; flash
+noun|hôte|host; guest
+verb|circuler|to circulate; to drive; to get around
+verb|manifester|to protest; to show; to express
+verb|féliciter|to congratulate; to praise
+noun|caillou|pebble; stone
+noun|orgueil|pride; arrogance
+noun|cité|city; housing estate
+adjective|divers|various; different
+noun|brouillard|fog; mist
+noun|décor|scenery; decor; set
+verb|heurter|to hit; to strike; to clash
+adjective|brûlant|burning hot; burning
+noun|clou|nail; highlight
+adjective|quotidien|daily; everyday
+noun|libération|liberation; release
+verb|rougir|to blush; to turn red
+noun|dalle|slab; paving stone
+adjective|intact|intact; unspoiled
+noun|portefeuille|wallet; portfolio
+noun|anneau|ring
+adjective|pénible|annoying; painful; hard
+adverb|tantôt|sometimes; later today
+noun|casquette|cap
+noun|demeure|residence; home
+noun|issue|way out; exit; outcome
+noun|canne|cane; walking stick; fishing rod
+noun|cavalier|rider; horseman; knight
+noun|phare|lighthouse; headlight
+noun|baraque|shack; hut
+noun|bouquin|book; old book
+noun|étape|stage; step; stop
+verb|bouleverser|to upset; to disrupt; to overturn
+verb|raccompagner|to take home; to see off
+noun|tentative|attempt; try
+adjective|doré|golden; gilded
+noun|précaution|precaution; care
+verb|incliner|to tilt; to bow; to lean
+adverb|suffisamment|enough; sufficiently
+noun|copie|copy
+verb|séduire|to charm; to attract; to seduce
+noun|soupçon|suspicion; hint
+adjective|tendu|tense; tight; taut
+noun|règlement|regulations; rules; settlement
+noun|plaie|wound; sore
+noun|mandat|term of office; mandate; warrant
+noun|asile|asylum; refuge
+noun|cible|target
+verb|réchauffer|to warm up; to reheat
+noun|comptoir|counter
+verb|recommander|to recommend; to advise
+verb|contrer|to counter; to block
+verb|cueillir|to pick; to gather
+noun|comportement|behaviour
+verb|coiffer|to do hair; to put on a hat
+noun|tube|tube; hit song
+adjective|solitaire|solitary; lonely
+verb|émouvoir|to move; to touch
+noun|administration|administration; management
+noun|émission|program; show; broadcast
+noun|bonté|kindness; goodness
+verb|défiler|to parade; to march past; to scroll
+noun|liquide|liquid; cash
+adjective|final|final
+verb|célébrer|to celebrate
+verb|enchanter|to delight; to enchant
+verb|doubler|to double; to overtake
+verb|aspirer|to aspire; to inhale; to suck up
+verb|grouiller|to hurry up; to swarm
+noun|reconnaissance|recognition; gratitude
+adjective|brutal|brutal; sudden; blunt
+noun|touriste|tourist
+verb|plaquer|to dump; to tackle; to flatten
+noun|jalousie|jealousy; venetian blind
+noun|trahison|betrayal; treason
+verb|boucher|to block; to plug
+noun|photographie|photograph; photography
+adjective|régulier|regular; steady
+verb|abîmer|to damage; to spoil
+noun|revue|magazine; review
+noun|équipage|crew
+verb|pratiquer|to practise; to take part in
+noun|pension|pension; boarding house
+verb|réciter|to recite
+noun|carreau|tile; windowpane; square
+noun|essentiel|the essentials; the main thing
+noun|wagon|train car; carriage
+noun|personnalité|personality; public figure
+verb|déménager|to move house; to move out
+noun|pari|bet; wager; gamble
+noun|crayon|pencil
+verb|procéder|to proceed; to carry out
+verb|efforcer|to try hard; to strive
+adjective|suffisant|sufficient; enough
+verb|garantir|to guarantee; to ensure
+verb|préoccuper|to worry; to concern
+verb|redescendre|to go back down; to come back down
+verb|balader|to stroll; to wander
+noun|char|tank; chariot; float
+verb|lécher|to lick
+noun|concierge|caretaker; janitor
+noun|cap|cape; course; heading
+noun|pose|pose; installation; laying
+noun|deuil|mourning; grief; bereavement
+verb|projeter|to project; to throw; to plan
+noun|flèche|arrow; spire
+adjective|gratuit|free; free of charge
+noun|témoignage|testimony; account
+noun|temple|temple; Protestant church
+noun|marbre|marble
+noun|bonhomme|guy; fellow
+noun|vaisselle|dishes; crockery
+verb|tâcher|to try; to attempt
+noun|test|test
+noun|coiffeur|hairdresser; barber
+noun|collège|middle school; junior high school
+noun|oignon|onion
+adjective|actuel|current; present
+noun|écho|echo
+noun|mèche|lock of hair; wick; fuse
+noun|loge|theatre box; dressing room; lodge
+noun|félicitation|congratulations
+noun|marquis|marquis
+noun|fillette|little girl
+verb|percevoir|to perceive; to collect
+noun|respiration|breathing; respiration
+noun|désastre|disaster
+adjective|misérable|miserable; wretched; pitiful
+noun|stop|stop sign; brake light
+verb|honorer|to honour
+noun|boulevard|boulevard; avenue
+verb|apaiser|to soothe; to calm; to appease
+adjective|géant|giant; huge
+verb|flatter|to flatter; to stroke
+verb|trancher|to cut; to slice; to decide
+noun|communauté|community
+verb|empoisonner|to poison
+noun|réception|reception; front desk
+noun|sagesse|wisdom
+noun|pilule|pill; birth control pill
+noun|chantier|building site; construction site
+adjective|quelconque|any; ordinary
+noun|orchestre|orchestra
+noun|hanche|hip
+noun|renfort|reinforcements; backup
+verb|emballer|to wrap; to pack
+verb|relâcher|to release; to loosen
+noun|panne|breakdown; failure
+verb|dater|to date; to date back
+noun|critique|criticism; review
+verb|errer|to wander
+verb|abuser|to abuse; to take advantage; to mislead
+noun|pêcheur|fisherman
+noun|ancêtre|ancestor
+noun|vedette|star; celebrity
+noun|soupir|sigh
+noun|morale|morality; moral; ethics
+adjective|effrayant|frightening; scary
+adjective|chic|stylish; elegant
+verb|salir|to dirty; to stain
+adjective|fantastique|fantastic; great
+verb|arroser|to water; to sprinkle
+noun|adversaire|opponent; adversary
+noun|seuil|threshold; doorstep
+adverb|personnellement|personally
+noun|hommage|tribute; homage
+adjective|ennuyeux|boring; dull; tedious
+noun|cheville|ankle; peg
+noun|tendance|trend; tendency
+noun|mépris|contempt; scorn; disdain
+adjective|injuste|unfair; unjust
+noun|dé|die; thimble
+noun|descente|descent; way down; raid
+verb|apprêter|to get ready; to prepare
+verb|aviser|to inform; to notice
+adjective|fabuleux|fabulous; amazing
+adverb|drôlement|really; very
+noun|fureur|fury; rage
+noun|chapelle|chapel
+noun|bagarre|fight; brawl
+noun|discipline|discipline; subject
+adjective|rempli|full; filled
+noun|âne|donkey
+noun|barrage|dam; roadblock
+adjective|grossier|rude; coarse
+verb|conquérir|to conquer; to win over
+noun|apparition|appearance; apparition
+noun|flanc|side; flank
+noun|délire|delirium; frenzy
+adjective|musical|musical
+verb|reproduire|to reproduce; to copy
+noun|intimité|privacy; intimacy
+noun|version|version; translation
+noun|bourse|scholarship; stock exchange; purse
+noun|assemblée|assembly; gathering
+noun|dépit|spite; resentment
+verb|pincer|to pinch; to nip
+adjective|définitif|final; definitive
+noun|élan|momentum; moose
+noun|combinaison|combination; jumpsuit
+adverb|normalement|normally; usually
+noun|enthousiasme|enthusiasm
+verb|déguiser|to disguise; to dress up
+noun|perle|pearl; bead
+adjective|sympathique|nice; friendly
+verb|déplaire|to displease; to be disliked
+noun|saut|jump; leap
+verb|jaillir|to gush out; to spurt
+adverb|pratiquement|practically; almost
+noun|auberge|inn; hostel
+verb|vanter|to boast; to praise
+noun|pli|fold; crease
+noun|écoute|listening
+adjective|infini|infinite; endless
+noun|capacité|ability; capacity
+noun|grandeur|size; greatness
+noun|volet|shutter
+verb|ruiner|to ruin; to destroy
+noun|papillon|butterfly
+verb|acquérir|to acquire; to obtain
+adverb|gentiment|kindly; nicely
+noun|boisson|drink; beverage
+noun|refus|refusal
+verb|éliminer|to eliminate; to remove
+verb|braquer|to aim; to hold up
+verb|envelopper|to wrap; to envelop
+verb|clore|to close; to end
+noun|pente|slope
+noun|marchandise|goods; merchandise
+noun|oubli|forgetfulness; oversight
+noun|aveu|confession; admission
+verb|égarer|to misplace; to mislead
+verb|écouler|to flow out; to pass; to sell off
+noun|douzaine|dozen; about twelve
+noun|remarque|remark; comment
+noun|mont|mount; mountain
+noun|coq|rooster
+verb|combler|to fill; to fulfil
+adjective|romain|Roman
+verb|consister|to consist of
+noun|dose|dose; amount
+noun|objectif|goal; objective
+noun|plancher|floor
+noun|comble|height; limit; last straw
+noun|éléphant|elephant
+noun|matelas|mattress
+noun|vitrine|shop window; display case
+verb|maîtriser|to master; to control
+noun|beau-père|father-in-law; stepfather
+noun|tonne|tonne; metric ton
+adverb|jusque-là|until then; so far
+noun|nid|nest
+noun|bicyclette|bicycle
+noun|ordonnance|prescription
+noun|grenier|attic; granary
+verb|débattre|to debate; to discuss
+noun|plastique|plastic
+noun|lot|batch; prize; plot
+noun|calcul|calculation
+noun|reprise|recovery; resumption; occasion
+noun|charbon|coal; charcoal
+adjective|banal|banal; commonplace; trivial
+noun|touche|key; touch
+noun|accueil|welcome; reception
+noun|saleté|dirt; filth; mess
+noun|valet|servant; jack; valet
+verb|assommer|to knock out; to stun; to bore
+verb|replier|to fold up; to fall back
+verb|ramper|to crawl; to creep
+adjective|roux|red-haired; ginger
+verb|racheter|to buy back; to buy again; to buy out
+verb|divorcer|to divorce; to get divorced
+adjective|efficace|effective; efficient
+noun|autoroute|motorway; highway
+noun|batterie|battery; drum kit
+adjective|conscient|aware; conscious
+adverb|effectivement|indeed; actually
+noun|cahier|notebook; exercise book
+adjective|ultime|ultimate; final
+adjective|pratique|practical; handy
+noun|jet|jet; spurt; throw
+adverb|définitivement|for good; permanently; definitively
+adverb|longuement|at length; for a long time
+noun|seau|bucket; pail
+noun|mairie|town hall; city hall
+noun|organe|organ
+adjective|sinistre|sinister; ominous; creepy
+adjective|ravissant|delightful; lovely; ravishing
+noun|marge|margin; leeway
+noun|tronc|trunk; collection box
+noun|pétrole|oil; petroleum
+adjective|nocturne|night; nocturnal
+verb|animer|to animate; to host; to liven up
+noun|autorisation|permission; authorization; permit
+noun|tribu|tribe
+verb|convoquer|to summon; to call in; to convene
+verb|provenir|to come from; to originate
+adjective|confortable|comfortable
+noun|barrière|fence; barrier
+verb|choquer|to shock; to offend; to collide
+noun|cassette|cassette tape; video tape
+noun|délai|time limit; delay; deadline
+verb|abriter|to shelter; to house; to host
+noun|brigade|squad; brigade; team
+verb|entamer|to start; to begin; to cut into
+adjective|mental|mental
+noun|ouvrage|work; book
+verb|ressusciter|to resurrect; to revive
+noun|assistance|help; assistance; audience
+adjective|rude|harsh; tough
+noun|cuivre|copper
+noun|aîné|elder; eldest child
+noun|chariot|cart; trolley; wagon
+adjective|volontaire|voluntary; willing; volunteer
+adjective|abandonné|abandoned; deserted
+noun|pasteur|pastor; minister
+noun|sympathie|sympathy; liking
+verb|traquer|to track down; to hunt down
+noun|couvert|cutlery; place setting
+noun|cachette|hiding place; hideaway
+noun|bec|beak; bill
+verb|faucher|to mow; to run down; to steal
+noun|sirène|mermaid; siren
+noun|ronde|patrol; round; whole note
+verb|gronder|to scold; to growl; to rumble
+noun|portail|gate; portal
+noun|facture|bill; invoice
+noun|marteau|hammer; gavel
+noun|tambour|drum
+noun|ruban|ribbon; band; tape
+noun|menteur|liar
+noun|réussite|success; solitaire
+noun|selle|saddle
+verb|agacer|to annoy; to irritate
+adjective|mûr|ripe; mature
+verb|dérober|to steal; to evade
+noun|publicité|advertising; advertisement; publicity
+noun|caporal|corporal
+noun|cerf|deer; stag
+noun|balai|broom
+noun|département|department
+noun|commissariat|police station
+noun|ruelle|alley; lane
+noun|lance|spear; lance
+verb|assumer|to take on; to accept; to assume
+noun|permis|licence; permit
+noun|baignoire|bathtub; bath
+noun|fontaine|fountain
+noun|foire|fair; trade fair
+noun|amateur|amateur; enthusiast
+verb|rédiger|to write; to draft; to compose
+noun|fidélité|loyalty; faithfulness
+noun|démarche|approach; procedure; gait
+noun|maillot|swimsuit; jersey
+noun|frisson|shiver; thrill
+noun|domestique|servant; domestic worker
+noun|blouse|blouse; smock
+verb|prolonger|to extend; to prolong
+noun|reproche|reproach; criticism
+noun|haleine|breath
+verb|coudre|to sew
+verb|vexer|to offend; to upset; to annoy
+noun|ardeur|ardour; enthusiasm; zeal
+noun|sapin|fir tree; Christmas tree
+noun|violon|violin
+noun|fermeture|closing; zip
+noun|procureur|prosecutor
+adjective|coupé|cut; cut off
+verb|bondir|to leap; to jump; to spring
+verb|hisser|to hoist; to raise
+noun|volume|volume
+noun|blouson|jacket
+noun|rupture|break; breakup
+verb|griller|to grill; to toast; to roast
+noun|engin|machine; device; vehicle
+adjective|habillé|dressed; dressy
+adjective|minable|shabby; pathetic; lousy
+adverb|infiniment|infinitely; extremely
+noun|domicile|home; residence
+verb|cingler|to lash; to whip; to sail
+noun|convoi|convoy
+verb|maquiller|to put on makeup; to disguise
+noun|mousse|moss; foam
+noun|espérance|hope; life expectancy
+adjective|spirituel|witty; spiritual
+noun|facteur|postman; factor
+adverb|vivement|strongly; sharply
+noun|formation|training; formation
+adjective|vulgaire|vulgar; crude
+noun|exposition|exhibition; exposure
+noun|bourgeois|bourgeois; middle-class person
+verb|hanter|to haunt
+verb|retarder|to delay; to postpone; to slow down
+noun|adolescent|teenager; adolescent
+adverb|terriblement|terribly; extremely
+adjective|économique|economic; economical
+noun|borne|limit; marker post
+verb|compromettre|to compromise; to jeopardize
+noun|dragon|dragon
+noun|alerte|alert; alarm
+noun|poursuite|pursuit; chase
+noun|marée|tide
+noun|détour|detour
+noun|brute|brute; bully
+adjective|désespéré|desperate; hopeless
+adjective|transparent|transparent; see-through
+noun|crochet|hook; square bracket
+verb|adapter|to adapt; to adjust
+noun|établissement|establishment; institution
+noun|dessert|dessert
+noun|tremblement|trembling; shaking; tremor
+noun|recette|recipe; takings
+noun|cachet|pill; tablet; seal
+verb|anéantir|to destroy; to wipe out
+verb|irriter|to irritate; to annoy
+noun|révolte|revolt; rebellion
+adverb|visiblement|obviously; visibly
+noun|précision|precision; accuracy; detail
+noun|graisse|fat; grease
+verb|basculer|to tip over; to topple; to switch over
+verb|défier|to challenge; to defy
+verb|attribuer|to attribute; to award; to assign
+noun|conducteur|driver; conductor
+noun|achat|purchase; buying
+noun|coiffure|hairstyle; hairdo
+verb|nuire|to harm; to damage
+verb|enchaîner|to link together; to chain up
+pronoun|tel|such
+verb|contraindre|to force; to compel
+noun|malaise|unease; discomfort; fainting spell
+noun|représentation|performance; representation
+noun|caprice|whim; tantrum
+verb|confesser|to confess; to admit
+noun|timbre|stamp; timbre
+verb|brancher|to plug in; to connect
+adjective|aigu|sharp; acute; high-pitched
+noun|lecteur|reader; player
+verb|relire|to reread; to proofread
+verb|émettre|to emit; to issue; to express
+verb|cerner|to surround; to pinpoint
+noun|expédition|expedition; shipment
+verb|résonner|to echo; to resound; to ring out
+noun|mérite|merit; credit
+verb|afficher|to display; to post; to show
+noun|bac|baccalauréat exam; tub; bin
+noun|accusé|defendant; the accused
+adverb|largement|largely; widely; amply
+verb|effectuer|to carry out; to perform; to make
+adjective|massif|massive; solid
+noun|édition|edition; publishing
+adjective|interminable|endless; never-ending
+noun|office|agency; office; religious service
+verb|défoncer|to smash in; to break down
+noun|dépôt|deposit; depot; warehouse
+noun|tireur|shooter; gunman
+noun|pelle|shovel; spade
+adjective|correct|correct; proper; decent
+adjective|mou|soft; limp; flabby
+noun|noix|walnut; nut
+noun|fouet|whip; whisk
+verb|grossir|to gain weight; to get fat
+verb|investir|to invest
+noun|circulation|traffic; circulation
+noun|bonnet|knit hat; beanie
+noun|pipi|pee; wee
+noun|sonnette|doorbell; bell
+noun|fiche|card; form; plug
+adjective|redoutable|fearsome; formidable
+noun|pavillon|detached house; pavilion; flag
+noun|logement|housing; accommodation; dwelling
+noun|tranche|slice; bracket
+noun|corne|horn
+verb|élire|to elect
+noun|tablier|apron; smock
+adjective|sublime|sublime; superb
+noun|faculté|university faculty; ability
+noun|réplique|reply; line of dialogue; replica
+noun|traité|treaty; treatise
+noun|abbé|priest; abbot
+verb|figer|to freeze; to congeal
+noun|héritage|inheritance; heritage; legacy
+noun|barreau|bar; rung
+adjective|creux|hollow; empty
+noun|écrit|writing; written work
+noun|buffet|buffet; sideboard
+noun|industrie|industry
+noun|phénomène|phenomenon
+noun|moulin|mill; windmill; grinder
+verb|stopper|to stop
+noun|allusion|hint; allusion
+verb|triompher|to triumph; to overcome
+noun|veau|calf; veal
+noun|paroi|wall; partition
+verb|contrarier|to upset; to annoy; to thwart
+noun|ampoule|light bulb; blister; vial
+noun|charrette|cart
+verb|clouer|to nail; to pin down
+adjective|disparu|missing; disappeared; extinct
+noun|briquet|lighter
+noun|slip|underpants; briefs
+noun|casier|locker; pigeonhole
+noun|prime|bonus; premium; subsidy
+noun|donnée|data; piece of data
+verb|succéder|to succeed; to follow
+noun|majorité|majority; legal adulthood
+noun|champignon|mushroom; fungus
+noun|ressort|spring; resilience
+noun|ambiance|atmosphere; mood
+noun|pyjama|pyjamas; pajamas
+noun|sieste|nap; siesta
+noun|clarté|clarity; brightness
+noun|major|major; top graduate
+verb|déboucher|to unblock; to open onto; to uncork
+noun|baie|bay; berry
+verb|piétiner|to trample; to stamp
+adjective|maladroit|clumsy; awkward
+noun|indifférence|indifference
+verb|cultiver|to grow; to cultivate
+adjective|uni|united; plain
+noun|pape|pope
+adjective|actif|active; working
+verb|aboutir|to lead to; to succeed
+adjective|inférieur|lower; inferior
+noun|complicité|complicity; bond
+adjective|carré|square; straightforward
+verb|renifler|to sniff; to smell
+adjective|réfléchi|thoughtful; reflexive
+verb|hâter|to hasten; to hurry
+adjective|indifférent|indifferent; unconcerned
+noun|travailleur|worker
+noun|frein|brake; curb
+verb|détenir|to hold; to possess; to detain
+adjective|gamin|mischievous; playful
+noun|tarte|tart; pie
+noun|provision|supply; stock; groceries
+noun|ficelle|string; twine
+noun|malédiction|curse
+adjective|reçu|received; accepted
+adjective|sanglant|bloody; gory
+adjective|insensé|crazy; senseless; absurd
+noun|audience|audience; hearing
+adjective|négatif|negative
+noun|durée|duration; length
+adjective|positif|positive
+noun|abandon|abandonment; giving up
+noun|pince|pliers; claw; tongs
+verb|fouetter|to whip; to whisk
+adjective|funèbre|funeral; funereal
+noun|mannequin|model; mannequin
+verb|rouiller|to rust
+verb|contourner|to bypass; to get around
+verb|border|to tuck in; to line; to edge
+verb|draguer|to hit on; to flirt with; to dredge
+noun|bidon|can; canister; fake
+verb|cirer|to wax; to polish
+verb|vouer|to devote; to dedicate; to doom
+verb|planer|to glide; to hover; to soar
+noun|trajet|journey; trip; route
+verb|hausser|to raise; to lift
+verb|attarder|to linger; to dawdle
+noun|confession|confession; denomination
+noun|diplôme|diploma; degree
+noun|attentat|attack; terrorist attack
+noun|bassin|basin; pond; dock
+noun|bourreau|executioner; hangman
+verb|feindre|to pretend; to feign
+noun|nain|dwarf
+noun|exploit|feat; achievement
+noun|piqûre|sting; bite; injection
+noun|fossé|ditch; gap
+verb|rouvrir|to reopen
+noun|as|ace
+noun|rancune|grudge; resentment
+noun|abîme|abyss; chasm
+adjective|maternel|maternal; motherly
+verb|flanquer|to throw; to flank
+noun|observation|observation; remark
+adjective|odieux|hateful; odious
+noun|fourmi|ant
+verb|accoucher|to give birth; to deliver
+noun|sabot|clog; hoof
+noun|certificat|certificate
+verb|rajouter|to add; to add more
+noun|manie|bad habit; quirk; mania
+noun|sonnerie|bell; ringtone; ringing
+noun|chêne|oak
+verb|affoler|to panic; to alarm
+verb|agenouiller|to kneel
+verb|ménager|to spare; to treat gently
+verb|baver|to drool; to dribble
+verb|ronfler|to snore
+noun|ciseau|scissors
+noun|divan|couch; sofa
+adjective|majeur|major; of age
+noun|malle|trunk; chest
+noun|syndicat|trade union; union
+noun|parapluie|umbrella
+adverb|décidément|clearly; definitely
+noun|rampe|ramp; handrail
+verb|interpréter|to interpret; to perform
+adjective|clandestin|secret; clandestine
+adjective|inquiétant|worrying; disturbing
+noun|maréchal|marshal
+noun|haricot|bean
+noun|pleur|tear; weeping
+noun|pâté|pâté; city block
+adjective|excitant|exciting; stimulating
+noun|tripe|tripe; guts
+noun|décharge|landfill; electric shock; discharge
+noun|défilé|parade; march
+noun|teint|complexion
+verb|accabler|to overwhelm; to burden
+noun|remise|discount; handover
+noun|citron|lemon
+verb|nouer|to tie; to knot
+noun|fantaisie|fantasy; whim
+noun|état-major|general staff; high command
+noun|échantillon|sample
+noun|livraison|delivery
+verb|agrandir|to enlarge; to expand
+noun|farce|prank; stuffing; farce
+noun|pub|ad; commercial
+noun|étiquette|label; tag; etiquette
+noun|chiffon|rag; cloth
+noun|coupure|cut; power outage
+verb|rôder|to prowl; to lurk
+noun|gorgée|mouthful; sip
+adjective|violet|purple; violet
+verb|enfouir|to bury
+adjective|souple|flexible; supple
+noun|combattant|fighter; combatant
+adjective|tordu|twisted; bent
+noun|évolution|evolution; development
+verb|analyser|to analyze
+adjective|sonore|sound; loud; resonant
+noun|poire|pear
+noun|confiture|jam; preserves
+verb|louper|to miss; to botch
+verb|dévoiler|to reveal; to unveil
+verb|entasser|to pile up; to cram
+verb|frôler|to brush against; to skim
+noun|cran|courage; notch
+verb|émerger|to emerge; to surface
+verb|extraire|to extract; to pull out
+noun|promotion|promotion; special offer
+noun|député|member of parliament; deputy
+noun|peignoir|bathrobe; dressing gown
+verb|éclaircir|to clear up; to clarify; to thin out
+adjective|inconscient|unconscious; unaware
+verb|trinquer|to clink glasses; to toast
+adjective|antique|ancient; antique
+adjective|scientifique|scientific; scientist
+noun|nappe|tablecloth
+noun|crête|ridge; crest
+verb|accéder|to access; to reach; to get to
+adjective|exquis|delicious; exquisite
+noun|registre|register; record
+adjective|habile|skillful; clever
+verb|intriguer|to intrigue; to puzzle
+noun|étang|pond
+verb|paralyser|to paralyze
+noun|scrupule|scruple; qualm
+noun|équipement|equipment
+noun|farine|flour
+adjective|légal|legal; lawful
+verb|résumer|to summarize; to sum up
+verb|redonner|to give back; to restore
+verb|tacher|to stain
+noun|délit|offense; crime
+noun|flûte|flute; champagne glass
+verb|prescrire|to prescribe
+verb|souligner|to underline; to emphasize
+noun|contenu|content; contents
+noun|hangar|shed; hangar
+verb|sombrer|to sink; to founder
+verb|forger|to forge; to shape
+adjective|enfantin|childlike; childish
+verb|encaisser|to cash in; to withstand
+adjective|gênant|embarrassing; annoying; awkward
+noun|corvée|chore; drudgery
+noun|jeton|token; chip; counter
+verb|diffuser|to broadcast; to spread
+noun|bouchon|cork; cap; traffic jam
+verb|liquider|to liquidate; to settle
+noun|éditeur|publisher; editor
+noun|locataire|tenant; renter
+noun|baguette|baguette; chopstick
+noun|palier|landing; level; stage
+noun|crapaud|toad
+noun|brin|bit; sprig
+noun|humiliation|humiliation
+noun|gage|pledge; pawn; guarantee
+noun|vanité|vanity; futility
+noun|vainqueur|winner; victor
+verb|souiller|to soil; to sully
+verb|longer|to go along; to skirt
+adjective|épouvantable|dreadful; awful; appalling
+noun|politesse|politeness; courtesy
+adverb|énormément|enormously; a lot
+adjective|féroce|fierce; ferocious
+noun|bénéfice|profit; benefit
+noun|ride|wrinkle; ripple
+noun|poêle|frying pan
+verb|engloutir|to swallow up; to devour
+noun|pudeur|modesty; decency
+noun|battement|beat; flapping
+adjective|pathétique|pathetic
+noun|prudence|caution; prudence
+noun|agitation|agitation; commotion; turmoil
+verb|passionner|to fascinate; to thrill
+verb|larguer|to drop; to dump; to release
+noun|crabe|crab
+adjective|téléphonique|phone; telephone
+verb|offenser|to offend
+verb|questionner|to question
+verb|poster|to mail; to post
+noun|latin|Latin
+adjective|ignoble|vile; disgusting
+noun|parquet|wooden floor; prosecutor's office
+verb|naviguer|to sail; to browse; to navigate
+adjective|répugnant|disgusting; repulsive
+noun|règne|reign; rule
+noun|thèse|thesis; argument
+noun|gêne|discomfort; embarrassment; inconvenience
+verb|délirer|to rave; to be delusional
+adverb|attentivement|carefully; attentively
+noun|recours|recourse; resort
+adjective|scolaire|school; academic
+verb|accourir|to rush; to run up
+noun|cocktail|cocktail; cocktail party
+noun|square|small park; public garden
+verb|remporter|to win; to take back
+noun|claque|slap
+noun|antenne|antenna; aerial
+noun|ralenti|slow motion; idling
+noun|pan|section; piece
+adjective|dramatique|dramatic; tragic
+noun|traînée|trail; streak
+noun|étendue|expanse; extent
+noun|lard|bacon; pork fat
+verb|renaître|to be reborn; to revive
+verb|freiner|to brake; to slow down
+noun|signification|meaning; significance
+adjective|convenable|appropriate; proper; decent
+noun|cafard|cockroach; the blues
+verb|convertir|to convert; to turn into
+noun|hurlement|howl; scream
+adjective|doué|talented; gifted
+verb|insinuer|to insinuate; to imply
+noun|flacon|small bottle; vial
+adjective|brusque|sudden; abrupt; curt
+verb|réconcilier|to reconcile; to make up
+noun|billard|billiards; pool
+verb|transférer|to transfer; to move
+verb|renier|to disown; to renounce; to deny
+verb|grogner|to growl; to grumble
+adjective|pointu|pointed; sharp
+verb|capter|to pick up; to catch; to understand
+verb|peiner|to struggle; to toil
+noun|rivage|shore; coast
+verb|frémir|to shudder; to tremble; to simmer
+noun|banquette|bench seat; seat
+verb|élargir|to widen; to broaden; to enlarge
+verb|dépouiller|to strip; to skin; to go through
+verb|dissiper|to dispel; to dissipate
+noun|fusée|rocket
+noun|tiers|third; third party
+noun|pelouse|lawn
+noun|associé|partner; associate
+verb|rafraîchir|to cool; to refresh
+noun|estime|esteem; respect
+verb|embarrasser|to embarrass; to clutter
+noun|caoutchouc|rubber
+verb|manier|to handle; to wield
+noun|condamné|convict; condemned person
+verb|susciter|to arouse; to provoke
+noun|cruauté|cruelty
+noun|gilet|waistcoat; cardigan; vest
+noun|épave|wreck; shipwreck
+adjective|capital|essential; major
+verb|harceler|to harass; to pester
+verb|renouveler|to renew; to replace
+noun|bistrot|bistro; café
+adverb|contrairement|unlike; contrary to
+noun|avertissement|warning; notice
+noun|menotte|handcuffs
+noun|fiston|son; sonny
+noun|arc|bow; arc
+noun|cliché|cliché; photograph
+noun|passant|passer-by
+verb|refroidir|to cool; to get cold
+noun|manège|merry-go-round; riding school
+noun|revers|setback; reverse side; lapel
+noun|semelle|sole
+noun|exemplaire|copy; specimen
+adjective|clos|closed; shut
+noun|exigence|demand; requirement
+noun|calendrier|calendar; schedule
+noun|abeille|bee
+noun|testament|will; testament
+noun|tourment|torment; anguish
+noun|raisin|grape
+adjective|favorable|favourable; positive
+adjective|infernal|infernal; hellish
+verb|invoquer|to cite; to invoke
+noun|cire|wax; beeswax
+verb|régaler|to treat; to delight
+noun|pou|louse
+noun|écurie|stable
+adjective|révolutionnaire|revolutionary; groundbreaking
+noun|étoffe|fabric; material
+noun|haie|hedge
+verb|aboyer|to bark
+verb|redire|to say again; to repeat
+adjective|impuissant|powerless; helpless
+adjective|terrestre|terrestrial; land
+adjective|couché|lying down; in bed
+noun|plâtre|plaster; cast
+verb|consommer|to consume; to use
+verb|tâter|to feel; to probe
+noun|foulard|scarf; headscarf
+verb|camper|to camp
+verb|patienter|to wait; to be patient
+adjective|commode|convenient; handy
+noun|balance|scales; balance
+noun|étagère|shelf; bookcase
+verb|écrier|to exclaim; to cry out
+adjective|parisien|Parisian
+adjective|allumé|lit; switched on
+verb|déchaîner|to unleash; to stir up
+noun|baleine|whale
+verb|effleurer|to brush against; to graze
+verb|récompenser|to reward
+verb|activer|to activate; to speed up
+verb|rayer|to cross out; to scratch
+verb|transpirer|to sweat; to perspire
+adjective|chargé|loaded; busy
+adjective|obligé|obliged; forced
+noun|tige|stem; rod
+noun|consigne|instructions; left luggage; deposit
+verb|économiser|to save; to economise
+adjective|stérile|sterile; infertile; barren
+noun|porteur|carrier; porter
+adjective|masculin|masculine; male
+noun|jumelle|twin; binoculars
+verb|méditer|to ponder; to meditate
+noun|notion|notion; concept
+noun|notaire|notary
+adjective|cru|raw; crude
+noun|confidence|secret; confidence
+noun|biche|doe; hind
+noun|mendiant|beggar
+verb|bercer|to rock; to lull
+adjective|loyal|loyal; faithful
+noun|extrémité|end; tip; extremity
+noun|pavé|cobblestone; paving stone
+noun|culte|worship; cult
+adjective|conséquent|substantial; consistent
+noun|reportage|report; news report
+noun|renard|fox
+adverb|éternellement|forever; eternally
+noun|agression|attack; aggression
+adjective|occidental|Western
+noun|parrain|godfather; sponsor
+noun|casse|breakage; damage
+noun|développement|development
+noun|colis|parcel; package
+noun|squelette|skeleton
+verb|engendrer|to generate; to cause
+adjective|gêné|embarrassed; uncomfortable
+noun|conserve|canned food; preserve
+verb|navrer|to sadden; to upset
+verb|épier|to spy on; to watch
+verb|résigner|to resign oneself; to give up
+noun|trousse|pencil case; kit
+noun|aigle|eagle
+verb|brosser|to brush
+noun|gaieté|cheerfulness; gaiety
+verb|enflammer|to set on fire; to inflame
+verb|déchiffrer|to decipher; to decode
+noun|correspondance|correspondence; connection
+adjective|universel|universal
+verb|embrouiller|to confuse; to muddle
+noun|détenu|prisoner; inmate
+noun|peloton|platoon; pack
+noun|quarantaine|quarantine; about forty
+noun|bouffée|puff; breath
+noun|montant|amount; total
+noun|injure|insult; offence
+verb|faufiler|to slip through; to sneak
+verb|expulser|to expel; to evict
+noun|trêve|truce; respite
+noun|crêpe|pancake; crêpe
+noun|artifice|trick; artifice
+noun|fracas|crash; din
+verb|survenir|to occur; to arise
+noun|colle|glue; paste
+noun|référence|reference
+noun|garantie|guarantee; warranty
+noun|marine|navy
+noun|paye|pay; wages
+noun|concession|concession; dealership
+verb|décourager|to discourage
+verb|escalader|to climb; to scale
+noun|lessive|laundry; washing powder
+verb|caler|to wedge; to stall
+adjective|séduisant|attractive; seductive; charming
+verb|manipuler|to handle; to manipulate
+noun|permanence|on-call duty; study hall; permanence
+adjective|roulant|rolling; wheeled
+noun|organisme|organism; organization
+adjective|mélancolique|melancholy
+adjective|insignifiant|insignificant; trivial
+adjective|complexe|complex; complicated
+adjective|émouvant|moving; touching
+adjective|inhabituel|unusual
+adjective|éclatant|bright; brilliant; dazzling
+verb|indigner|to outrage; to make indignant
+verb|retentir|to ring out; to resound
+verb|entrevoir|to glimpse; to make out
+noun|impasse|dead end; deadlock
+noun|pressentiment|premonition; hunch
+noun|automobile|car; automobile
+adjective|grotesque|grotesque; ridiculous
+noun|croissant|croissant; crescent
+noun|épine|thorn; spine
+verb|débuter|to begin; to start
+adjective|gracieux|graceful; gracious
+verb|qualifier|to describe; to call; to qualify
+verb|masquer|to hide; to mask
+noun|écharpe|scarf; sling; sash
+noun|donne|card deal; situation
+noun|index|index finger; index
+noun|morgue|morgue; haughtiness
+noun|vestiaire|cloakroom; changing room
+noun|sûreté|safety; security
+noun|commerçant|shopkeeper; trader; retailer
+noun|écolier|schoolboy; schoolchild
+noun|horaire|schedule; timetable
+verb|revêtir|to put on; to cover
+verb|compléter|to complete; to supplement
+verb|enlacer|to embrace; to wrap around
+noun|culot|nerve; cheek; gall
+noun|tournant|bend; turning point
+verb|instruire|to teach; to educate
+noun|chevelure|head of hair; hair
+noun|comédien|actor; comedian
+adjective|sordide|sordid; squalid
+noun|composition|composition; essay
+noun|caverne|cave; cavern
+noun|hôtesse|hostess; receptionist
+adjective|savant|learned; scholarly
+adjective|louche|shady; suspicious; dubious
+verb|râler|to grumble; to complain; to moan
+verb|ruer|to rush; to kick
+noun|agonie|death throes; agony
+verb|encombrer|to clutter; to obstruct; to burden
+adjective|résolu|determined; solved
+verb|acharner|to persist; to hound
+noun|chômage|unemployment
+verb|flamber|to soar; to blaze
+noun|pâtisserie|pastry; pastry shop
+noun|retrait|withdrawal; retreat
+noun|fourgon|van
+noun|jean|jeans
+adverb|fortement|strongly; greatly
+noun|coucou|cuckoo; cuckoo clock
+noun|entrailles|guts; entrails
+noun|sifflement|whistling; hissing
+noun|coquille|shell; typo
+verb|épanouir|to bloom; to blossom
+verb|inciter|to encourage; to urge
+verb|croquer|to crunch; to bite
+verb|reconstituer|to reconstruct; to piece together
+adjective|chaleureux|warm; friendly
+verb|flairer|to sniff; to scent
+noun|pic|peak; spike; woodpecker
+adjective|convaincu|convinced; persuaded
+adjective|comique|funny; comic
+noun|communion|communion
+noun|cadet|younger sibling; junior; cadet
+verb|blanchir|to whiten; to launder; to blanch
+noun|palmier|palm tree
+verb|consumer|to consume; to burn up
+adjective|éventuel|possible; potential
+noun|projecteur|projector; spotlight
+adverb|nettement|clearly; definitely; distinctly
+noun|licence|licence; permit; bachelor's degree
+noun|chandelle|candle
+noun|ivresse|drunkenness; intoxication
+verb|encercler|to surround; to encircle
+noun|bouchée|mouthful; bite
+verb|avérer|to turn out; to prove
+noun|embarras|embarrassment; difficulty
+noun|épicerie|grocery store; convenience store
+adjective|effrayé|frightened; scared
+noun|clôture|fence; closing
+adjective|chauve|bald
+verb|fiancer|to get engaged
+noun|cordon|cord; string; strap
+noun|vingtaine|about twenty; twenty or so
+noun|verrou|bolt; lock
+verb|enrouler|to roll up; to wrap; to wind
+noun|intrigue|plot; intrigue
+noun|coque|shell; hull; phone case
+verb|ricaner|to snicker; to sneer
+noun|do|note C; do
+verb|crisper|to tense up; to clench
+verb|tutoyer|to say tu to
+adjective|passionnant|fascinating; exciting; thrilling
+adjective|forcé|forced; strained
+adjective|insensible|insensitive; numb; unfeeling
+adjective|matinal|morning; early-rising
+verb|attendrir|to soften; to move
+verb|obstiner|to persist; to insist
+noun|chevet|bedside
+verb|tripoter|to fiddle with; to fidget with
+noun|bazar|mess; junk; bazaar
+noun|dirigeant|leader; manager
+adjective|tremblant|trembling; shaking; shaky
+noun|oxygène|oxygen
+noun|partisan|supporter; advocate
+adjective|susceptible|likely; touchy
+noun|fente|slot; crack; slit
+verb|encadrer|to frame; to supervise; to surround
+adjective|infâme|vile; despicable
+adjective|mobile|mobile; movable
+noun|lacet|shoelace; lace
+verb|savourer|to savor; to enjoy
+noun|voûte|vault; arch
+adjective|abominable|dreadful; abominable
+noun|relais|relay; handover
+noun|buste|bust; upper body
+verb|blâmer|to blame; to criticize
+noun|condamnation|conviction; condemnation
+noun|scotch|sticky tape; Scotch whisky
+noun|rentrée|return to school; start of term
+noun|ferraille|scrap metal; junk
+noun|frappe|strike; typing
+adjective|oriental|eastern; oriental
+noun|cortège|procession; motorcade
+noun|lustre|chandelier; shine; long time
+noun|rempart|rampart; city wall
+adjective|éclairé|lit; enlightened
+verb|souper|to have supper; to dine
+noun|détente|relaxation; trigger
+verb|restaurer|to restore
+noun|fardeau|burden; load
+noun|moquette|carpet; wall-to-wall carpet
+adverb|néanmoins|nevertheless; nonetheless
+noun|déplacement|trip; movement; journey
+noun|proximité|proximity; nearness
+verb|enquêter|to investigate
+adjective|pitoyable|pitiful; pathetic
+noun|lavabo|sink; washbasin
+adjective|avide|eager; greedy
+noun|librairie|bookshop; bookstore
+noun|égalité|equality; tie
+adjective|impitoyable|ruthless; merciless
+noun|puzzle|puzzle; jigsaw puzzle
+verb|reconstruire|to rebuild
+noun|moule|mold; mould
+noun|pendule|clock; pendulum clock
+adjective|écarté|remote; spread apart; ruled out
+noun|fouille|search; excavation
+noun|enceinte|speaker; enclosure
+noun|recul|decline; retreat; hindsight
+verb|courber|to bend; to curve
+noun|cierge|church candle; altar candle
+adjective|quitte|quits; even
+verb|évaluer|to assess; to evaluate
+verb|alimenter|to feed; to supply
+noun|joint|joint; seal; gasket
+verb|dessécher|to dry out; to parch
+noun|cure|course of treatment; cure
+adjective|serein|serene; calm
+adjective|animé|lively; animated
+verb|digérer|to digest; to stomach
+adjective|perpétuel|perpetual; constant; endless
+noun|gentleman|gentleman
+adjective|mourant|dying
+verb|piloter|to pilot; to fly
+noun|manuel|textbook; manual
+noun|vacarme|loud noise; din; uproar
+verb|commenter|to comment on
+verb|incarner|to embody; to portray
+noun|scie|saw
+adjective|épuisé|exhausted; sold out
+noun|voisinage|neighbourhood; vicinity
+noun|méchanceté|meanness; malice
+adjective|médiocre|mediocre; poor
+noun|enseignement|teaching; education
+noun|tonneau|barrel; cask
+adjective|glacial|freezing; icy
+verb|dévisager|to stare at
+verb|cligner|to blink
+verb|démonter|to dismantle; to take apart
+noun|infirmerie|sick bay; infirmary
+noun|cerise|cherry
+adjective|lamentable|awful; deplorable; pitiful
+noun|grade|rank
+verb|solliciter|to request; to solicit
+noun|bétail|livestock; cattle
+verb|charrier|to tease; to cart
+noun|collaborateur|employee; collaborator
+verb|décréter|to decree; to declare
+noun|lanterne|lantern
+verb|affaiblir|to weaken
+noun|corbeille|basket; wastebasket
+noun|souche|stump; strain
+verb|étreindre|to embrace; to hug
+noun|cloison|partition; partition wall
+noun|nourrice|childminder; nanny
+noun|tranquillité|peace; tranquility
+noun|gouffre|abyss; chasm
+adverb|bêtement|stupidly; foolishly
+noun|tourbillon|whirlwind; whirlpool
+noun|pellicule|film; thin layer
+verb|maigrir|to lose weight; to get thinner
+adjective|diabolique|devilish; diabolical
+noun|prodige|prodigy; wonder
+noun|escorte|escort
+noun|frite|fries; chips
+noun|cascade|waterfall; stunt; cascade
+verb|ajuster|to adjust
+noun|étable|cowshed
+noun|caleçon|boxer shorts; underpants
+noun|rame|oar; train set
+noun|corbeau|crow; raven
+verb|miner|to undermine; to mine
+noun|enseigne|shop sign; sign
+noun|supplice|torture; torment
+noun|conception|design; conception; view
+adjective|accompli|accomplished; completed
+noun|rebord|ledge; rim
+adjective|éloigné|distant; remote; far away
+verb|révolter|to revolt; to disgust
+verb|trouer|to pierce; to make holes in
+adjective|éteint|switched off; extinct
+verb|présider|to chair; to preside over
+adjective|singulier|singular; strange
+verb|agripper|to grab; to grip
+adverb|dorénavant|from now on; henceforth
+noun|mare|pond
+noun|brebis|ewe; sheep
+adjective|inouï|unheard of; incredible
+adjective|salé|salty; salted
+noun|pique|spear; pike
+verb|déshonorer|to disgrace; to dishonour
+verb|dériver|to drift; to derive
+noun|perroquet|parrot
+noun|roulette|roulette; small wheel
+adverb|difficilement|with difficulty; hardly
+adjective|prodigieux|amazing; prodigious
+verb|rabattre|to fold down; to close
+verb|dissoudre|to dissolve; to break up
+verb|empoigner|to grab; to grasp
+noun|fauve|wild beast; big cat
+noun|adjoint|deputy; assistant
+noun|balade|walk; stroll
+adjective|chimique|chemical
+noun|halte|stop; break
+noun|brouhaha|hubbub; commotion
+verb|feuilleter|to leaf through; to flick through
+adjective|excité|excited
+verb|inverser|to reverse; to invert
+adjective|plaisant|pleasant; pleasing
+verb|sursauter|to jump; to flinch
+noun|moineau|sparrow
+noun|inconvénient|drawback; disadvantage
+noun|marmite|cooking pot; pot
+noun|évier|sink
+noun|tempérament|temperament; character
+verb|répugner|to disgust; to repel
+verb|chevaucher|to ride; to straddle; to overlap
+verb|froisser|to crumple; to crease
+noun|condoléance|condolence
+adjective|vaillant|brave; valiant
+verb|orienter|to direct; to guide
+verb|revendre|to resell; to sell again
+verb|enrager|to be furious; to rage
+noun|cote|rating; popularity; quotation
+verb|submerger|to overwhelm; to submerge
+noun|enregistrement|recording; record; check-in
+noun|chaussée|roadway; road surface
+verb|élancer|to rush forward; to soar
+noun|berge|riverbank; bank
+noun|délicatesse|delicacy; tact
+noun|contrôleur|ticket inspector; controller; inspector
+noun|chargement|loading; load; shipment
+noun|franchise|frankness; franchise; honesty
+adjective|malsain|unhealthy; unwholesome
+noun|carnaval|carnival
+verb|ressaisir|to pull oneself together; to regain control
+noun|grippe|flu; influenza
+verb|frissonner|to shiver; to tremble; to shudder
+noun|perche|perch; pole
+noun|faille|flaw; weakness; fault
+noun|déchet|waste; rubbish; trash
+noun|bilan|assessment; balance sheet; review
+adjective|triple|triple; threefold
+noun|fût|barrel; cask; keg
+adverb|notamment|in particular; especially; notably
+noun|application|application; app; effort
+noun|duel|duel
+adjective|turc|Turkish
+adjective|costaud|strong; sturdy
+noun|indication|indication; direction; instruction
+noun|délégation|delegation
+adjective|issu|coming from; descended from
+verb|rendormir|to go back to sleep
+verb|dénicher|to find; to unearth; to track down
+noun|crasse|grime; filth; dirt
+adjective|obligatoire|mandatory; compulsory; obligatory
+noun|armure|armor
+noun|plongée|diving; dive
+verb|confronter|to confront; to compare
+adjective|relatif|relative; related to
+noun|rappel|reminder; booster; encore
+noun|itinéraire|route; itinerary
+noun|sentence|court sentence; verdict; maxim
+verb|rallumer|to relight; to turn on again; to rekindle
+noun|souverain|sovereign; ruler
+adjective|élémentaire|basic; elementary
+noun|andouille|idiot; tripe sausage
+verb|épater|to amaze; to impress
+noun|pousse|shoot; sprout; growth
+verb|couver|to brood; to incubate; to coddle
+noun|mamie|grandma; granny
+noun|bouillie|porridge; mush; pulp
+adjective|usé|worn out; worn
+noun|aurore|dawn; aurora
+verb|tasser|to pack down; to settle; to cram
+verb|farcir|to stuff
+adjective|ravi|delighted; thrilled; overjoyed
+noun|revenu|income; revenue
+noun|interprétation|interpretation; performance
+adverb|durement|harshly; hard; severely
+noun|besogne|chore; task
+verb|déduire|to deduce; to deduct; to infer
+noun|secousse|jolt; shock; tremor
+verb|chantonner|to hum; to sing softly
+noun|protestation|protest; objection
+adjective|illustre|famous; illustrious
+verb|brailler|to yell; to bawl
+verb|reconduire|to drive back; to renew
+adverb|gaiement|cheerfully; happily
+noun|canot|small boat; rowboat
+verb|pressentir|to sense; to foresee
+noun|labyrinthe|maze; labyrinth
+noun|impuissance|helplessness; powerlessness
+noun|nuance|nuance; shade
+noun|gendarmerie|police station; gendarmerie
+verb|resserrer|to tighten; to narrow
+noun|communisme|communism
+noun|escroc|swindler; crook
+noun|interprète|interpreter; performer
+adjective|formel|formal; official
+verb|rajeunir|to rejuvenate; to make younger; to look younger
+verb|bouder|to sulk; to pout
+noun|pignon|pine nut; sprocket; gable
+verb|sceller|to seal
+noun|bravo|bravo; cheer; applause
+noun|pionnier|pioneer
+verb|reporter|to postpone; to carry forward
+verb|déprimer|to depress; to be depressed
+adjective|égaré|lost; stray; misplaced
+noun|top|top; the best; beep
+verb|contracter|to contract; to catch; to tense
+adjective|épatant|great; amazing
+noun|coulisse|backstage; wings
+verb|dorer|to brown; to gild; to tan
+noun|citation|quotation; quote; citation
+noun|centime|cent; centime
+noun|arbitre|referee; umpire
+noun|glaçon|ice cube; icicle
+adjective|vicieux|vicious; depraved
+verb|sculpter|to sculpt; to carve
+verb|décliner|to decline; to turn down; to wane
+noun|noyau|pit; stone; nucleus
+verb|agresser|to attack; to assault; to mug
+adjective|lucide|lucid; clear-headed
+noun|consul|consul
+noun|inverse|opposite; reverse; inverse
+verb|abstenir|to abstain; to refrain
+noun|donneur|donor; giver; dealer
+verb|requérir|to require; to call for; to demand
+verb|conférer|to confer; to give; to grant
+noun|fusion|merger; fusion
+adjective|inhumain|inhuman; inhumane
+adjective|antérieur|previous; earlier; prior
+noun|émeute|riot; uprising
+noun|fiançailles|engagement
+adverb|strictement|strictly; absolutely
+adverb|manifestement|obviously; clearly
+noun|entraîneur|coach; trainer
+noun|astre|star; celestial body
+noun|communiqué|press release; statement; bulletin
+noun|coca|cola; Coke; coca plant
+verb|propager|to spread; to propagate
+noun|lentille|lentil; lens; contact lens
+verb|exhiber|to show off; to display; to exhibit
+noun|porcelaine|porcelain; china
+adjective|soucieux|worried; concerned
+adjective|navré|sorry; very sorry; distressed
+noun|tartine|slice of bread; toast
+adjective|fatigant|tiring; annoying
+noun|limonade|lemonade; lemon soda
+noun|gomme|eraser; gum
+verb|river|to rivet
+noun|consultation|consultation; medical appointment
+noun|truand|crook; gangster
+noun|lycéen|high school student
+verb|influencer|to influence
+noun|tampon|stamp; pad; plug
+verb|conjurer|to beg; to ward off
+verb|bénéficier|to benefit from; to enjoy
+adverb|purement|purely; simply
+noun|décret|decree
+noun|monture|frame; setting; mount
+noun|touffe|tuft; clump
+noun|zinc|zinc; bar counter
+noun|procédé|process; method
+noun|nouveauté|novelty; new thing
+verb|absenter|to go away; to be absent
+verb|pondre|to lay eggs
+verb|allier|to combine; to ally
+noun|voyant|psychic; warning light
+verb|relancer|to restart; to follow up with; to boost
+noun|crèche|day nursery; nativity scene
+verb|localiser|to locate; to pinpoint
+verb|doter|to equip; to endow
+noun|boucherie|butcher's shop; butchery
+noun|bûcher|pyre; woodshed
+adjective|républicain|republican
+noun|enlèvement|kidnapping; removal
+verb|caser|to fit in; to settle down
+noun|cargo|cargo ship; freighter
+verb|rebondir|to bounce; to bounce back
+noun|labeur|hard work; toil
+adjective|farouche|shy; wild
+verb|dispenser|to give; to exempt
+noun|colombe|dove
+noun|tuile|roof tile; bad luck
+noun|plantation|plantation; planting
+noun|artère|artery; main road
+adjective|mondain|high-society; worldly
+noun|couturier|fashion designer
+verb|grignoter|to snack; to nibble
+adjective|méfiant|wary; distrustful
+noun|autrichien|Austrian
+adjective|détaché|detached; loose
+noun|pétrin|mess; tight spot
+verb|adoucir|to soften; to sweeten
+noun|purée|mashed potatoes; puree
+verb|acquitter|to pay; to acquit
+noun|gravier|gravel
+verb|scruter|to scan; to scrutinize
+noun|rédaction|writing; essay; editorial staff
+noun|carcasse|carcass; frame
+verb|subsister|to survive; to remain
+noun|sphère|sphere; field
+noun|consommation|consumption; drink
+adjective|blindé|armored; bulletproof
+noun|ravitaillement|resupply; supplies
+noun|bouillon|broth; stock
+noun|butin|loot; spoils
+noun|pénombre|half-light; dim light
+noun|vagabond|vagrant; tramp
+verb|déguster|to taste; to enjoy
+noun|agenda|planner; appointment book
+noun|naufrage|shipwreck; disaster
+adjective|égyptien|Egyptian
+noun|torchon|dish towel; cloth
+verb|prélever|to deduct; to take a sample
+verb|filtrer|to filter; to screen
+noun|gaillard|guy; fellow
+noun|statut|status
+noun|business|business
+noun|serre|greenhouse; talon
+noun|relève|relief shift; new generation
+noun|catalogue|catalogue
+noun|logis|dwelling; lodging
+noun|bavardage|chatter; chit-chat
+noun|tract|leaflet; flyer
+noun|bretelle|strap; suspenders
+verb|ramer|to row; to struggle
+adjective|affamé|starving; hungry
+noun|parage|vicinity; surroundings
+verb|déformer|to distort; to deform; to warp
+verb|angoisser|to make anxious; to worry
+noun|bestiole|small creature; bug
+noun|piquet|stake; picket
+noun|navette|shuttle
+adjective|fasciste|fascist
+noun|stage|internship; training course
+adjective|enthousiaste|enthusiastic
+verb|simuler|to simulate; to fake
+adjective|lugubre|gloomy; dismal
+noun|ardoise|slate; small chalkboard
+verb|conter|to tell; to recount
+noun|boss|boss
+noun|repère|landmark; marker
+adjective|poussiéreux|dusty
+verb|résider|to reside; to live
+noun|trappe|trapdoor; hatch
+adjective|fâcheux|unfortunate; annoying
+noun|cadence|rhythm; pace
+noun|craquement|crack; creak
+noun|bise|cheek kiss; north wind
+verb|détailler|to detail; to examine closely
+verb|gober|to swallow whole; to fall for
+adjective|sanguin|blood; hot-tempered
+verb|survoler|to fly over; to skim through
+adjective|sucré|sweet; sugary
+adjective|brut|raw; crude; gross
+adjective|stupéfait|stunned; astonished
+noun|chauve-souris|bat
+noun|variété|variety; type
+adjective|suspendu|hanging; suspended
+noun|aïeul|ancestor; grandfather
+adverb|assurément|certainly; definitely
+noun|axe|axis; main road
+noun|artisan|craftsman; artisan
+noun|succession|succession; series; inheritance
+adjective|souffrant|unwell; suffering
+verb|tisser|to weave; to spin
+verb|aventurer|to venture
+noun|tortue|turtle; tortoise
+noun|cube|cube
+noun|kiosque|kiosk; bandstand
+noun|partage|sharing; division
+noun|socialisme|socialism
+noun|irruption|bursting in; sudden appearance
+noun|clairière|clearing; glade
+noun|protégé|protégé
+adjective|spontané|spontaneous
+noun|méditation|meditation; reflection
+noun|gain|gain; profit
+noun|envoyé|envoy; messenger
+noun|gouttière|gutter
+noun|commune|municipality; commune
+noun|armement|armament; weapons
+adverb|volontairement|on purpose; voluntarily
+verb|démissionner|to resign; to quit
+adjective|trempé|soaked; drenched
+verb|verrouiller|to lock; to bolt
+noun|gelée|jelly; frost
+adjective|stratégique|strategic
+adjective|terne|dull; drab
+noun|récréation|recess; break time
+verb|rallier|to rally; to win over
+adjective|grillé|grilled; toasted
+noun|sardine|sardine
+noun|diplomate|diplomat
+noun|fabrication|manufacturing; production
+noun|poutre|beam; balance beam
+noun|intermédiaire|intermediary; go-between
+noun|entourage|entourage; those around you
+noun|bâche|tarpaulin; cover
+noun|cargaison|cargo; load
+adjective|réciproque|mutual; reciprocal
+noun|cabaret|cabaret; nightclub
+noun|guichet|ticket window; counter
+noun|antiquité|antiquity; antique
+adverb|entre-temps|meanwhile
+noun|coquin|rascal; scamp
+verb|accommoder|to prepare food; to adapt
+noun|algue|seaweed; alga
+adjective|immonde|disgusting; vile
+noun|suspension|suspension; adjournment
+noun|bide|flop; belly
+verb|déraper|to skid; to slip
+adjective|superficiel|superficial; shallow
+noun|chemisier|blouse
+noun|boulette|meatball; small ball
+noun|pion|pawn; game piece
+noun|carrelage|tiles; tiled floor
+noun|facilité|ease
+verb|devancer|to get ahead of; to precede
+verb|initier|to introduce; to initiate
+verb|imprégner|to soak; to permeate
+adjective|errant|stray; wandering
+noun|rafale|gust; burst
+verb|atténuer|to soften; to reduce; to ease
+adjective|mexicain|Mexican
+verb|frire|to fry
+verb|approprier|to appropriate; to adapt
+adjective|basque|Basque
+adjective|furtif|furtive; stealthy
+noun|projection|projection; screening
+noun|ascension|ascent; rise
+noun|crampe|cramp
+verb|mûrir|to ripen; to mature
+noun|volée|flock; volley
+noun|envoi|sending; shipment
+adjective|fade|bland; dull
+noun|traite|slave trade; milking
+noun|sauvetage|rescue
+adverb|habituellement|usually
+verb|percher|to perch
+noun|dispositif|device; system; arrangement
+noun|tombée|nightfall; fall
+noun|célébrité|celebrity; fame
+adjective|parlant|talking; expressive
+adjective|hideux|hideous; ugly; grotesque
+noun|roulement|rolling; bearing; rotation
+noun|entente|agreement; understanding; harmony
+noun|parcelle|plot of land; fragment
+verb|gaffer|to blunder; to make a gaffe
+verb|éduquer|to educate; to raise
+noun|massage|massage
+noun|entrain|liveliness; energy; spirit
+noun|marionnette|puppet; marionette
+noun|carabine|rifle; carbine
+noun|compétence|skill; competence; jurisdiction
+adjective|moite|damp; clammy; sweaty
+verb|réprimer|to suppress; to repress; to quell
+noun|ring|boxing ring
+noun|lièvre|hare
+noun|rançon|ransom
+verb|munir|to equip; to provide
+verb|redoubler|to repeat a year; to intensify; to redouble
+adjective|dérisoire|paltry; derisory
+verb|éplucher|to peel; to scrutinize
+noun|retenue|restraint; deduction; detention
+adjective|gluant|sticky; slimy
+verb|détecter|to detect
+noun|pourriture|rot; decay
+verb|assaillir|to attack; to assail; to besiege
+noun|tarif|rate; fare; price
+noun|concurrence|competition
+noun|commis|clerk; assistant
+verb|recoucher|to go back to bed; to lie down again
+adjective|maléfique|evil; malevolent; baleful
+verb|arrondir|to round off; to round up
+verb|démasquer|to unmask; to expose
+verb|secourir|to rescue; to help; to assist
+adjective|découvert|uncovered; bare
+noun|fugue|running away; fugue
+noun|opportunité|opportunity
+verb|fausser|to distort; to skew; to falsify
+verb|émerveiller|to amaze; to marvel
+noun|bail|lease; long time
+adjective|flottant|floating; flowing; fluctuating
+noun|gazon|lawn; grass
+verb|poindre|to dawn; to appear; to emerge
+noun|grue|crane
+noun|spectre|ghost; spectrum
+verb|éclipser|to eclipse; to overshadow
+noun|gerbe|sheaf; bunch of flowers
+verb|frayer|to clear a way; to spawn
+verb|astiquer|to polish; to shine
+verb|tabasser|to beat up; to thrash
+verb|fouler|to sprain; to trample
+noun|location|rental; renting
+verb|suffoquer|to suffocate; to choke
+verb|bronzer|to tan; to sunbathe
+verb|borner|to limit; to restrict
+noun|hémorragie|bleeding; haemorrhage
+adjective|mécontent|dissatisfied; displeased; unhappy
+verb|impatienter|to make impatient; to get impatient
+noun|taupe|mole
+verb|exaucer|to grant a wish; to fulfil
+verb|méprendre|to be mistaken; to mistake
+noun|van|van
+verb|trier|to sort; to sort out; to select
+noun|meeting|rally; public meeting
+adjective|sobre|sober; plain; restrained
+verb|débloquer|to unblock; to unjam
+noun|efficacité|effectiveness; efficiency
+noun|compteur|meter; counter
+noun|gymnastique|gymnastics; exercise
+verb|répartir|to distribute; to divide up; to share out
+verb|combiner|to combine
+verb|inclure|to include; to enclose
+noun|aire|area; rest area
+noun|actualité|news; current events; topicality
+noun|environnement|environment; surroundings
+verb|écorcher|to scrape; to skin; to mispronounce
+noun|motard|biker; motorcyclist; motorcycle cop
+noun|recoin|nook; recess; corner
+noun|allégresse|joy; elation; cheerfulness
+noun|prétention|pretension; claim; pretentiousness
+adjective|propice|favorable; conducive; suitable
+noun|radar|radar; speed camera
+adjective|alimentaire|food; dietary
+noun|trompe|trunk; horn
+noun|saumon|salmon
+noun|pioche|pickaxe; pick
+noun|coquillage|seashell; shellfish
+verb|rasseoir|to sit down again; to sit back down
+verb|léguer|to bequeath; to hand down
+adjective|frisé|curly; frizzy
+adjective|sensé|sensible; reasonable
+verb|répliquer|to reply; to retort; to replicate
+verb|expirer|to expire; to breathe out
+noun|dinde|turkey
+noun|comté|county
+adjective|gourmand|fond of eating; greedy
+verb|émaner|to emanate; to come from
+noun|raie|hair parting; stripe; skate fish
+noun|déposition|testimony; statement; deposition
+noun|bûcheron|lumberjack; woodcutter
+adjective|rêveur|dreamy; dreamer
+verb|trafiquer|to tamper with; to traffic; to rig
+verb|dévouer|to devote; to dedicate
+noun|crosse|gun butt; hockey stick; crosier
+verb|débiter|to cut up; to reel off; to debit
+adverb|prudemment|carefully; cautiously
+verb|vénérer|to revere; to worship
+noun|malchance|bad luck; misfortune
+noun|portugais|Portuguese
+noun|lassitude|weariness; lassitude
+noun|pharmacien|pharmacist; chemist
+noun|biais|bias; angle; means
+noun|sofa|sofa; couch
+adjective|continu|continuous
+noun|madone|Madonna
+noun|diversion|diversion; distraction
+verb|ranimer|to revive; to rekindle
+verb|financer|to finance; to fund
+noun|haut-parleur|loudspeaker; speaker
+verb|saccager|to ransack; to wreck; to sack
+adverb|pleinement|fully; completely
+noun|tablette|tablet; bar; shelf
+verb|entraver|to hinder; to impede
+noun|frayeur|fright; fear
+noun|sursis|reprieve; suspended sentence
+noun|braguette|trouser fly
+noun|appât|bait
+noun|hold-up|holdup; robbery
+noun|punk|punk; punk rock
+verb|enivrer|to intoxicate; to make drunk
+noun|habitué|regular; regular customer
+noun|sainteté|holiness; sanctity
+adjective|barbare|barbaric; barbarian
+noun|vipère|viper
+noun|flux|flow; flood; tide
+noun|stand|stand; stall; booth
+noun|cachot|dungeon; cell
+noun|moelle|marrow; spinal cord
+noun|abondance|abundance
+noun|atout|asset; trump card; advantage
+noun|agresseur|attacker; aggressor; mugger
+noun|capot|hood; bonnet
+verb|exalter|to exalt; to excite; to elate
+noun|tribune|grandstand; platform; rostrum
+verb|rattacher|to reattach; to link; to attach
+verb|souder|to solder; to weld
+noun|indignation|indignation
+noun|bourg|small town; village
+verb|dévaler|to rush down; to tumble down
+adjective|compréhensif|understanding; sympathetic
+noun|refrain|chorus; refrain
+noun|mention|mention; academic distinction
+noun|élu|elected official; chosen one
+verb|saper|to undermine; to erode
+noun|festin|feast; banquet
+adverb|merveilleusement|wonderfully; marvellously
+noun|pensionnaire|boarder; resident
+verb|décéder|to pass away; to die
+verb|broncher|to flinch; to budge
+noun|étalage|display; stall
+noun|gamme|range; musical scale
+noun|rade|sheltered bay; roadstead
+noun|store|blind; awning
+verb|apprivoiser|to tame; to win over
+verb|incendier|to set on fire; to burn down
+adverb|nécessairement|necessarily; inevitably
+verb|durcir|to harden; to toughen
+noun|sève|sap
+noun|déguisement|costume; disguise
+verb|alléger|to lighten; to ease
+adverb|incroyablement|incredibly; unbelievably
+noun|cale|wedge; ship's hold
+noun|croc|fang; hook
+adjective|infime|tiny; minute
+noun|rapidité|speed; quickness
+verb|enfler|to swell
+noun|visa|visa
+adverb|précédemment|previously; earlier
+noun|raccourci|shortcut; keyboard shortcut
+noun|chapelet|rosary; string
+adjective|éveillé|awake; alert
+verb|aménager|to fit out; to convert
+noun|maniaque|fussy person; obsessive person; maniac
+adjective|concret|concrete; tangible
+verb|amorcer|to begin; to initiate; to prime
+noun|relief|relief; terrain
+adverb|curieusement|curiously; strangely
+noun|fatalité|fate; inevitability
+adjective|tenace|persistent; stubborn; tenacious
+verb|résulter|to result; to stem from
+noun|ragot|gossip; rumour
+adverb|rudement|really; very; roughly
+noun|crapule|scoundrel; rogue
+noun|lignée|line; lineage
+noun|caution|deposit; bail; guarantee
+noun|moisson|harvest; crop
+noun|rizière|rice field; paddy
+adjective|distinct|distinct; separate
+verb|vaciller|to flicker; to wobble; to waver
+noun|chirurgie|surgery
+noun|quinzaine|about fifteen; fortnight
+noun|gentilhomme|nobleman; gentleman
+verb|assoupir|to doze off; to lull
+adjective|funeste|fatal; disastrous
+noun|beignet|doughnut; fritter
+noun|occupant|occupant; occupier
+verb|pomper|to pump
+noun|nombril|navel; belly button
+noun|gâchis|waste; mess
+verb|déverser|to pour out; to dump
+noun|boulet|cannonball; burden
+verb|interpeller|to call out to; to stop and question
+noun|séduction|seduction; charm
+noun|moniteur|instructor; monitor
+noun|mutation|mutation; transfer
+verb|replonger|to dive back; to plunge again
+adjective|hardi|bold; daring
+noun|conduit|duct; pipe
+verb|palper|to feel; to palpate
+noun|poussée|push; surge
+noun|martyre|martyrdom; agony
+noun|intrus|intruder; odd one out
+verb|marmonner|to mutter; to mumble
+noun|défenseur|defender; advocate
+noun|museau|snout; muzzle
+verb|rayonner|to shine; to radiate
+noun|chronique|column; chronicle
+noun|sachet|small bag; packet
+noun|perron|front steps
+noun|alimentation|food; diet; power supply
+adjective|aisé|easy; well-off
+adjective|mouvant|shifting; moving
+noun|crinière|mane
+adjective|rangé|tidy; orderly
+noun|réveillon|Christmas Eve dinner; New Year's Eve
+adjective|bourré|packed; drunk
+adjective|indulgent|lenient; forgiving
+adjective|croyant|believing; religious
+verb|avorter|to have an abortion; to fail
+adjective|relevé|raised; spicy
+noun|pair|peer; equal
+noun|flocon|snowflake; flake
+noun|accouchement|childbirth; delivery
+verb|lisser|to smooth
+noun|peluche|stuffed toy; plush
+verb|bannir|to ban; to banish
+noun|éloge|praise; tribute
+adjective|monotone|monotonous; dull
+noun|prévision|forecast; prediction
+noun|divertissement|entertainment; amusement
+verb|restituer|to return; to give back
+noun|greffe|transplant; graft
+adjective|parfumé|fragrant; scented
+verb|dédaigner|to disdain; to scorn
+verb|pourchasser|to chase; to pursue
+noun|sauveur|saviour; rescuer
+noun|arche|arch; ark
+noun|poussin|chick
+adverb|hautement|highly
+noun|gamelle|bowl; mess tin
+verb|ligoter|to tie up; to bind
+verb|recoudre|to sew back on; to stitch up
+verb|cramponner|to cling; to hold on
+adverb|sagement|wisely; sensibly
+adjective|infect|disgusting; foul
+noun|sous-titre|subtitle; caption
+noun|tirage|draw; print run; circulation
+noun|écorce|bark; rind
+verb|appréhender|to dread; to arrest; to grasp
+verb|déceler|to detect; to uncover
+noun|habileté|skill; dexterity
+verb|noircir|to blacken; to darken
+noun|doyen|dean; oldest member
+noun|fléau|scourge; plague
+noun|cambriolage|burglary; break-in
+verb|languir|to pine; to languish
+noun|finesse|subtlety; delicacy; thinness
+adjective|libéral|liberal; free-market
+adjective|immobilier|property; real estate
+noun|piment|chili pepper
+noun|corsage|bodice; blouse
+verb|échauffer|to warm up; to overheat
+noun|miniature|miniature; thumbnail
+verb|blottir|to snuggle up; to huddle
+noun|lingerie|lingerie
+adjective|contradictoire|contradictory; conflicting
+noun|supposition|assumption; guess
+noun|distributeur|vending machine; ATM; distributor
+noun|déluge|flood; downpour
+verb|égaler|to equal; to match
+noun|gouvernante|governess; housekeeper
+noun|hospice|hospice; care home
+noun|maintien|maintenance; posture
+adjective|tropical|tropical
+noun|pupille|pupil of the eye; ward
+noun|dot|dowry
+noun|chercheur|researcher
+noun|miche|loaf; round loaf
+adjective|satisfaisant|satisfactory; satisfying
+noun|boudin|blood sausage; black pudding
+adjective|immaculé|spotless; immaculate
+noun|round|boxing round
+adjective|détendu|relaxed; loose
+noun|flambeau|torch
+noun|exposé|presentation; talk
+noun|sacoche|bag; satchel
+verb|empresser|to hasten; to hurry
+noun|relâche|respite; break
+verb|affranchir|to free; to stamp
+noun|fresque|fresco; mural
+noun|intendant|steward; bursar
+adjective|implacable|relentless; ruthless
+noun|fanfare|brass band; fanfare
+noun|enjeu|stake; issue
+adjective|morne|gloomy; dull
+noun|averse|downpour; shower
+noun|loque|wreck; rag
+verb|décomposer|to break down; to decompose
+adjective|dressé|upright; trained
+noun|cocotte|casserole pot; Dutch oven
+noun|bobine|reel; spool; coil
+noun|veillée|evening gathering; vigil
+verb|foudroyer|to strike with lightning; to strike down
+adjective|attendu|expected; awaited
+noun|liqueur|liqueur
+noun|laurier|laurel; bay tree
+noun|cochonnerie|junk; rubbish
+adjective|conforme|compliant; in line with
+adjective|impénétrable|impenetrable; inscrutable
+adjective|publicitaire|advertising; promotional
+adjective|hollandais|Dutch
+noun|attache|fastener; tie
+noun|patin|skate; roller skate
+verb|accentuer|to emphasize; to intensify; to stress
+noun|surcroît|addition; extra
+noun|interdiction|ban; prohibition
+noun|supplément|extra charge; supplement
+noun|secte|cult; sect
+adjective|nourri|fed; nourished; sustained
+noun|spaghetti|spaghetti
+noun|fournisseur|supplier; provider
+noun|chausson|slipper; turnover; ballet shoe
+verb|pulvériser|to spray; to pulverize; to smash
+adjective|imprudent|reckless; careless; unwise
+noun|faucon|falcon
+noun|pochette|pouch; clutch bag; sleeve
+noun|rayure|stripe; scratch
+noun|escale|stopover; port of call
+noun|partition|sheet music; musical score
+adjective|crevé|exhausted; punctured
+noun|embuscade|ambush
+noun|tricot|knitting; sweater
+noun|autocar|coach; intercity bus
+noun|jupon|petticoat; underskirt
+adjective|irrégulier|irregular; uneven
+verb|faner|to wilt; to fade; to wither
+verb|crever|to burst; to puncture; to die
+noun|égoïsme|selfishness; egoism
+noun|feutre|felt; felt-tip pen; felt hat
+adjective|coincé|stuck; uptight
+verb|piler|to crush; to grind; to brake hard
+noun|chaton|kitten; catkin
+adjective|réglé|settled; regular
+adjective|forestier|forest; forestry
+noun|investissement|investment
+noun|auditeur|listener; auditor
+verb|abréger|to shorten; to abridge; to cut short
+adjective|mesquin|petty; mean; small-minded
+verb|déplorer|to deplore; to lament; to regret
+adjective|fumant|steaming; smoking
+noun|hublot|porthole; round window
+noun|étui|case; holster
+noun|atterrissage|landing; touchdown
+noun|interrogation|interrogation; quiz; questioning
+noun|pâtissier|pastry chef; pastry cook
+noun|guignol|clown; fool
+noun|infection|infection
+adjective|invraisemblable|implausible; unlikely; incredible
+verb|terrer|to hide away; to burrow
+verb|chausser|to put on shoes; to shoe
+noun|verbe|verb
+verb|débrancher|to unplug; to disconnect; to switch off
+noun|effectif|workforce; headcount
+noun|vanne|valve; sluice gate; wisecrack
+verb|embaumer|to be fragrant; to embalm
+noun|anarchie|anarchy; chaos
+noun|palme|palm leaf; flipper
+noun|gang|gang; criminal group
+preposition|outre|besides; in addition to; on top of
+verb|modeler|to shape; to mould
+noun|outrage|outrage; insult
+noun|déménagement|moving house; removal
+noun|noël|Christmas; Christmas carol
+noun|battant|fighter; go-getter
+noun|utilisation|use; usage
+adjective|argenté|silver; silvery
+noun|détention|detention; possession
+verb|altérer|to alter; to change
+verb|convier|to invite
+noun|clochette|small bell
+noun|provenance|origin; source
+noun|orthographe|spelling; orthography
+noun|apprentissage|learning; apprenticeship
+verb|bégayer|to stutter; to stammer
+verb|friser|to curl; to border on; to graze
+verb|crouler|to crumble; to collapse
+noun|grondement|rumble; roar; growl
+noun|marécage|swamp; marsh
+verb|parfumer|to perfume; to scent
+verb|éclabousser|to splash; to splatter
+noun|zèbre|zebra
+adjective|vêtu|dressed; clothed
+noun|débarras|storeroom; junk room; riddance
+verb|démentir|to deny; to contradict
+verb|corrompre|to corrupt; to bribe
+noun|dérive|drift; deviation
+noun|punaise|thumbtack; bedbug; stink bug
+noun|dureté|hardness; harshness
+adjective|vil|vile; despicable; base
+adjective|courtois|courteous; polite; courtly
+verb|riposter|to retaliate; to retort; to fire back
+verb|moisir|to go mouldy; to mildew
+verb|entrouvrir|to open slightly; to half-open
+verb|arpenter|to pace; to stride along; to survey
+verb|cavaler|to rush about; to run around
+noun|roseau|reed

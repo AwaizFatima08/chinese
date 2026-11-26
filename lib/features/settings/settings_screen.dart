@@ -7,6 +7,7 @@ import 'package:go_router/go_router.dart';
 import '../../core/providers.dart';
 import '../../core/services/system_settings.dart';
 import '../../core/theme/app_theme.dart';
+import '../../core/widgets/illustration.dart';
 import '../../core/widgets/misc_widgets.dart';
 import '../../data/settings.dart';
 import '../../l10n/l10n.dart';
@@ -155,9 +156,14 @@ class SettingsScreen extends ConsumerWidget {
                 ),
               ),
               subtitle: Text(
-                content.pack.colorCoding == 'genders'
-                    ? l.setColorGendersBody
-                    : l.setColorTonesBody,
+                content.pack.colorCoding != 'genders'
+                    ? l.setColorTonesBody
+                    : content.pack.articles.length == 2
+                    ? l.setColorGendersBody2(
+                        content.pack.articles[0],
+                        content.pack.articles[1],
+                      )
+                    : l.setColorGendersBody,
               ),
               value: s.toneColors,
               onChanged: (v) =>
@@ -278,7 +284,7 @@ class _LanguageTile extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     return ListTile(
-      leading: Text(lang.flag, style: const TextStyle(fontSize: 28)),
+      leading: LanguageEmblem(id: lang.id, flag: lang.flag, size: 40),
       title: Text('${lang.name} · ${lang.nativeName}'),
       trailing: selected ? const Icon(Icons.check_circle_rounded) : null,
       onTap: () async {
