@@ -5,6 +5,7 @@ import 'package:go_router/go_router.dart';
 import '../../core/providers.dart';
 import '../../core/services/system_settings.dart';
 import '../../core/theme/app_theme.dart';
+import '../../core/widgets/illustration.dart';
 import '../../core/widgets/misc_widgets.dart';
 import '../../l10n/l10n.dart';
 import '../../languages/models.dart';
@@ -315,14 +316,23 @@ class _ReviewCard extends StatelessWidget {
       onTap: ready ? () => context.push('/review') : null,
       child: Row(
         children: [
-          CircleAvatar(
-            radius: 26,
-            backgroundColor: context.scheme.secondaryContainer,
-            child: Icon(
-              doneToday && !ready ? Icons.check_rounded : Icons.replay_rounded,
-              color: context.scheme.onSecondaryContainer,
+          if (!ready && !doneToday)
+            const Illustration(
+              'sprout',
+              size: 52,
+              fallback: Icon(Icons.replay_rounded),
+            )
+          else
+            CircleAvatar(
+              radius: 26,
+              backgroundColor: context.scheme.secondaryContainer,
+              child: Icon(
+                doneToday && !ready
+                    ? Icons.check_rounded
+                    : Icons.replay_rounded,
+                color: context.scheme.onSecondaryContainer,
+              ),
             ),
-          ),
           const SizedBox(width: 16),
           Expanded(
             child: Column(

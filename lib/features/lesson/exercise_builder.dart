@@ -442,7 +442,7 @@ class ExerciseBuilder {
 
   ChoiceExercise _choice(ChoiceKind kind, Word word, Random rnd, Phase phase) {
     if (kind == ChoiceKind.article) {
-      const articles = ['der', 'die', 'das'];
+      final articles = content.pack.articles;
       final answer = articles.indexOf(word.article ?? '');
       if (answer >= 0) {
         return ChoiceExercise(

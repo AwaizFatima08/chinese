@@ -1,0 +1,284 @@
+# Core words the open data cannot teach well: pronouns, articles, prepositions, conjunctions,
+# greetings, question words, numbers, calendar words, colours, reflexive verbs.
+# Written for Lingo15. Gender, plural and feminine forms of nouns and adjectives come from the data.
+# Format: level|pos|word|meaning|French example|English example|note
+# pos: noun/verb/adjective/adverb/pronoun/preposition/conjunction/phrase/number/determiner
+A1|phrase|bonjour|hello; good morning; good day|Bonjour, madame !|Hello, madam!|Used until the evening.
+A1|phrase|bonsoir|good evening|Bonsoir, tout le monde !|Good evening, everyone!|
+A1|phrase|salut|hi; bye (informal)|Salut, ça va ?|Hi, how are you?|Only with friends and family.
+A1|phrase|au revoir|goodbye|Au revoir et à demain !|Goodbye and see you tomorrow!|
+A1|phrase|à bientôt|see you soon|Merci pour tout, à bientôt !|Thanks for everything, see you soon!|
+A1|phrase|à demain|see you tomorrow|Je dois partir, à demain !|I have to go, see you tomorrow!|
+A1|phrase|bonne nuit|good night|Bonne nuit, les enfants.|Good night, children.|
+A1|phrase|bonne journée|have a good day|Merci, bonne journée !|Thank you, have a good day!|
+A1|phrase|merci|thank you|Merci beaucoup pour votre aide.|Thank you very much for your help.|
+A1|phrase|s'il vous plaît|please (formal)|Un thé, s'il vous plaît.|A tea, please.|
+A1|phrase|s'il te plaît|please (informal)|Aide-moi, s'il te plaît.|Help me, please.|
+A1|phrase|de rien|you are welcome|Merci ! De rien.|Thanks! You are welcome.|
+A1|phrase|pardon|sorry; excuse me|Pardon, où est la gare ?|Excuse me, where is the station?|
+A1|phrase|excusez-moi|excuse me (formal)|Excusez-moi, vous parlez anglais ?|Excuse me, do you speak English?|
+A1|phrase|ça va|how are you; I am fine|Salut, ça va ? Oui, ça va bien.|Hi, how are you? Yes, I am fine.|
+A1|phrase|comment allez-vous|how are you (formal)|Bonjour, comment allez-vous ?|Hello, how are you?|
+A1|phrase|enchanté|nice to meet you|Je m'appelle Ali. Enchanté !|My name is Ali. Nice to meet you!|Add an e when a woman speaks: enchantée.
+A1|phrase|bienvenue|welcome|Bienvenue chez nous !|Welcome to our home!|
+A1|phrase|bon appétit|enjoy your meal|Le dîner est prêt, bon appétit !|Dinner is ready, enjoy your meal!|
+A1|phrase|je ne comprends pas|I do not understand|Désolé, je ne comprends pas.|Sorry, I do not understand.|
+A1|phrase|je ne sais pas|I do not know|Je ne sais pas où il est.|I do not know where he is.|
+A1|phrase|je voudrais|I would like|Je voudrais un café.|I would like a coffee.|Polite way to order.
+A1|phrase|il y a|there is; there are|Il y a un problème.|There is a problem.|
+A1|phrase|c'est|it is; this is|C'est mon frère.|This is my brother.|
+A1|phrase|voici|here is; here are|Voici ma sœur.|Here is my sister.|
+A1|phrase|voilà|there is; here you are|Voilà votre clé.|Here is your key.|
+A1|pronoun|je|I|Je suis étudiant.|I am a student.|Becomes j' before a vowel: j'ai.
+A1|pronoun|tu|you (informal, singular)|Tu habites où ?|Where do you live?|
+A1|pronoun|il|he; it|Il travaille à Paris.|He works in Paris.|
+A1|pronoun|elle|she; it|Elle est médecin.|She is a doctor.|
+A1|pronoun|on|we; one; people|On mange à midi.|We eat at noon.|Very common for nous in speech.
+A1|pronoun|nous|we; us|Nous habitons à Lyon.|We live in Lyon.|
+A1|pronoun|vous|you (formal or plural)|Vous êtes de Londres ?|Are you from London?|
+A1|pronoun|ils|they (masculine or mixed)|Ils sont à la maison.|They are at home.|
+A1|pronoun|elles|they (feminine)|Elles sont mes amies.|They are my friends.|
+A1|pronoun|moi|me; I|Moi, j'aime le thé.|Me, I like tea.|
+A1|pronoun|toi|you|Et toi, tu viens ?|And you, are you coming?|
+A1|pronoun|lui|him; to him; to her|Je lui parle souvent.|I often talk to him.|
+A1|pronoun|eux|them (masculine)|Je pars avec eux.|I am leaving with them.|
+A1|pronoun|qui|who; whom|Qui est cet homme ?|Who is this man?|
+A1|pronoun|que|what; that|Que veux-tu ?|What do you want?|
+A1|pronoun|quoi|what (after a word)|Tu fais quoi ce soir ?|What are you doing tonight?|
+A1|pronoun|ça|that; this|Ça coûte combien ?|How much does that cost?|
+A1|pronoun|ce|this; that; it|Ce n'est pas facile.|It is not easy.|
+A1|pronoun|tout|everything; all|Tout va bien.|Everything is fine.|
+A1|pronoun|rien|nothing|Je n'ai rien à dire.|I have nothing to say.|
+A1|pronoun|quelqu'un|someone|Quelqu'un frappe à la porte.|Someone is knocking at the door.|
+A1|determiner|le|the (masculine)|Le livre est sur la table.|The book is on the table.|
+A1|determiner|la|the (feminine)|La maison est grande.|The house is big.|
+A1|determiner|les|the (plural)|Les enfants jouent dehors.|The children are playing outside.|
+A1|determiner|un|a; an; one (masculine)|J'ai un frère.|I have a brother.|
+A1|determiner|une|a; an; one (feminine)|J'ai une sœur.|I have a sister.|
+A1|determiner|des|some; of the (plural)|J'achète des pommes.|I am buying apples.|
+A1|determiner|du|some; of the (masculine)|Je veux du pain.|I want some bread.|
+A1|determiner|de la|some (feminine)|Je bois de la limonade.|I am drinking lemonade.|
+A1|determiner|mon|my (masculine)|Mon père est professeur.|My father is a teacher.|
+A1|determiner|ma|my (feminine)|Ma mère est médecin.|My mother is a doctor.|
+A1|determiner|mes|my (plural)|Mes amis sont ici.|My friends are here.|
+A1|determiner|ton|your (informal, masculine)|Où est ton sac ?|Where is your bag?|
+A1|determiner|ta|your (informal, feminine)|Voici ta clé.|Here is your key.|
+A1|determiner|tes|your (informal, plural)|Tes cours commencent à huit heures.|Your classes start at eight.|
+A1|determiner|son|his; her; its (masculine)|Son frère habite à Marseille.|His brother lives in Marseille.|
+A1|determiner|sa|his; her; its (feminine)|Sa voiture est rouge.|Her car is red.|
+A1|determiner|ses|his; her; its (plural)|Ses enfants sont petits.|His children are small.|
+A1|determiner|notre|our|Notre appartement est petit.|Our flat is small.|
+A1|determiner|votre|your (formal or plural)|Voici votre chambre.|Here is your room.|
+A1|determiner|leur|their|Leur maison est grande.|Their house is big.|
+A1|determiner|cette|this; that (feminine)|Cette robe est belle.|This dress is beautiful.|
+A1|determiner|ces|these; those|Ces chaussures sont chères.|These shoes are expensive.|
+A1|conjunction|et|and|Je mange du pain et du fromage.|I eat bread and cheese.|
+A1|conjunction|ou|or|Tu veux du thé ou du café ?|Do you want tea or coffee?|
+A1|conjunction|mais|but|Je suis fatigué, mais content.|I am tired but happy.|
+A1|conjunction|parce que|because|Je reste à la maison parce que je suis malade.|I am staying at home because I am ill.|
+A1|conjunction|donc|so; therefore|Il pleut, donc je reste ici.|It is raining, so I am staying here.|
+A1|conjunction|si|if|Si tu veux, on y va.|If you want, we will go.|Becomes s' before il or ils: s'il.
+A1|preposition|à|to; at; in|Je vais à Paris.|I am going to Paris.|à + le = au, à + les = aux.
+A1|preposition|de|of; from|Je viens de Karachi.|I come from Karachi.|de + le = du, de + les = des.
+A1|preposition|dans|in; inside|Les clés sont dans le sac.|The keys are in the bag.|
+A1|preposition|en|in; by; to|Je vais en France en train.|I am going to France by train.|
+A1|preposition|sur|on|Le livre est sur la table.|The book is on the table.|
+A1|preposition|sous|under|Le chat dort sous la table.|The cat sleeps under the table.|
+A1|preposition|avec|with|Je mange avec mes amis.|I am eating with my friends.|
+A1|preposition|sans|without|Un café sans sucre, s'il vous plaît.|A coffee without sugar, please.|
+A1|preposition|pour|for; in order to|Ce cadeau est pour toi.|This gift is for you.|
+A1|preposition|chez|at the home of|Je dîne chez Marie ce soir.|I am having dinner at Marie's tonight.|
+A1|preposition|devant|in front of|La voiture est devant la maison.|The car is in front of the house.|
+A1|preposition|derrière|behind|Le jardin est derrière la maison.|The garden is behind the house.|
+A1|preposition|entre|between|La banque est entre la poste et le café.|The bank is between the post office and the café.|
+A1|preposition|vers|towards; around|Il arrive vers midi.|He is arriving around noon.|
+A1|preposition|après|after|Après le travail, je rentre.|After work, I go home.|
+A1|preposition|avant|before|Lave-toi les mains avant le repas.|Wash your hands before the meal.|
+A1|preposition|près de|near|La gare est près de l'hôtel.|The station is near the hotel.|
+A1|preposition|loin de|far from|Mon école est loin de chez moi.|My school is far from my home.|
+A1|adverb|oui|yes|Oui, c'est vrai.|Yes, that is true.|
+A1|adverb|non|no|Non, merci.|No, thank you.|
+A1|adverb|ne … pas|not|Je ne parle pas allemand.|I do not speak German.|ne goes before the verb, pas after it.
+A1|adverb|pas|not|Ce n'est pas cher.|It is not expensive.|
+A1|adverb|aussi|also; too|Moi aussi, j'ai faim.|I am hungry too.|
+A1|adverb|très|very|Le repas est très bon.|The meal is very good.|
+A1|adverb|beaucoup|a lot; much|Je travaille beaucoup.|I work a lot.|
+A1|adverb|peu|little; not much|Il mange peu.|He eats little.|
+A1|adverb|trop|too much; too|C'est trop cher.|It is too expensive.|
+A1|adverb|assez|enough; quite|Il est assez grand.|He is quite tall.|
+A1|adverb|bien|well; good|Tu parles bien français.|You speak French well.|
+A1|adverb|mal|badly; poorly|Je dors mal.|I sleep badly.|
+A1|adverb|ici|here|Viens ici !|Come here!|
+A1|adverb|là|there; here|Mon frère est là.|My brother is there.|
+A1|adverb|là-bas|over there|Ma maison est là-bas.|My house is over there.|
+A1|adverb|aujourd'hui|today|Aujourd'hui, il fait beau.|Today the weather is nice.|
+A1|adverb|demain|tomorrow|Demain, je travaille.|Tomorrow I am working.|
+A1|adverb|hier|yesterday|Hier, j'étais malade.|Yesterday I was ill.|
+A1|adverb|maintenant|now|Je dois partir maintenant.|I have to leave now.|
+A1|adverb|toujours|always; still|Il arrive toujours en retard.|He always arrives late.|
+A1|adverb|souvent|often|Je vais souvent au cinéma.|I often go to the cinema.|
+A1|adverb|jamais|never; ever|Je ne mange jamais de viande.|I never eat meat.|
+A1|adverb|déjà|already|Tu as déjà fini ?|Have you finished already?|
+A1|adverb|encore|again; still; yet|Je veux encore du thé.|I want more tea.|
+A1|adverb|ensuite|then; next|Ensuite, on va au marché.|Then we go to the market.|
+A1|adverb|puis|then|Je me lève, puis je prends un café.|I get up, then I have a coffee.|
+A1|adverb|ensemble|together|Nous travaillons ensemble.|We work together.|
+A1|adverb|seulement|only|J'ai seulement dix euros.|I only have ten euros.|
+A1|adverb|comment|how|Comment tu t'appelles ?|What is your name?|
+A1|adverb|où|where|Où habites-tu ?|Where do you live?|
+A1|adverb|quand|when|Quand arrive le train ?|When does the train arrive?|
+A1|adverb|pourquoi|why|Pourquoi tu pleures ?|Why are you crying?|
+A1|adverb|combien|how much; how many|C'est combien ?|How much is it?|
+A1|determiner|quel|which; what|Quelle heure est-il ?|What time is it?|Agrees: quel, quelle, quels, quelles.
+A1|phrase|est-ce que|question marker|Est-ce que tu parles français ?|Do you speak French?|Put it at the start to turn a statement into a question.
+A1|number|zéro|zero|J'ai zéro euro.|I have zero euros.|
+A1|number|deux|two|J'ai deux frères.|I have two brothers.|
+A1|number|trois|three|Il y a trois chaises.|There are three chairs.|
+A1|number|quatre|four|Nous sommes quatre.|There are four of us.|
+A1|number|cinq|five|J'ai cinq minutes.|I have five minutes.|
+A1|number|six|six|Il est six heures.|It is six o'clock.|
+A1|number|sept|seven|Une semaine a sept jours.|A week has seven days.|
+A1|number|huit|eight|Je me lève à huit heures.|I get up at eight o'clock.|
+A1|number|neuf|nine|Il est neuf heures.|It is nine o'clock.|
+A1|number|dix|ten|J'ai dix euros.|I have ten euros.|
+A1|number|onze|eleven|Il y a onze élèves.|There are eleven pupils.|
+A1|number|douze|twelve|Une année a douze mois.|A year has twelve months.|
+A1|number|treize|thirteen|Il a treize ans.|He is thirteen years old.|
+A1|number|quatorze|fourteen|Elle a quatorze ans.|She is fourteen years old.|
+A1|number|quinze|fifteen|Quinze minutes par jour.|Fifteen minutes a day.|
+A1|number|seize|sixteen|Ma sœur a seize ans.|My sister is sixteen years old.|
+A1|number|dix-sept|seventeen|Il y a dix-sept pommes.|There are seventeen apples.|
+A1|number|dix-huit|eighteen|J'ai dix-huit ans.|I am eighteen years old.|
+A1|number|dix-neuf|nineteen|Il y a dix-neuf places.|There are nineteen seats.|
+A1|number|vingt|twenty|J'ai vingt ans.|I am twenty years old.|
+A1|number|trente|thirty|Le mois a trente jours.|The month has thirty days.|
+A1|number|quarante|forty|Il a quarante ans.|He is forty years old.|
+A1|number|cinquante|fifty|Ça coûte cinquante euros.|It costs fifty euros.|
+A1|number|soixante|sixty|Une heure a soixante minutes.|An hour has sixty minutes.|
+A2|number|soixante-dix|seventy|Mon grand-père a soixante-dix ans.|My grandfather is seventy years old.|Literally sixty-ten.
+A2|number|quatre-vingts|eighty|Il y a quatre-vingts personnes.|There are eighty people.|Literally four-twenties.
+A2|number|quatre-vingt-dix|ninety|Le livre coûte quatre-vingt-dix euros.|The book costs ninety euros.|Literally four-twenty-ten.
+A1|number|cent|one hundred|Cela coûte cent euros.|That costs one hundred euros.|
+A1|number|mille|one thousand|Il y a mille personnes.|There are one thousand people.|
+A1|number|premier|first|C'est mon premier jour.|It is my first day.|Feminine: première.
+A1|number|deuxième|second|C'est la deuxième fois.|It is the second time.|
+A1|noun|lundi|Monday|Lundi, je travaille.|On Monday I work.|No article needed: lundi means this Monday.
+A1|noun|mardi|Tuesday|Mardi, j'ai un cours de français.|On Tuesday I have a French class.|
+A1|noun|mercredi|Wednesday|Mercredi, les enfants n'ont pas école.|On Wednesday the children have no school.|
+A1|noun|jeudi|Thursday|Jeudi, je vais au marché.|On Thursday I go to the market.|
+A1|noun|vendredi|Friday|Vendredi soir, on sort.|On Friday evening we go out.|
+A1|noun|samedi|Saturday|Samedi, nous visitons Paris.|On Saturday we visit Paris.|
+A1|noun|dimanche|Sunday|Dimanche, je me repose.|On Sunday I rest.|
+A1|noun|janvier|January|Il neige en janvier.|It snows in January.|Months are not capitalised in French.
+A1|noun|février|February|Février est un mois court.|February is a short month.|
+A1|noun|mars|March|Mon anniversaire est en mars.|My birthday is in March.|
+A1|noun|avril|April|Il pleut souvent en avril.|It often rains in April.|
+A1|noun|mai|May|En mai, il fait beau.|In May the weather is nice.|
+A1|noun|juin|June|Les vacances commencent en juin.|The holidays start in June.|
+A1|noun|juillet|July|Il fait chaud en juillet.|It is hot in July.|
+A1|noun|août|August|Je pars en août.|I am leaving in August.|
+A1|noun|septembre|September|L'école commence en septembre.|School starts in September.|
+A1|noun|octobre|October|Il fait frais en octobre.|It is cool in October.|
+A1|noun|novembre|November|Novembre est un mois gris.|November is a grey month.|
+A1|noun|décembre|December|Noël est en décembre.|Christmas is in December.|
+A1|adjective|rouge|red|Elle porte une robe rouge.|She is wearing a red dress.|
+A1|adjective|bleu|blue|Le ciel est bleu.|The sky is blue.|
+A1|adjective|vert|green|J'aime la couleur verte.|I like the colour green.|
+A1|adjective|jaune|yellow|Le soleil est jaune.|The sun is yellow.|
+A1|adjective|noir|black|J'ai un chat noir.|I have a black cat.|
+A1|adjective|blanc|white|Ma voiture est blanche.|My car is white.|
+A1|adjective|gris|grey|Le ciel est gris aujourd'hui.|The sky is grey today.|
+A1|adjective|marron|brown|Il a les yeux marron.|He has brown eyes.|Invariable: no agreement.
+A1|adjective|rose|pink|Elle aime la couleur rose.|She likes the colour pink.|
+A1|adjective|orange|orange|Les carottes sont orange.|Carrots are orange.|Invariable: no agreement.
+A1|verb|s'appeler|to be called|Je m'appelle Sara.|My name is Sara.|Reflexive verb
+A1|verb|se lever|to get up|Je me lève à sept heures.|I get up at seven o'clock.|Reflexive verb
+A1|verb|se coucher|to go to bed|Nous nous couchons tôt.|We go to bed early.|Reflexive verb
+A2|verb|s'asseoir|to sit down|Asseyez-vous, s'il vous plaît.|Please sit down.|Reflexive verb
+A1|verb|se laver|to wash (oneself)|Je me lave les mains.|I wash my hands.|Reflexive verb
+A2|verb|se réveiller|to wake up|Je me réveille à six heures.|I wake up at six o'clock.|Reflexive verb
+A2|verb|se promener|to go for a walk|Nous nous promenons dans le parc.|We go for a walk in the park.|Reflexive verb
+A2|verb|se dépêcher|to hurry|Dépêche-toi, on est en retard !|Hurry up, we are late!|Reflexive verb
+A2|verb|se souvenir|to remember|Je me souviens de ce jour.|I remember that day.|Reflexive verb
+A2|verb|s'habiller|to get dressed|Je m'habille vite le matin.|I get dressed quickly in the morning.|Reflexive verb
+A2|verb|se sentir|to feel|Je me sens fatigué aujourd'hui.|I feel tired today.|Reflexive verb
+A2|verb|s'ennuyer|to be bored|Je m'ennuie à la maison.|I am bored at home.|Reflexive verb
+B1|verb|s'intéresser|to be interested|Je m'intéresse à l'histoire.|I am interested in history.|Reflexive verb
+B1|verb|se rappeler|to remember; to recall|Je me rappelle son nom.|I remember his name.|Reflexive verb
+B1|verb|se tromper|to be mistaken|Je me suis trompé de route.|I took the wrong road.|Reflexive verb
+A2|phrase|bien sûr|of course|Tu viens ? Bien sûr !|Are you coming? Of course!|
+A2|phrase|d'accord|okay; agreed|On se voit à huit heures ? D'accord.|Shall we meet at eight? Okay.|
+A2|phrase|peut-être|maybe; perhaps|Peut-être demain.|Maybe tomorrow.|
+A2|phrase|tout de suite|right away|Je viens tout de suite.|I am coming right away.|
+A2|phrase|tout à l'heure|in a while; a while ago|À tout à l'heure !|See you later!|
+A2|phrase|à mon avis|in my opinion|À mon avis, c'est une bonne idée.|In my opinion it is a good idea.|
+A2|phrase|il faut|one must; it takes; we need|Il faut partir maintenant.|We have to leave now.|Always il, never changes.
+A2|phrase|il s'agit de|it is about|Il s'agit d'un problème important.|It is about an important problem.|
+A2|phrase|avoir besoin de|to need|J'ai besoin d'aide.|I need help.|
+A2|phrase|avoir envie de|to feel like; to want|J'ai envie d'un café.|I feel like a coffee.|
+A2|phrase|avoir faim|to be hungry|J'ai très faim.|I am very hungry.|
+A2|phrase|avoir soif|to be thirsty|Il a soif.|He is thirsty.|
+A2|phrase|avoir chaud|to be hot|Nous avons chaud.|We are hot.|
+A2|phrase|avoir froid|to be cold|Elle a froid.|She is cold.|
+A2|phrase|avoir peur|to be afraid|Il a peur du chien.|He is afraid of the dog.|
+A2|phrase|avoir raison|to be right|Tu as raison.|You are right.|
+A2|phrase|avoir tort|to be wrong|Il a tort.|He is wrong.|
+A2|phrase|faire attention|to be careful|Fais attention à la route !|Be careful on the road!|
+A2|phrase|ça fait|that makes; ago|Ça fait cinq euros.|That makes five euros.|
+A2|preposition|pendant|during; for|Je travaille pendant trois heures.|I work for three hours.|
+A2|preposition|depuis|since; for|J'habite ici depuis deux ans.|I have lived here for two years.|
+A2|preposition|jusqu'à|until; as far as|Je reste jusqu'à vendredi.|I am staying until Friday.|
+A2|preposition|à côté de|next to|La banque est à côté de la poste.|The bank is next to the post office.|
+A2|preposition|en face de|opposite|L'hôtel est en face de la gare.|The hotel is opposite the station.|
+A2|preposition|au milieu de|in the middle of|La table est au milieu de la pièce.|The table is in the middle of the room.|
+A2|preposition|autour de|around|Les enfants courent autour de l'arbre.|The children run around the tree.|
+A2|preposition|parmi|among|Parmi mes amis, il y a un médecin.|Among my friends there is a doctor.|
+A2|preposition|selon|according to|Selon moi, c'est trop cher.|According to me, it is too expensive.|
+A2|preposition|contre|against|Je suis contre cette idée.|I am against this idea.|
+A2|preposition|par|by; through; per|Je voyage par le train.|I travel by train.|
+A2|conjunction|comme|as; like; since|Comme il pleut, je prends un parapluie.|Since it is raining, I take an umbrella.|
+A2|conjunction|puisque|since; because|Puisque tu es là, aide-moi.|Since you are here, help me.|
+A2|conjunction|pourtant|yet; however|Il est riche, pourtant il est triste.|He is rich, yet he is sad.|
+A2|conjunction|alors|so; then|Il est tard, alors je rentre.|It is late, so I am going home.|
+A2|conjunction|ni … ni|neither … nor|Je ne mange ni viande ni poisson.|I eat neither meat nor fish.|
+A2|adverb|bientôt|soon|Le train arrive bientôt.|The train is arriving soon.|
+A2|adverb|longtemps|for a long time|J'attends depuis longtemps.|I have been waiting for a long time.|
+A2|adverb|quelquefois|sometimes|Quelquefois, je prends le bus.|Sometimes I take the bus.|
+A2|adverb|parfois|sometimes|Parfois, je marche.|Sometimes I walk.|
+A2|adverb|rarement|rarely|Il sort rarement le soir.|He rarely goes out in the evening.|
+A2|adverb|tôt|early|Je me lève tôt.|I get up early.|
+A2|adverb|tard|late|Il rentre tard.|He comes home late.|
+A2|adverb|vite|fast; quickly|Marche plus vite !|Walk faster!|
+A2|adverb|lentement|slowly|Parlez plus lentement, s'il vous plaît.|Please speak more slowly.|
+A2|adverb|plus|more|Je veux plus de temps.|I want more time.|
+A2|adverb|moins|less; fewer|Il y a moins de monde ici.|There are fewer people here.|
+A2|adverb|même|even; same|Même lui comprend.|Even he understands.|
+A2|adverb|surtout|above all; especially|J'aime surtout le chocolat.|I especially like chocolate.|
+A2|adverb|vraiment|really|C'est vraiment bon.|It is really good.|
+A2|adverb|presque|almost|Il est presque midi.|It is almost noon.|
+A2|adverb|partout|everywhere|Il y a des fleurs partout.|There are flowers everywhere.|
+A2|adverb|dehors|outside|Les enfants jouent dehors.|The children are playing outside.|
+A2|adverb|dedans|inside|Qu'est-ce qu'il y a dedans ?|What is inside?|
+A2|adverb|ailleurs|elsewhere|Je préfère vivre ailleurs.|I prefer to live elsewhere.|
+A2|adverb|autrefois|in the past|Autrefois, on écrivait des lettres.|In the past, people wrote letters.|
+A2|adverb|d'abord|first; at first|D'abord, je prends une douche.|First, I take a shower.|
+A2|adverb|enfin|finally; at last|Enfin, le weekend !|At last, the weekend!|
+A2|adverb|pourquoi pas|why not|On sort ce soir ? Pourquoi pas.|Shall we go out tonight? Why not.|
+A2|pronoun|celui|the one (masculine)|Je prends celui-ci.|I will take this one.|Feminine: celle.
+A2|pronoun|chacun|each one; everyone|Chacun a son avis.|Everyone has an opinion.|
+A2|pronoun|personne|nobody; no one|Personne ne répond.|Nobody answers.|Usually with ne before the verb.
+A2|pronoun|quelque chose|something|Je cherche quelque chose.|I am looking for something.|
+A2|pronoun|y|there; about it|Tu vas à Paris ? Oui, j'y vais.|Are you going to Paris? Yes, I am going there.|Replaces à + a place or thing.
+A2|pronoun|me|me; to me|Il me parle.|He talks to me.|
+A2|pronoun|te|you; to you|Je te vois.|I see you.|
+A2|pronoun|se|himself; herself; themselves|Elle se lave.|She washes (herself).|
+A2|pronoun|lequel|which one|Lequel préfères-tu ?|Which one do you prefer?|Feminine: laquelle.
+A2|pronoun|dont|of which; whose|Voici le livre dont je parle.|Here is the book I am talking about.|
+A2|determiner|chaque|each; every|Chaque jour, je lis un peu.|Every day I read a little.|
+A2|determiner|plusieurs|several|J'ai plusieurs amis ici.|I have several friends here.|
+A2|determiner|quelques|a few; some|J'ai quelques questions.|I have a few questions.|
+A2|determiner|autre|other; another|Je voudrais une autre tasse.|I would like another cup.|
+A2|noun|vacances|holidays; vacation|Nous partons en vacances.|We are going on holiday.|Plural only
+A2|verb|se reposer|to rest|Je me repose le dimanche.|I rest on Sundays.|Reflexive verb
+A2|verb|s'amuser|to have fun|Les enfants s'amusent au parc.|The children are having fun at the park.|Reflexive verb
+A1|noun|portable|mobile phone; laptop|J'ai un portable.|I have a mobile phone.|

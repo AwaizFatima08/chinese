@@ -1,0 +1,1678 @@
+# sentence id|why: examples the review judged wrong
+4164887|archaic 'mercy' sense, not thanks
+4869033|does not contain the phrase
+5680171|different phrase, not 'de rien'
+1549384|different sense, informal idiom
+449025|duplicate of another example
+14048757|idiom, not the number
+11462293|idiom mistranslated, article unclear
+8723|le is a pronoun here
+1893079|les is a pronoun here
+1893086|les is a pronoun here
+1719034|ungrammatical French
+1930491|leur is a pronoun here
+1984928|leur is a pronoun here
+4142452|en is a pronoun here
+6774257|en is a pronoun here
+780846|idiom, not literal 'under'
+3530943|puis is pouvoir here
+549431|puis is pouvoir here
+6463121|planet Mars, not the month
+819125|idiom, not the colour
+132946|duplicate of another example
+330840|noun rose, not the colour
+13682696|noun roses, not the colour
+12027373|noun orange, not the colour
+11759355|not reflexive s'appeler
+568791|not reflexive se lever
+4244643|not reflexive se laver
+570001|idiom, translation not literal
+1720320|idiom, translation not literal
+556088|vue is a noun here
+8270043|suis is être, not suivre
+4706500|translation wrong
+888978|petit pain is a roll, translation wrong
+1544721|idiom, not common meaning
+395838|idiom, different meaning
+5328829|idiom, different meaning
+499105|odd French, 'de père'
+426865|sort is a noun here
+1880187|borderline sexual, body
+3645722|idiom mistranslated
+3472207|slang 'au poil'
+130082|revenu is a noun
+2261654|se rendre, different verb sense
+2261658|se rendre, different verb sense
+11986429|vulgar and sexual
+2222672|participle of faire
+9068|translation too loose
+6028336|verb, not the noun
+9002649|verb, not the noun
+14044511|slang, mistranslated
+3648734|noun garde, not the verb
+130355|grosse voix means deep voice
+2312403|archaic negation, not the noun
+2817323|archaic negation, not the noun
+449957|de nouveau is an adverb phrase
+2584677|translation wrong, means go for a walk
+1893324|verb envier, not the noun
+3345760|vulgar verb se foutre
+1895146|verb forcer, not the noun
+1718866|obscure idiom
+11124351|noun compte, not the verb
+1673360|noun compte, not the verb
+10709301|noun reçu, not the verb
+6637386|verb causer, not the noun
+1557402|translation wrong, means it is about
+14279|unnatural French, odd translation
+8604370|verb rester, not the noun
+467418|verb boire, not the noun
+5245734|verb boire, not the noun
+6372814|adverb use, not the noun
+12048326|translation wrong, means lost your wits
+2464951|verb compter, not the noun
+6590856|verb compter, not the noun
+12649726|clumsy translation
+8748040|colloquial dropped il
+892379|nonsense sentence
+8452403|adverbial phrase, not the noun
+13437309|clumsy idiomatic translation
+1359100|unnatural translation
+4758338|dîner is dinner not lunch
+6914942|colloquial dropped ne
+9168731|verb sentir, not the noun
+591568|verb courir, not the noun
+4580879|verb courir, not the noun
+7790912|noun excuse, not the verb
+355324|noun excuse, not the verb
+12745849|odd idiom, literal translation
+9823010|clumsy translation
+4594689|saluer means greet not wave
+1936181|literary reflexive, unusual
+5223728|grammar error beau, mistranslated
+8324154|noun avance, not the verb
+11449121|noun avance, not the verb
+14070147|very colloquial
+612916|ambiguous, vague translation
+4862680|translation wrong, means does not suit you
+8450616|translation wrong, means does not suit you
+7752018|noun basse, not the adjective
+468744|noun lâche, not the verb
+14021136|unnatural translation
+809867|translation too loose
+6119503|idiom, literal translation
+1460654|translation wrong, means get out of head
+790568|regional colloquial
+1895404|verb signer, not the noun
+478809|verb signer, not the noun
+2135661|unnatural French
+14060719|vulgar slang
+886027|translation wrong
+1913957|incorrect French, regional
+8944688|borderline sexual connotation
+8483261|socket is wrong, should be sock
+6591296|nonsense sentence
+476265|washroom is wrong translation
+7028930|participle, not the verb
+8403326|adjective use, not the verb
+458229|means annoyed, not bored
+11821588|bien sûr here is not 'of course'
+4550854|loose translation, no 'about'
+540590|loose translation, not 'feel like'
+2426390|unnatural French
+5066634|unnatural French
+331645|idiom, mistranslated
+1521447|awkward French tense
+4758388|idiom en dedans, not the adverb
+532360|slang idiom, vulgar tone
+2429332|il y a, not pronoun y
+9534327|wrong translation, means fool me
+1156993|bad French word order
+8837079|participle idiom, not the verb
+819132|portant is a different word
+338406|translation not literal
+12141374|uses noun aide, not verb
+12170054|uses montre, not montrer
+6563|uses court, not courir
+12183336|wrong translation, not joined
+1692708|rude gesture
+1842842|verb voir, not noun vue
+11682045|incorrect French usage
+11263617|slang sense of boîte
+11498216|unclear French and translation
+8352758|verb garder, not noun
+11515973|fixed phrase, not charger
+457576|bad French Use-t-on
+11616897|threat of violence
+2462326|faire la cour means court, mistranslated
+131521|translation wrong, shook hands
+747339|slang sense of rouler
+1793898|noun risque, not verb
+13325758|translation wrong, surely not might
+6978292|verb aider, not noun aide
+14021146|obscure literary sentence
+130995|adjective présent, not noun
+769302|oath interjection, not the noun
+2403018|noun file, not verb filer
+7745681|noun use, translation not heights
+6556244|idiom au courant only
+12735149|nonsense sentence
+11559585|verb marcher, not noun
+8637885|adjective bête, not noun
+2036310|ungrammatical French
+354145|uses dure, not durer
+6560526|noun annonce, not verb
+2159407|loose mistranslation
+4550851|loose translation, no 'about'
+2462325|faire la cour means court, mistranslated
+134069|uses dure, not durer
+12052398|idiom au courant only
+1188487|adjective bête, not noun
+1842844|verb voir, not noun vue
+10638265|mistranslation, says law not justice
+8064908|noun annonce, not verb
+12926909|verb marcher, not noun
+131253|uses montre, not montrer
+4550709|uses court, not courir
+1853319|Sentence is truncated; translation mismatched
+1853296|Contains épouse, not épouser
+9326|Idiom d'attaque; does not illustrate verb
+3259155|Adjective droite, not the noun
+2339243|Violent sentence
+8940741|Translation does not match; idiom unclear
+1628732|Adjective surprise, not the noun
+1135860|Noun use of amoureux, not adjective
+13191825|Vulgar sexual sentence
+4545113|Vulgar sentence
+10750624|Adjective calme, not the noun
+762052|Adjective calme, not the noun
+8582541|Past participle of entrer, not noun
+4186841|Past participle of entrer, not noun
+1403023|Uses verb but (boire), not noun but
+1995311|Contains élève noun, not verb élever
+5741769|Adjective prête, not verb prêter
+11935168|Adjective tendu; not verb meaning
+7267152|Self-harm theme, unsuitable
+4130214|Participle of ouvrir; idiomatic, not adjective
+13459142|Noun frais (costs), not adjective
+3852735|Contains relevé noun, not verb relever
+4072007|Noun seconde (time), not adjective
+7796875|Noun seconde (time), not adjective
+8422008|Verb marcher, not noun marché
+6556137|Adjective fixe, not the verb
+2475380|Se fier means to trust, not proud
+3639449|Se fier means to trust, not proud
+13325585|Noun marque, not the verb marquer
+139564|Noun représentant, not the verb
+7425352|Participle of partir, not noun parti
+4696196|Participle of partir, not noun parti
+437504|Verb sombrer, not adjective sombre
+1580236|Subjunctive voie of voir, not noun
+1581648|Subjunctive voie of voir, not noun
+6463935|Idiom côte à côte, not noun meaning
+920627|Idiom côte à côte, not noun meaning
+6367971|Verb jouer, not noun joue
+14073522|Slangy translation chonk, odd sentence
+10632001|Vulgar mistranslation of idiom
+12987607|Ignition sense, not primary meaning
+12987854|Ignition sense, not primary meaning
+12918691|Adjective reculé, not verb reculer
+1890018|Adjective reculée, not verb reculer
+13555651|Participle of sortir, not noun sortie
+3258923|Participle of arriver, not noun
+10346595|Participle of arriver, not noun
+6555324|Verb risquer, not noun risque
+1020028|nonsensical sentence
+1709572|uses noun, not adjective
+1709574|uses noun, not adjective
+540030|nonsense translation
+10779660|uses cuisinière, not cuisinier
+11297779|uses verb juger, not juge
+12666885|crude, naked slang
+792190|clumsy wrong translation
+10954691|uses verb rencontrer
+389656|unnatural French
+11224890|wrong translation of proverb
+11562719|uses la somme, other word
+657658|uses balance, other word
+4857033|uses verb sortir, slangy
+12999794|uses verb sortir
+6549402|ungrammatical un caisse
+12999656|nonsensical sentence
+547832|suicide reference
+1554021|suicide reference
+2447895|subjunctive of vivre, not adjective
+8442013|sexual offence reference
+3245289|wrong translation
+14961|loose wrong translation
+334872|translation changes pronoun
+12823899|violent stabbing
+10326765|sexual content
+3386216|sexual content
+13974490|English translation misspelled
+9258092|uses verb figurer
+12942176|violent shooting
+14069057|slang head sense, not ball
+14069056|slang head sense, not ball
+2963310|contains comtesse, not comte
+1305309|mistranslated; not imposer meaning
+138894|uses imposant, not imposer
+4995216|à plat expression, not noun plat
+14118243|à plat expression, not noun plat
+12233178|awkward French; ce qui a raté
+2106985|translation does not match French
+6381969|wrong translation; pole dancing
+131061|mistranslated; nonsense English
+1706557|unnatural French se dresser pour
+1706555|unnatural French se dresser pour
+6574863|English names Sami; mismatch
+1861319|translation unrelated to French
+433246|awkward French; odd sweat sentence
+1140445|lycée mistranslated as college
+5553725|bad French dans un rang
+10963921|uses masculine mode meaning
+588720|adjective vague, not noun
+1252612|mistranslated; not natural French
+10546251|slang flic; cop reference
+11722701|verb veiller, not noun veille
+5659683|incorrect French en droit à
+5179009|adjective francs, not currency
+1520365|pot mistranslated as seat
+10328820|tirer mistranslated as shoot
+14036369|Où mistranslated as When
+1925326|verb couper, not noun coupe
+8646470|verb couper, not noun coupe
+1465414|verb tâcher, not noun tâche
+12042504|violent wordplay; mass murderer
+1706527|slang; his/her mismatch
+1527279|complet as suit is regional
+432699|verb violer; grammar error punies
+11941769|typo me; his/her mismatch
+1671592|idiom mistranslated
+1187418|verb empirer, not noun empire
+429651|translation does not match French
+7815826|adjective désert, not noun
+14041878|mistranslated; blame each other
+13366592|odd subjunctive; translation loose
+4134811|verb réserver, not noun réserve
+2074143|idiom, does not illustrate word
+2074144|idiom, does not illustrate word
+10932434|idiom, translation loose
+6778047|uses privée, not the verb
+5389979|wrong translation, typo in French
+575126|idiom, not about lake
+4142293|idiom, not about lake
+2329248|gardien de troupeaux mistranslated cowboy
+8952389|uses la voile (sail), not un voile
+1360597|uses la voile (sail), not un voile
+1823371|loose idiom, wrong translation
+12157113|uses verb lutter, not noun
+1472816|slang idiom for drunk
+1291092|different noun ronde
+3446519|plaque mistranslated as tile
+8391312|idiom, not illustrating plaque
+6864004|unkind remark about body
+1198740|uses verb manquer, not noun
+2283369|uses verb manquer, not noun
+14019138|participle adjective, not verb
+11262862|noun barre, not verb barrer
+1130432|masculine manche, not sleeve
+4353104|uses mort as verb/adjective
+129992|uses mort as verb/adjective
+1804508|se figurer mistranslated
+13378386|insult, crude
+4655434|loose translation
+15603|verb forms, not adjective pressé
+4192479|verb forms, not adjective pressé
+785364|nonsense sentence
+3628907|unnatural French collocation
+3430216|slang se planter
+2200128|crude slang
+1799876|form of aller, not allée
+12321291|form of aller, not allée
+802316|peine mistyped, wrong sentence
+550842|mark is not identify
+1190660|uses pourvu que, not pourvoir
+2130236|uses pourvu que, not pourvoir
+709221|wrong translation of proverb
+3256246|uses verb approche, not noun
+799840|slang fais gaffe, different sense
+2504352|different word: se produire
+1242362|participle of produire
+683218|pile means exactly (adverb)
+1189672|pile means exactly (adverb)
+478888|violent slang
+138986|translation inaccurate
+2273872|verb clocher, not noun
+10465768|verb clocher, not noun
+3887713|name Pua, not the word
+12926902|sexual innuendo
+10726835|perçant adjective, not verb
+12106002|nonsense sentence
+1301818|sexual content
+1301817|sexual content
+1056253|different form of maudire
+1338319|obscure idiom, not the word
+133304|noun physique (physics)
+441971|noun physique (physics)
+3524256|verb griller, slang
+7839938|verb griller
+10629610|slang drunk, not verb
+10960778|slang drunk, not verb
+445349|paraît, not parer
+1544567|paraît, not parer
+1140512|illustrates mariée, not marié
+1140515|illustrates mariée, not marié
+1409439|verb commander
+136572|verb commander
+8135013|offensive generalisation
+7480231|archaic word, odd translation
+3430754|adjective fréquentes
+971224|wrong translation: file is lane
+1140443|wrong translation: common-law
+2329776|boucle d'oreille is a noun
+11161284|typo: las for les
+564313|credit card vs debit card
+874792|nonsense translation
+10977251|noun le moral
+1144852|translation inaccurate
+330803|wrong translation
+11585801|idiom, loose translation
+1198631|noun ralenti
+898373|nonsense sentence and translation
+898366|nonsense sentence and translation
+928186|poor archaic translation
+7327078|discrete is wrong English
+9946289|vulgar slang
+2307710|translation wrong: food court
+2500440|wrong translation
+11723049|participle of serrer, not adjective
+11759763|nonsense sentence
+8463622|noun insulte
+444060|wrong translation: sea
+13323089|crude translation
+655248|vulgar slang
+4431322|USA, not user
+1334747|USA, not user
+429429|verb se coucher, not couche
+9007393|marins is an adjective here, not the noun
+8589816|archaic biblical text; translation covenant
+13924000|uses noun console, not consoler
+12166895|translation inaccurate (honour and dignity)
+133056|uses correspondant, not the verb
+916738|flotte here is the verb, not the noun
+128877|flotte here is the verb, not the noun
+800389|unnatural French calque
+1540186|English translation wrong (landline)
+2397631|tente here is the verb tenter
+749659|English translation inaccurate
+13186834|sexual
+13249756|verb form, not the adjective
+131837|verb form, not the adjective
+11133937|odd, possibly sexual connotation
+7410579|translation wrong (cowardly, not weak)
+6597250|translation inaccurate
+622746|unnatural French
+2242771|nonsense sentence
+3430590|uses adjective compliqué, not the verb
+3430783|uses adjective compliqué, not the verb
+13445789|non avenue is a different word
+13445791|non avenue is a different word
+566566|violent threat
+2589181|slang; unclear meaning
+1368002|uses verb se plaindre, not the noun
+329796|uses verb se plaindre, not the noun
+7291127|violent
+12330428|translation wrong (host, not sponsor)
+450543|English translation inaccurate
+12917384|uses verb citer, not the noun
+11411245|slang que dalle, different word
+8589183|ungrammatical French
+418378|uses verb demeurer, not the noun
+8413871|uses verb tendre, not the adjective
+912078|outdated asylum phrasing
+4684841|outdated asylum phrasing
+3995647|slang and translation wrong
+1132239|typo contré
+4131888|sexual connotation (naked picture)
+4131890|sexual connotation (naked picture)
+12715721|tapeworm, different meaning
+1626850|traître mot is a fixed phrase, different word
+1907669|English translation wrong
+3271772|uses noun boucher, not the verb
+1203012|English translation ungrammatical
+1109957|sexist
+6863806|uses procede (noun), not the verb
+753342|Quebec slang char for car
+1160748|nonsense, mistranslated idiom
+7062892|bad French (leche, a plastique)
+2157488|uses verb poser, not the noun
+2158106|uses verb poser, not the noun
+1086484|weeds translation is misleading
+14053668|insult use, crude
+4008819|colleges mistranslates collèges
+749809|auto-stop, not the stop sign
+1071159|wrong translation, violent
+1497954|uses noun tranche, not the verb
+3422725|mentions rape, unsuitable
+11113951|nonsense sentence
+11744903|whelping wrong for goats
+135600|sans relache, not the verb
+3566316|verb critiquer, not the noun
+3658840|verb critiquer, not the noun
+814869|English translation is wrong
+560828|wrong translation of avise
+8961|adjective avise, not the verb
+2431821|unnatural French, recueillir
+1153454|shrine mistranslates chapelle
+975758|verb remplis, not the adjective
+3646716|crude loose translation
+13909060|noeud papillon, not butterfly
+3606592|prendre pour acquis, not acquerir
+10368|prendre pour acquis, not acquerir
+12858595|verb remarque, not the noun
+2444233|awkward French and translation
+1617495|awkward, animal cruelty
+4862167|adjective objectif, not the noun
+13902671|belle-mere, not beau-pere
+2017691|touches is the verb toucher
+2017688|touches is the verb toucher
+379574|violent threat
+2887574|violent threat
+8751204|anglicism, mistranslated 'definitely'
+12992592|noun use, obscure translation
+3645778|limité translated loosely as low
+12611622|idiom only, not the word
+845035|idiom only, not the word
+11257654|outdated 'savage tribes'
+10491570|tranchée is verb trancher here
+10812678|venues is verb participle
+11339726|venues is verb participle
+2534636|incorrect French with quiconque ne
+6573818|noun use, not the adjective
+330360|wrong translation, noun use
+683233|sentence has belle-soeur only
+393411|se dispute is the verb
+9140|cuivre mistranslated as brass
+2185862|wagon idiom mistranslated
+1254281|wrong translation 'traced'
+12183363|wrong translation 'traced'
+457875|couvert here is covered
+8031487|Quebec usage of bec
+2475254|ronde not the noun meaning
+6552108|ronde not the noun meaning
+332388|translation drops the word
+583383|idiom loosely translated
+8127580|affiche is the verb here
+13246161|noun la technique, not adjective
+9167296|lance is verb lancer
+131959|permis is the verb permettre
+3973921|foire is the vulgar verb
+10932437|romantic kiss sentence
+131583|idiom, not lightning
+1640510|idiom, not lightning
+12698|glacée is a different word use
+5279456|wrong translation 'regrets'
+541920|sexual innuendo
+432938|wrong translation
+11965136|cinglé is a different word
+370411|cinglé is a different word
+1602832|caresse is the verb form
+1602833|caresse is the verb form
+7382316|slang, odd sentence
+2837835|borne is the verb here
+3472669|compromis is a different word
+9689848|compromis is a different word
+4452762|teased mistranslates tourmentés
+7801859|uses a slur as an example
+11267131|shows the noun réfugiée, not the verb
+11948278|adjective brute, not the noun
+11227977|verb révolter, not the noun
+332384|translation is loose and misleading
+4995123|noun bascule, not the verb
+11268327|malaise cardiaque is not a heart attack
+6375700|verb mériter, not the noun
+4644362|verb mériter, not the noun
+5116763|participle accusé, not the noun
+11462497|participle accusé, not the noun
+1834749|translation wrong: drastic
+2731331|only sous-routine
+14118010|verb ficher, not the noun
+4185053|verb ficher, not the noun
+3810|élire essay is not good French
+1132315|verb traiter, not the noun
+803645|crude (booze, loose women)
+138941|verb creuser, not the adjective
+1273066|participle écrits, not the noun
+10277051|participle écrits, not the noun
+3430422|adjective prime, not the noun
+3430423|adjective prime, not the noun
+7011571|participle donnée, not the noun
+11154578|verb ressortir, not the noun
+10547841|noun débouché, not the verb
+1114443|verb aimer, not the adjective
+11452438|sexualised description
+392634|proper name Impérial
+748577|noun hausse, not the verb
+2074633|offensive term retarded
+962823|sexual innuendo
+845766|example contains acronym ASE, not the word
+1132167|abîme here is verb abîmer
+3600011|idiom amende honorable, not the adjective
+391953|proverb with wrong translation; uses bave
+4080633|boite is a different word (box)
+4705594|boite is a different word (box)
+1070332|se défiler verb, not noun défilé
+2059293|se défiler verb, not noun défilé
+4533777|teint is verb teindre participle
+1450160|remise is participle of remettre
+10773358|nonsensical sentence
+1181933|le pub (bar), different word
+809427|mentions an orgy
+1089179|odd, meaningless idiom
+12266015|loupe, different word
+181509|éclaircie noun, different word
+10968489|intrigue noun, different word
+1395259|gruesome maggots sentence
+1600911|wrong translation (riveted)
+7801874|sexual content
+13088355|sexual content (buttocks)
+10700169|jetons is verb jeter
+8608324|gêne is verb gêner
+9917313|gêne is verb gêner
+3678005|wrong translation (grand jury)
+486128|crude castration metaphor
+765286|translation says famous, not great
+7784051|gun threat to the head
+891545|destinée is participle of destiner
+800939|destinée is participle of destiner
+580579|nonsensical sentence
+11623500|war violence, poor translation
+716510|idiom with wrong translation
+2389403|idiom, does not illustrate claque
+11927870|square here is a small park, translation misleading
+1850679|ralentir verb, different word
+595795|ralentis is verb ralentir
+13343881|poli adjective, different word
+1140422|poli adjective, different word
+138988|wrong translation (slyly)
+10547387|wrong translation (crawled)
+14020355|violent slang (bumped off)
+9941736|violent slang (bump off)
+11171691|Pan is a proper name
+134651|verb s'étendre, not the noun
+1303482|English translation is wrong
+11598782|liberté provisoire is bail, not parole
+747527|English translation does not match
+6285574|verb estimer, not the noun
+4609345|verb estimer, not the noun
+1490206|noun capital, not the adjective
+1106832|noun capital, not the adjective
+2185774|se manier, different colloquial sense
+13807373|verb bosser, different word
+8976812|mistranslated, bow not violin
+690733|violent slang, slaps passers-by
+11266697|à tâtons, not the verb
+942446|à tâtons, not the verb
+858935|suicide reference
+9027853|mistranslated, reservoirs not artificial lake
+13362698|sexual sense, not main meaning
+808197|verb balancer, different word
+1494917|slang pépé, different crude word
+8870303|translation says slowly, not calmly
+1077985|adjective active, not the verb
+8961255|adjective active, not the verb
+11146251|noun botte, not the verb
+718583|noun botte, not the verb
+487651|noun crue (flood), different word
+8571272|wrong gender, la limon is incorrect
+12360452|pied de biche means crowbar
+10705344|pied de biche means crowbar
+4008840|par conséquent, not the adjective
+2168753|chastity belt, sexual joke
+8442917|ungrammatical, should be gênée
+12888768|verb conserver, different word
+131023|noun embauche, not the verb
+11972018|slang noun embrouille, not the verb
+463640|only fixed phrase feu d'artifice
+335160|only fixed phrase feu d'artifice
+939154|sexist predatory metaphor
+1413178|verb coller, different word
+9381|participle of garantir, not the noun
+139231|Sue is a proper name
+3654366|adjective marine, not the noun
+12380355|aigue-marine is a different word
+460424|crude slang bouffer
+922451|English translation wrong
+237096|wills mistranslates esprits
+135001|verb s'avancer, not the adjective
+1833381|washing up mistranslates lessive
+1409871|obscure idiom, loose translation
+1409872|obscure idiom, loose translation
+819594|English translation wrong
+1073519|archaic, awkward sentence
+11474694|verb peindre, not peigne
+11377375|verb peigner, not peigne
+3072618|self-harm content
+1600913|translation wrong, unclear French
+8448972|translation does not match gracieux
+1510876|adjective qualifié, not the verb
+12863066|adjective qualifié, not the verb
+669078|crude content
+723219|translation does not match sourdre
+7744783|nonsensical morbid sentence
+1203321|sexual content
+12104752|politically charged
+12104749|politically charged
+12019710|lézarde, a different word
+3572220|adjective, not the noun
+2296208|gerund, not the noun
+128847|translation wrong, applaud
+13147042|noun râle, not the verb
+14068146|adjective rangée, not the noun
+665598|crude vomiting joke
+10105566|adjective croquant, not the verb
+6175|verb bronzer, not the noun
+9481362|translation wrong, bucket list
+12617384|translation wrong, flashlight
+7481307|verb briser, not brise
+11261091|verb briser, not brise
+391407|participle of boucher
+12007096|participle of boucher
+11377454|verb clôturer, not the noun
+8680017|thou translation misleading
+983918|sexual content
+1664172|slang pieu, crude, different meaning
+1056082|archaic, translation wrong
+4492628|crude, unpleasant content
+1735919|violent content
+1180694|verb dépenser, not the noun
+134547|verb dépenser, not the noun
+895050|translation wrong, sexist
+14034521|violent shooting content
+11967053|verb rentrer, not the noun
+1703958|verb rentrer, not the noun
+8111632|politically charged, hateful
+2864767|violence against a child
+453258|English translation wrong (day before yesterday)
+6173126|unnatural French and nonsense English
+2251706|idiom, does not illustrate the word
+11539990|pronominal verb s'écarter, not the adjective
+6384431|verb form fouille, not the noun
+1191338|adjective enceinte (pregnant), different word
+10815110|adjective moyenne (middle class), not the noun
+7267216|verb quittes, different word
+11299708|adjective joint (joint account), not the noun
+4467815|past participle joint, not the noun
+2312279|archaic idiom n'avoir cure de
+2312285|archaic idiom n'avoir cure de
+881344|gerund en mourant, odd translation
+14033267|verb maquerelle, crude, wrong translation
+7820644|démonter misused, nonsense (should be montrer)
+7960180|domestic violence, not suitable
+10783208|verb se battre, not the adjective
+804719|translation wrong: works as, not like
+8944750|crude (peed her pants)
+7830491|verb s'opposer, not the adjective
+11215229|verb s'opposer, not the adjective
+6792297|verb subir, not the adjective
+962658|verb subit (subir), not the adjective
+6559814|sexual undressing context
+10783276|undressing context, unsuitable
+751002|verb ramer, not the noun
+452843|verb enseigne (enseigner), different word
+8122908|verb enseigne, hateful content
+11469238|verb accomplis, not the adjective
+5622502|verb accompli, not the adjective
+427424|verb s'éloigner, not the adjective
+379047|chapeau melon, not the fruit
+3654122|masculine spades, different word
+11445779|verb pique, different word
+2398778|verb a assuré, not the adjective
+950458|verb participle, not the adjective
+11934173|idiom foire d'empoigne, not the verb
+565510|obscure maths usage
+367105|obscure maths usage
+1590319|idiom pesant d'or, not the adjective
+1534472|adjective enragé (rabid), different sense
+963988|adjective enragé (rabid), different sense
+799571|slang noun paternel, not the adjective
+5279305|translation 'crazy' wrong, odd sentence
+7591762|obscure rhyming idiom
+640219|uses adjective acide, not the noun
+14173|uses adjective acides, not the noun
+2105397|translation says bass; perche is perch
+2105396|translation says bass; perche is perch
+412054|uses pêcher (fishing), not pécher
+2069669|faille is subjunctive of falloir
+1953860|faille is subjunctive of falloir
+877735|crude sexist innuendo
+3852527|crasse is adjective here, not the noun
+2809214|plongée is participle of plonger
+1577836|sentence means court sentence, not grammar sentence
+1116942|sentence means court sentence, not grammar sentence
+6186212|verb form of pousser, not the noun
+9937133|verb form of pousser, not the noun
+11605|verb form of se dépêcher, not the noun
+4737465|verb form of se dépêcher, not the noun
+11664628|bouillie is participle of bouillir
+12871440|sexual content
+12353983|montée is participle of monter
+133654|montée is participle of monter
+6211898|ennemis jurés is adjective, not the noun
+657208|sans conteste is a noun, not the verb
+11685579|contentious religious claim
+8112792|contentious political claim
+477461|verb form of interpréter, not the noun
+12419036|uses noun déprime, not the verb
+1450952|translation keeps the French word
+1198758|translation wrong: collaborer means cooperate
+13215474|doré is adjective, not the verb
+971116|arbitre in libre arbitre is a different meaning
+3970468|translation wrong ('Abide with me')
+14630|brune is adjective, not the noun
+3983702|translation wrong: floors misnumbered
+2786113|translation wrong: preacher's son
+1086491|parasites translated as weeds, doubtful
+3489605|verb form of communiquer, not the noun
+10560490|verb form of fabriquer, not the noun
+11963154|violent content, slangy translation
+3658837|uses verb procéder, not the noun
+13621337|noun use of adjective
+410418|noun use of adjective
+9192446|adjective voyantes, different word
+8444353|adjective voyantes, different word
+1473150|uses verb bûcher, different word
+11746675|Rima is a name, not rimer
+1082912|Tango is a name
+1058619|verb torcher, different word
+11619570|uses noun filtre, not the verb
+1638209|uses noun filtre, not the verb
+1542659|God sent a sign: misleading nonsense
+1542664|God sent a sign: misleading nonsense
+722644|verb serrer, different word
+4582240|verb serrer, different word
+237152|verb relever, different word
+487962|verb relever, different word
+2024385|nonsense, awkward translation
+426040|only compound sans-logis
+9726621|nonsense, poor translation
+1120341|sexist stereotype
+135812|fleurs mistranslated as roses
+1997600|sexual innuendo
+788917|sexual innuendo
+13854111|baller mistranslation of boss
+10198553|violent slogan
+5313773|confusing genealogy, wrong translation
+546395|verb partager, different word
+892322|verb partager, different word
+11044225|participle protégé, not the noun
+11962209|participle protégées, not the noun
+3678051|adjective communes, different word
+2329426|participle gelée of geler, not noun
+1715223|verb form, not the adjective
+11989816|verb maîtrise, different word
+3768|superficiels mistranslated as superfluous
+2433692|préfecture mistranslated as police department
+13081999|crude pun on gland, mistranslated
+10461193|adjective approprié, different word
+2322275|adjective appropriés, different word
+1540176|participle volée of voler, different word
+8364779|participle volée of voler, different word
+10963925|verb traites (traiter), different word
+5555070|verb traites (traiter), different word
+15354|translation wrong; 'sans entrain' means without enthusiasm
+11214574|refers to stripper; unsuitable
+12482721|about smoking crack; drug content
+2159334|idiom faire le pied de grue; does not show crane
+2159335|idiom faire le pied de grue; does not show crane
+8831|contains éclipse noun, not the verb
+10491633|violent; beaten in prison
+11172748|violent; being beaten up
+11926343|sexual slang; unsuitable
+3473544|slang meaning bed; not stake
+566880|uses impatiente adjective, not the verb
+1473903|uses impatiente adjective, not the verb
+129964|anglicism; meeting not rally sense
+597666|anglicism; meeting not rally sense
+1180351|translation wrong; société means society
+1853339|translation wrong; not 'frat boy' sense
+10541679|English translation is 'XYZ.' wrong
+12386093|uses rassis, not rasseoir
+12386087|uses rassis, not rasseoir
+1684561|translation loose; means unmasked/exposed
+1684562|translation loose; means unmasked/exposed
+5535010|uses habitués as 'used to', not the noun
+4068|uses habitués as 'used to', not the noun
+2894199|Régis is a proper name, not régir
+9769596|insult 'scumbag'; crude
+1077187|nonsense; Gin as a name
+1980097|violent beheading
+6848485|translation does not match French
+977502|slang se saper, different sense
+7701954|élu only a participle here
+696075|élu only a participle here
+1656510|encourages shoplifting
+1265249|translation says debts, not offenses
+2136583|jetée is participle of jeter
+13001104|occupant is participle of s'occuper
+2431876|visse is verb voir subjunctive
+9735685|poussée is participle of pousser
+9715277|poussée is participle of pousser
+12935201|translation wrong, idiom mistranslated
+5622539|septième année mistranslated as high school
+11216|chronique used as adjective
+546700|chronique used as adjective
+12512470|translation does not match French
+12512456|translation does not match French
+794995|mathematical sense, not everyday
+10496654|limité is verb participle here
+805503|limités is verb participle here
+8038349|pair used as adjective, not noun
+1000033|infecte is verb infecter
+11784683|infecte is verb infecter
+3772301|archaic biblical usage
+1653624|Quebec regional usage
+13739392|sexual content
+13739393|sexual content
+8626976|vulgar word foiré
+12384490|nonsense translation, slang
+8183592|translation mismatch, odd sentence
+14652|exposé used as participle
+604722|uses verb attacher, not the noun
+9034701|uses verb attacher, not the noun
+1370761|verb nourrir, not the adjective
+1645967|verb nourrir, not the adjective
+2020247|sexual idiom, not main meaning
+12771510|sexual idiom, not main meaning
+6891642|English translation wrong (brandade)
+3521087|nonsense, wrong translation
+433650|crude language
+1327393|awkward French, loose translation
+4164886|archaic, different sense
+6747|de rien not used
+12376314|idiom, not how are you
+1893359|pronoun, ambiguous suis
+6760103|pronoun to them, not their
+8691475|puis is pouvoir form
+11802519|flower, not colour
+2745250|flower, not colour
+4711233|not s'appeler
+3798115|translation: get up, not wake up
+3959|suis is être
+11525109|idiom, not blow
+1121513|se rendre, go
+14067090|sexual
+2312401|archaic negation point
+5424335|à nouveau, not noun
+1391607|verb envier, not noun
+639772|reçu noun, not recevoir
+1968514|wrong translation, about my son
+13721683|verb compter
+6481678|verb compter, not noun
+10921300|loose translation
+2433737|en cours, not class
+1420039|wrong translation
+4594690|saluer translated waved
+2173273|wrong translation
+6599413|noun avance, not verb
+12476687|noun avance, not verb
+6525792|copine, girlfriend
+4862682|wrong translation
+11522540|lâche noun, coward
+4904375|marriage, not wedding
+12773|toilet vs salle de bain
+7028931|participle adjective only
+5569175|ennuyé means annoyed
+4550855|loose translation
+4550853|loose translation
+12879374|idiom, vulgar translation
+1407130|voir past participle
+7045259|masculine garde, other word
+7547438|wrong translation
+12657489|nonsense
+9731136|verb aider
+3591527|prévenant adjective
+2403079|double file noun
+1243754|gerund of courir
+1189688|verb marcher
+1106199|bête adjective stupid
+2576384|bête adjective stupid
+4956897|dure adjective
+10638958|annonce noun
+3272139|odd French mis hors de moi
+12015829|tendue, different meaning
+4450805|verb entrer
+7352972|verb entrer
+12252813|insult, not strip
+2317180|adjective calme
+2317216|adjective calme
+1981599|prête adjective
+2284224|violent
+13459144|frais costs, different meaning
+2475379|se fier, not fier
+4601919|se fier, not fier
+896368|verb courir
+11767646|représentant noun
+6843606|verb partir participle
+13373092|verb partir participle
+5800950|voies subjunctive of voir
+5800951|voies subjunctive of voir
+486487|verb jouer
+2950070|verb arriver participle
+1709578|noun personnel, staff
+1709580|noun personnel, staff
+8125951|odd idiom au poil
+11508247|en somme, different word
+10774360|loose translation
+821500|verb sortir
+334143|verb sortir
+3210970|self-harm
+1554023|self-harm
+4760538|spelling error enfuit
+4958118|verb figurer
+8959757|imposant adjective
+2285693|verb danser
+588718|vague adjective
+7980716|idiom, loose translation
+3647305|obscure idiom
+891213|verb couper
+417467|verb couper
+731453|verb empirer
+13348430|deserted adjective
+4581443|participle of prendre
+2416820|participle of prendre
+181381|sail/sailing is la voile, a different noun
+3642856|sail/sailing is la voile, a different noun
+13953108|verb lutter, not the noun
+11972454|slang un rond = money, not round
+1673304|slang un rond = money, not round
+11749925|slang, mistranslated
+4547412|verb manquer, not the noun
+11033459|verb manquer, not the noun
+10283299|arrested sense, slang
+10944484|slang je me barre
+14063354|slang/different noun la mort
+130830|slang/different noun la mort
+5488706|typo mode for monde
+12085642|forms of aller
+2283398|forms of aller
+757868|pourvu que, different word
+2285700|verb se produire
+9010139|verb se produire
+1086733|piles = sharp, not battery
+4702247|buté adjective, mistranslated
+2273874|verb cloche, not the noun
+4547414|verb cloche, not the noun
+5444668|cochon de terre = aardvark
+8469559|violent
+3414116|loose translation
+531210|sexual
+1232158|wrong translation, odd French
+12342946|physics noun, not adjective
+1144401|physics noun, not adjective
+2099384|s'entretenir = talk, not maintain
+2099385|s'entretenir = talk, not maintain
+1252698|not the verb user; USA / odd French
+1040304|not the verb user; USA / odd French
+778930|bourré = drunk, slang
+780135|bourré = drunk, slang
+3245290|paraître, not parer
+1146893|paraître, not parer
+3544891|mariée, not groom
+1409436|verb commander
+1602805|verb commander
+9930609|idiom, not to veil
+2329779|boucle noun
+11916818|verb se lasser
+10343474|idiom inch, not thumb
+898365|fragment, odd out of context
+1071141|par alliance idiom
+849184|verb flotter
+39737|verb flotter
+483229|wrong translation (track)
+13186836|sexual
+645660|clumsy translation
+485183|violent
+1368726|verb se plaindre
+431211|translated as guests
+11982503|slang que dalle
+4131891|naked reference
+13734967|noun boucher, not verb
+14071292|Quebec slang for car
+554946|idiom faire de la lèche
+9105994|verb poser
+13784007|verb poser
+458709|translated as college
+7793366|faire du stop = hitchhike
+8302184|different senses of s'aviser/avisé
+1274700|different senses of s'aviser/avisé
+3606590|idiom pris pour acquis
+180968|violent threat
+1365216|participle of venir
+1555064|participle of venir
+6556228|participle couvert
+6859590|flûte à bec, not beak
+10669667|adjective ronde in table ronde
+865521|adjective ronde in table ronde
+3273884|idiom à la rigueur
+8782|verb lancer
+7097795|glacée, not to freeze
+8605406|cinglé, different word
+12467754|cinglé, different word
+8756043|verb caresse
+9477493|compromis noun; odd French
+9845184|compromis noun; odd French
+2026234|verb ficher
+2026235|verb ficher
+2661073|violent
+13407149|l'élu noun, odd translation
+6186140|participle traité
+13582679|verb creuser
+6836116|participle écrits
+12335150|participle écrits
+554607|prime jeunesse adj; premium mistranslation
+10499445|prime jeunesse adj; premium mistranslation
+1542313|verb ressortir
+12692009|noun hausse
+5386983|boîte, not boiter
+7011216|boîte, not boiter
+2839577|verb se décharge
+13113|un pub is a different word
+128110|noun scientist, not adjective
+683863|odd/crude sentence
+5178956|verb jeter
+553044|sexual
+9034976|verb gêner
+1850658|verb gêner
+1183905|wrong translation
+12754|verb claquer
+1111489|verb claquer
+822936|verb ralentir
+181979|participle étendue
+1977621|verb estimer
+4381326|verb estimer
+1224719|crude threat, violent
+11733962|crude threat, violent
+13064343|à tâtons is a different word
+8965373|à tâtons is a different word
+336739|translation does not match French
+11561812|wrong translation
+1015768|crue is a different word
+1015328|se conserve is verb conserver
+11735416|feux d'artifice, not word meaning
+335157|feux d'artifice, not word meaning
+2321870|ça colle is verb coller
+457686|Sue is a name
+138709|marines is adjective, not noun
+761143|marines is adjective, not noun
+7786025|paye is verb payer
+1403278|peigne is verb peindre
+971395|tournant is participle of tourner
+180923|tournant is participle of tourner
+452955|nonsense French, wrong word sense
+3296025|confusing, translation does not match
+1664168|sexual innuendo, different word
+6373706|dépense is verb dépenser
+1642893|rentrée is verb rentrer
+181185|rentrée is verb rentrer
+383545|idiom, does not illustrate word
+2251707|idiom, does not illustrate word
+10516862|quittes is verb quitter
+1128653|cure is verb curer, obscure
+14033227|pimp, crude, wrong sense
+4676103|translation says He, French says Elle
+723317|subit is verb subir
+10668418|sexual context
+487959|enseigne is verb enseigner
+5595823|enseigne is verb enseigner
+1251173|pique-niquait is a different word
+350230|idiom, pesant is a noun here
+2069670|faille is verb falloir
+1577838|sentence means a maxim, translation misleading
+3878197|pousses is verb pousser
+474383|pousses is verb pousser
+139554|dépêches is verb se dépêcher
+1085714|dépêches is verb se dépêcher
+12918710|nonsense, montée is participle
+479115|sans conteste is noun conteste
+12463934|violence theme
+6700820|brune is adjective, not noun
+12911028|violent, refers to people
+3586982|procédé is verb procéder
+1473151|bûcher is verb here, different word
+12104876|Rima is a name
+845777|sexual innuendo
+2527429|serres is verb serrer
+992275|relève is verb relever
+2061725|relève is verb relever
+9726628|odd, unclear sentence
+2756154|protégées is adjective, not noun
+11284949|protégées is adjective, not noun
+2322083|appropriés is adjective approprié
+2322119|appropriés is adjective approprié
+2399932|volée is participle of voler
+2383967|traites is verb traiter
+2142860|traites is verb traiter
+14053677|insult, translation gender mismatch
+580611|nonsense sentence
+8328578|nonsense sentence
+548527|éclipse is noun, different word
+11172740|violent
+14062135|violent
+566883|impatiente is adjective
+1395337|impatiente is adjective
+10544040|wrong translation XYZ
+5544495|habitués is adjective, not noun
+711242|habitués is adjective, not noun
+2059425|violent
+12462316|élu is participle, not noun
+350229|wrong translation
+13079271|offense is verb offenser
+13796|jetée is participle of jeter
+6572630|poussée is participle of pousser
+894805|chronique is adjective, different word
+10704862|chronique is adjective, different word
+11628836|infecte is verb infecter
+2200723|unnatural French
+762874|idiom, sexual connotation
+1540375|wrong translation
+1051167|translation does not match
+139804|battant is participle
+6909158|battant is participle
+411839|awkward, hard, negative sentence
+10297506|archaic poetic French, loose translation
+673450|arson attack on a mosque, violent
+11124482|proverbial, translation does not show praise
+10558622|biblical paraphrase, loose translation
+1012887|unnatural French, odd use of périmètre
+4426299|awkward French, loose translation
+1121021|nonsense sentence, bug sense unclear
+1858208|translation renders vil as dirty
+11236164|translation wrong: courtois is courteous, not nice
+3471266|violent shooting scenario
+4429353|literary, translation does not match French
+10870553|de rien not illustrated
+132646|bon appétit greeting not illustrated
+8492|bon appétit greeting not illustrated
+1895324|les is a pronoun here, not the article
+9706807|leur is a pronoun here, not their
+11401225|rose is the flower, not pink
+11401222|rose is the flower, not pink
+11963836|appeler, not s'appeler
+2127254|être, not suivre
+12877040|coup d'oeil, not blow
+2253948|vis is voir; wrong translation
+8749718|translation wrong for au fait
+11397831|point as archaic negation
+1523316|de nouveau, not newcomer
+11743468|fermé adjective, not fermer
+6590857|verb compter, not noun compte
+9741190|verb compter, not noun compte
+9357|verb courir, not cours
+3647394|noun excuse, not excuser
+8780888|en avance, not avancer
+4551972|en avance, not avancer
+409325|copine, not copain
+13370726|réveiller not reflexive se réveiller
+2584887|verb garder, not garde
+12444291|au courant idiom, not current
+3559408|bêtes adjective, not noun
+3648876|étonnant adjective, not étonner
+7839588|étonnant adjective, not étonner
+2341975|tendu, not tendre
+11114083|ungrammatical: should be signes
+7448973|prête adjective, not prêter
+2517113|allemands adjective, not noun
+9657416|translation ambiguous party vs political party
+5561777|translation wrong: shouldn't vs needn't have
+6381062|voies is voir, not voie
+7353029|joues is jouer, not joue
+11685544|fatigué adjective, not fatiguer
+4281379|fatigué adjective, not fatiguer
+7971020|verb arriver, not noun arrivée
+429792|entendu participle of entendre, not agreed
+1998792|entendu participle of entendre, not agreed
+1709583|noun staff, not adjective personal
+1709588|noun staff, not adjective personal
+10524839|ungrammatical: bon vœux
+451474|adresse noun, not adresser
+4195761|au poil idiom, not hair
+2092753|soit in qui que ce soit, not or
+2092754|soit in qui que ce soit, not or
+8237567|demandes is verb, not noun
+14002845|pendu noun, not pendre
+12630946|verb figurer, not noun figure
+1908727|contente adjective, not contenter
+1494948|à la hauteur idiom, not height
+1934260|laisse is verb laisser, not leash
+1243691|laisse is verb laisser, not leash
+1197007|coupes is verb couper, not noun
+751220|empire is verb empirer, not noun
+13348434|désert adjective, not noun
+180732|voiles are sails, not veil
+5224306|voile is sail, not veil
+6926645|à côté de la plaque idiom, not sheet
+4254205|la mort, not un mort
+8954233|la mort, not un mort
+4099466|allées is participle of aller, not noun
+2045524|allées is participle of aller, not noun
+1574793|cloche verb, not bell
+7839043|percées noun, not percer
+1114381|guide noun, not guider
+12342945|physique as noun physics, not adjective
+13721126|physique as noun physics, not adjective
+1159927|USA, not user
+883758|crude slang
+11378848|bourré means drunk, not to stuff
+7644405|parais is paraître, not parer
+10269425|mariée, not marié
+1409442|commandes is verb, not noun
+1409435|commandes is verb, not noun
+1011491|wrong translation
+2591109|translation too loose, wrong sense
+892608|wrong translation (manti)
+495922|marre, not marrer
+789347|tautology, awkward and not good French
+5149145|flotte is verb, not noun fleet
+1128899|flotte is verb, not noun fleet
+8126512|adjective, and offensive generalisation
+12161|lâche is verb lâcher, not adjective
+1365327|violent
+13227496|bande annonce, not annonce
+759531|slang idiom, not slab
+4131892|naked picture, inappropriate
+2464950|slang idiom, not tank
+1180614|pose is verb poser, not noun
+11483512|loge is verb loger, not noun
+9973487|faire du stop, not stop sign
+1392369|avisé adjective, not aviser
+484123|sous le couvert, not cutlery
+591148|slang for smoking
+8922851|drug-high sense, not smash in
+8312942|awkward French, hibou en appétit
+9077466|awkward word order, not natural French
+1385411|prime enfance adjective, not bonus
+1542306|ressort is verb, not noun
+800485|verb aimer, not beloved
+1431477|hausse noun, not hausser
+4080631|boite misspelled, not boiter
+443858|boite misspelled, not boiter
+6324087|English-style pub, not ad
+9821788|jetons is verb jeter, not noun
+6177831|awkward French and translation
+597301|idiom, not slap
+14123329|idiom, not slap
+1184462|étendue is participle, not noun
+1533588|associé as participle, not noun
+9466814|violent
+5644004|capitale noun, not capital essential
+1340308|slang idiom, not to kick
+12943709|à tâtons, not tâter
+5779193|cru: 'crues' is croire, not the adjective
+1046051|casse here means letter case, not breakage
+11784060|feu d'artifice does not illustrate trick
+9547187|colle = detention, not glue
+2201023|peigne is the verb peigner; translation wrong
+11345888|bad French and wrong translation
+9507|rentrées here = income, not school return
+2339207|violent: heretics burned alive
+2339209|violent: heretics burned alive
+1491329|quittes is the verb quitter
+14062176|drug reference
+1557370|n'avoir cure idiom, not course of treatment
+2186309|crude: pimp
+335430|se battre, not adjective beaten
+181547|se battre, not adjective beaten
+10925482|subit is the verb subir
+10668420|sexual undressing context
+1639036|enseignes is the verb enseigner
+1617455|fréquente is the verb fréquenter
+7582814|pique here is a card suit, not spear
+483085|se rabattre sur idiom, not fold down
+10048833|pesant is a noun in an idiom here
+809235|outre here is wineskin, not preposition
+418483|outre here is wineskin; nonsense translation
+1977652|pousse is the verb pousser
+3657419|se dépêcher, not the noun dépêche
+11132426|se dépêcher, not the noun dépêche
+2189955|idiom, does not illustrate tasser
+1202755|se reporter à, not postpone
+10553229|wrong translation, nonsense
+14665|wrong translation
+8587128|détaillant is a different word
+180439|lis is the verb lire
+511209|lis is the verb lire
+11765188|basques idiom, not the adjective Basque
+675739|volée = thrashing, not flock or volley
+133467|traite is the verb traiter
+12853940|traite is the verb traiter
+1100055|fumé is the verb fumer, not smoked
+5890562|du mat is slang for du matin
+14062011|violent threat
+8682024|borné adjective, not the verb borner
+5762441|crude insult
+1257829|nonsense translation
+467467|trompe is the verb tromper
+5847997|trompe is the verb tromper
+13529141|élus is a participle, not the noun
+11922791|violent: beheading
+14101846|offense is the verb offenser
+10137014|chronique here is the adjective chronic
+11756180|chronique here is the adjective chronic
+10812743|rangé is the verb ranger
+10195785|croyant is the gerund of croire
+816517|croyant is the gerund of croire
+4004636|wrong translation: manslaughter
+2382188|dressé is the verb dresser
+1977676|wrong translation: entrouvrir is half-open
+1977677|wrong translation: entrouvrir is half-open
+3934107|cavale is a noun, not the verb
+1148132|cavale is a noun, not the verb
+3430209|nonsense; does not illustrate 'bonne journée'
+891860|'de rien' is part of 'peur de rien', not the phrase
+6283057|different meaning of 'comment allez-vous'
+8425|does not illustrate 'bon appétit'
+2887141|does not illustrate 'bon appétit'
+1463058|translation: dix-huit heures is 6 pm
+1812410|unnatural; should be 'à tes côtés'
+607717|unnatural French word order
+3272699|'mal' is a noun here, not adverb
+4139900|translation 9/11 not literal; sensitive
+485301|rose is a noun, not the adjective
+6562049|rose is a noun, not the adjective
+132228|form of appeler, not s'appeler
+3339324|form of appeler, not s'appeler
+2661071|'suis' is être, not suivre
+5306747|'nouveau' is an adjective here
+14717|'cours' is courir, not the noun
+4551966|'avance' is a noun, not avancer
+2390070|'avance' is a noun, not avancer
+5569176|ennuyer, not s'ennuyer
+1551204|'faire partie' not 'ça fait'
+3954469|unnatural word order
+128045|unnatural; 'te ris' is wrong
+1124962|unnatural French and wrong translation
+5750260|adjective, not the noun
+7448942|'voies' is a form of voir
+568966|unnatural French
+1351817|verb arriver, not the noun
+1103484|participle of entendre, not adjective
+2066205|participle of entendre, not adjective
+1709585|'personnel' is a noun here
+1709589|'personnel' is a noun here
+4856827|être intéressé, not s'intéresser
+2310766|'se rappeler de' is nonstandard
+7701125|'soit' is subjunctive of être
+2021866|'soit' is subjunctive of être
+8503976|verb demander, not the noun
+4958117|verb figurer, not the noun
+483139|verb empirer, not the noun
+3642855|'la voile', not 'un voile'
+540592|'la mort', not 'un mort'
+709957|'la mort', not 'un mort'
+2158196|'allées' is aller, not the noun
+3240253|'allées' is aller, not the noun
+3381631|odd, truncated French idiom
+134975|'la physique' is a noun here
+2200384|vulgar
+4744036|'parait' is paraître
+2341842|'mariée' is a bride, not 'un marié'
+1286663|'chinois' is a noun here
+1128898|verb flotter, not the noun
+511297|'lâche' is a noun here
+9223|'manquer + inf.' is dated
+1302565|slang idiom, not main sense
+14858|verb loger, not the noun
+1392370|adjective avisé, not the verb
+3521307|pun; translation not literal
+8804|verb primer, not the noun
+1542314|verb ressortir, not the noun
+1586463|noun hausse, not the verb
+2343726|'un pub' is a bar, not 'une pub'
+4760225|participle of étendre, not the noun
+14742|verb s'associer, not the noun
+3448402|participle of croire, not adjective
+7447937|unclear French and loose translation
+2201021|verb peigner; translation wrong ('paint')
+8755973|'quittes' is verb quitter
+1557373|archaic 'n'avoir cure'
+1331209|participle of se battre, not adjective
+1623762|noun 'pesant' in idiom, not adjective
+434002|verb se dépêcher, not the noun
+1532726|verb procéder, not the noun
+1035558|'lis' is lire, not the noun
+6708564|violent
+7142155|participle of élire, not the noun
+1582190|verb offenser, not the noun
+460500|adjective chronique, not the noun
+1535570|translation wrong ('sorted')
+976890|participle of dresser, not adjective
+819571|'cavale' noun, not the verb
+820603|'cavale' noun, not the verb
+1114445|translation wrong
+12185883|only plural mesdames, not madame
+2270246|unnatural French
+10924181|espèces=cash, not 'kind'
+13183811|espèces=cash, not 'kind'
+1193231|espèces=cash, not 'kind'
+2022322|princesse, not prince
+2022323|princesse, not prince
+11701953|étonnant adjective, not étonner
+7871622|étonnant adjective, not étonner
+13224497|unnatural French
+12537837|laisse is from laisser
+1243689|laisse is from laisser
+3662060|laisse is from laisser
+13099705|awkward, possibly offensive
+6199652|unnatural French proverb
+1806702|allées is aller participle
+4166648|allées is aller participle
+2404223|allées is aller participle
+10712500|allées is aller participle
+11510806|missing hyphen: tentes-tu
+9525556|couches is from se coucher
+13924028|canal for TV is not standard French
+1064605|derogatory loony bin
+578167|comptoir is counter, not desk
+12420|mets is verb mettre
+545130|mets is verb mettre
+2009761|avisé adjective, not aviser
+131137|avisé adjective, not aviser
+12096779|avisé adjective, not aviser
+6202136|verb délirer, not noun
+12869488|awkward French: fermer la fermeture
+9433700|body-shaming, crude
+8420907|verb mousser, not noun
+5662789|branche is a noun branch
+12450320|drug slang
+11937881|drug slang
+13483512|violent
+9026835|violent punishment
+8639924|verb répliquer, not noun
+12687173|nonsense tongue twister
+14024765|lutteurs mistranslated as fighters
+9416523|prime is verb primer
+14020381|English translation ungrammatical
+11062071|political, Putin
+13316313|sensual
+9016570|verb lisser, not adjective
+1168653|sexual (orgies)
+814783|crude (whoopee cushion)
+15541|translation wrong: dignity
+12959515|passante is adjective, not noun
+11733963|violent/crude
+5684493|kissing
+2201020|verb peindre, not peigne
+2201018|verb peindre, not peigne
+4637726|comédien is actor, not comedian
+11660021|translation wrong: cakery
+3648314|translation wrong
+10467816|boucles d'oreilles, not loop/buckle
+10260446|boucles d'oreilles, not loop/buckle
+626076|boucles d'oreilles, not loop/buckle
+133693|boucles d'oreilles, not loop/buckle
+11242012|obstiné is the adjective, not the verb
+10520481|drug reference (joint), crude
+13566955|pimp: crude/sexual
+13288662|translation drops 'bêtement'
+180325|radieux translated as balmy; mismatch
+922516|radieux translated as jolly; wrong
+12594800|idiom 'à revendre' does not illustrate resell
+1370918|'trouve délicieux la salade' not good French
+1216442|plongée is participle of plonger here
+12104877|Rima is a name, not rimer
+992316|rime is a noun, not the verb
+11902411|peureusement: awkward, unnatural French
+11064369|s'acquitter auprès de: not standard, wrong translation
+11064368|s'acquitter auprès de: not standard, wrong translation
+11064357|s'acquitter auprès de: not standard, wrong translation
+2186373|ambiguous slang (loaded/drunk), translation unclear
+10710507|prendre la relève is take over, not pick up the slack
+1016741|not a real French idiom; mistranslated
+13922527|rude insult
+129313|Étalons is the verb étaler, not étalon
+11962635|derogatory 'asile de fous', stigmatising
+8976813|stigmatising command
+2212207|lis is the verb lire here
+2212210|lis is the verb lire here
+11914919|approprié is adjective, not the verb approprier
+13732505|approprié is adjective, not the verb approprier
+392545|approprié is adjective, not the verb approprier
+1835281|approprié is adjective, not the verb approprier
+10636561|odd obscure proverb, unclear French
+11107212|archaic quotation, loose translation
+412458|translation loose (business before pleasure)
+11462505|violent: beating by gang
+3587574|pioches is the verb piocher here
+12163958|violent: beheading
+6367895|violent: mass beheading
+6367896|violent: mass beheading
+13429198|vers luisants mistranslated as firefly
+3093598|ver luisant is glow-worm, not firefly
+10704886|chronique here is the adjective chronic
+1511924|chronique here is the adjective chronic
+10812783|unnatural technical French (ronflement de bobine)
+10812785|unnatural technical French
+14032868|jackass is crude mistranslation
+1399310|en cavale is the noun cavale, not cavaler
+12941526|en cavale is the noun cavale; slang taulard
+10958015|en cavale is the noun cavale, not cavaler
+10745240|en cavale is the noun cavale, not cavaler
+11637110|missing ne; ambiguous plus
+1957704|violent
+12183335|translation inaccurate (joined)
+8031057|ancien here means former, not old
+2289259|idiom avoir le front de, not forehead; loose translation
+2289260|idiom avoir le front de, not forehead; loose translation
+8684901|violent; tirer dessus means shoot at
+10297894|violent; tirer dessus means shoot at
+4759239|violent; tirer dessus means shoot at
+6551783|violent; tirer dessus means shoot at
+11181672|noun seconde, not the adjective second (shared with item 369, fine there)
+2594840|noun seconde, not the adjective second (shared with item 369, fine there)
+5814314|noun seconde, not the adjective second (shared with item 369, fine there)
+3640210|noun seconde, not the adjective second (shared with item 369, fine there)
+1411419|animal heat, sexual sense
+2437926|kilos translated as pounds
+14087940|idiom armoire a glace, not the word
+2040379|idiom, not the meaning
+11231556|corpse, crime context
+3258004|imperative translated as statement
+4404127|unclear a la pension; Belgian usage
+1606731|hanging/violent or rude idiom; loose translation
+1833623|hanging/violent or rude idiom; loose translation
+1099596|hanging/violent or rude idiom; loose translation
+4856949|adjective organise, not the verb
+1989222|adjective organise, not the verb
+4856950|adjective organise, not the verb
+1989236|adjective organise, not the verb
+2180585|wrong translation
+2413188|vif is quick/lively, not smarter
+2413189|vif is quick/lively, not smarter
+2413190|vif is quick/lively, not smarter
+2413191|vif is quick/lively, not smarter
+133528|awkward French and English
+825251|cover mistranslates couvertures
+4997089|wrong translation
+14017011|odd religious phrase
+8275450|slang toile = cinema, not the word's meaning
+13391157|archaic hymn phrasing
+2602407|unnatural French
+2602408|unnatural French
+1916390|sexual or vulgar
+2190041|sexual or vulgar
+2190038|sexual or vulgar
+877015|sexual or vulgar
+12895793|masculine mode, different word
+8696492|violent
+10327711|execution
+1125780|serial killer, violent
+12096746|noun l'Eternel (the Lord), not the adjective
+4437923|verb laisser, not the noun laisse
+5504102|verb laisser, not the noun laisse
+7773545|verb laisser, not the noun laisse
+14935|verb laisser, not the noun laisse
+2222131|insulting description
+12962306|violent
+2022374|croissant here is participle of croitre
+1679016|wrong translation: uploaded instead of downloaded
+1679014|wrong translation: uploaded instead of downloaded
+14088|loose translation of au moins
+6456072|une bonne chance, not the phrase bonne chance
+4775436|dejeuner is lunch, not dinner
+12307262|past participle of aller, not the noun allee
+1851215|past participle of aller, not the noun allee
+2251444|past participle of aller, not the noun allee
+2251455|past participle of aller, not the noun allee
+11837344|unnatural or odd seance phrasing
+11837338|unnatural or odd seance phrasing
+11837354|unnatural or odd seance phrasing
+14066315|sexual; verb coucher
+13203701|noun guide, not the verb
+10317420|nonsense
+1106841|reads as a threat
+14065169|violent
+6841390|wrong translation
+6203303|ambiguous host/guest; too short
+11802255|s'aviser de (to dare), not 'to inform'
+6378668|s'aviser de (to dare), not 'to inform'
+12662891|s'aviser de, duplicate of another
+10296370|loose archaic translation
+8386468|verb délirer, not the noun
+7590940|mousse here is foam, not moss
+10511626|se creuse is verb creuser
+11760549|creuse is verb creuser
+11224415|prime abord is a different word
+9426956|prime abord is a different word
+13318683|verb primer, not the noun
+1037644|wrong translation, nonsense
+11973309|odd non-idiomatic proverb variant
+12752824|bêtifier odd, translation questionable
+12353695|fourgon here means poker, not van
+10486343|insulting, not illustrative
+11683671|insulting generalisation about politicians
+11737561|ominous cleansing connotation
+13357318|Rima is a name, not rimer
+11746689|Rima is a name, not rimer
+5803173|approprié adjective, not the verb
+11853572|approprié adjective, not the verb
+2482611|translation wrong: means got my hands on it
+12315774|crude
+1989220|uses organisé as adjective, not the verb organiser
+1989240|uses organisé as adjective, not the verb organiser
+1989229|uses organisé as adjective, not the verb organiser
+1989241|uses organisé as adjective, not the verb organiser
+4450614|laisse is the verb laisser, not the noun leash
+12478179|laisse is the verb laisser, not the noun leash
+11985722|laisse is the verb laisser, not the noun leash
+11735046|laisse is the verb laisser, not the noun leash
+3642587|allées is participle of aller, not the noun allée
+2187077|allées is participle of aller, not the noun allée
+3262171|allées is participle of aller, not the noun allée
+3272048|allées is participle of aller, not the noun allée
+9437833|avisé is an adjective (wise), does not illustrate aviser
+2134473|avisé is an adjective (wise), does not illustrate aviser
+11185943|translation inaccurate: bedevil instead of undermine
+13727514|Rima is a proper name, not rimer
+12148378|Rima is a proper name, not rimer

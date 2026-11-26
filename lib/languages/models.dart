@@ -38,7 +38,7 @@ class Word {
   final int id;
 
   /// The word as shown and spoken: simplified hanzi for Chinese, and for a
-  /// German noun the article with the noun (`der Hund`).
+  /// German or French noun the article with the noun (`der Hund`, `un chat`).
   final String text;
 
   /// The word without any article (`Hund`); equals [text] otherwise.
@@ -360,6 +360,9 @@ class LanguagePack {
     required this.levels,
     required this.attribution,
     this.hasGender = false,
+    this.articles = const ['der', 'die', 'das'],
+    this.specialKeys = const [],
+    this.typingFold = '',
     this.typingPractice = false,
     this.hasRomanization = true,
     this.colorCoding,
@@ -379,6 +382,13 @@ class LanguagePack {
     hasTones: j['hasTones'] as bool,
     hasStrokeWriting: j['hasStrokeWriting'] as bool,
     hasGender: j['hasGender'] as bool? ?? false,
+    articles: List<String>.from(
+      j['articles'] as List<dynamic>? ?? const ['der', 'die', 'das'],
+    ),
+    specialKeys: List<String>.from(
+      j['specialKeys'] as List<dynamic>? ?? const [],
+    ),
+    typingFold: j['typingFold'] as String? ?? '',
     typingPractice: j['typingPractice'] as bool? ?? false,
     hasRomanization: j['hasRomanization'] as bool? ?? true,
     colorCoding: j['colorCoding'] as String?,
@@ -408,8 +418,20 @@ class LanguagePack {
   final bool hasTones;
   final bool hasStrokeWriting;
 
-  /// Nouns have a grammatical gender shown as an article (German).
+  /// Nouns have a grammatical gender shown as an article (German, French).
   final bool hasGender;
+
+  /// The articles that mark gender, in colour order (`der, die, das`;
+  /// French `un, une`).
+  final List<String> articles;
+
+  /// Letters a phone keyboard makes awkward, offered as keys in typing
+  /// exercises (`ä ö ü ß`; French accents).
+  final List<String> specialKeys;
+
+  /// How typed answers are compared: `de` accepts ae/oe/ue/ss for
+  /// ä/ö/ü/ß; `accents` accepts a missing accent (and tells the learner).
+  final String typingFold;
 
   /// Writing practice is typing what you hear (languages without a stroke
   /// guide).

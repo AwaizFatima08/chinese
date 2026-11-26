@@ -1,0 +1,6 @@
+Lingo15 — data credits (French pack)
+
+Word frequencies and word forms: Lexique 3.83 by Boris New, Christophe Pallier, Marc Brysbaert and Ludovic Ferrand, CC BY-SA 4.0 (see fr-lexique-cc-by-sa-4.txt). They order the lists and link example sentences to the right words.
+English meanings, noun gender, plural and feminine forms: English Wiktionary contributors, extracted as data by wiktextract (kaikki.org), CC BY-SA 4.0 (see fr-wiktionary-cc-by-sa-4.txt). Meanings were shortened and corrected, and the lists reviewed, by Lingo15's build scripts and a review pass; errors are possible, please report them.
+Example sentences and their English translations: Tatoeba contributors, Creative Commons Attribution 2.0 France (https://tatoeba.org).
+Core words, grammar explanations and exercises: written for Lingo15 by HomiLabs.

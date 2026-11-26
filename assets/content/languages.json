@@ -17,6 +17,12 @@
       "name": "Korean",
       "nativeName": "한국어",
       "flag": "🇰🇷"
+    },
+    {
+      "id": "fr",
+      "name": "French",
+      "nativeName": "Français",
+      "flag": "🇫🇷"
     }
   ],
   "comingSoon": [

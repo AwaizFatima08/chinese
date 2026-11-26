@@ -7,6 +7,7 @@ import 'package:go_router/go_router.dart';
 import '../../core/providers.dart';
 import '../../core/services/system_settings.dart';
 import '../../core/theme/app_theme.dart';
+import '../../core/widgets/illustration.dart';
 import '../../core/widgets/misc_widgets.dart';
 import '../../l10n/l10n.dart';
 import '../../languages/models.dart';
@@ -150,44 +151,53 @@ class _WelcomePage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final l = context.l10n;
-    return Padding(
-      padding: const EdgeInsets.all(32),
-      child: Column(
-        mainAxisAlignment: MainAxisAlignment.center,
-        children: [
-          Container(
-            width: 132,
-            height: 132,
-            decoration: BoxDecoration(
-              color: Brand.vermilion,
-              borderRadius: BorderRadius.circular(36),
-            ),
-            alignment: Alignment.center,
-            child: const Text(
-              '15',
-              style: TextStyle(
-                fontSize: 64,
-                fontWeight: FontWeight.w800,
-                color: Colors.white,
-                height: 1.1,
+    return LayoutBuilder(
+      builder: (context, box) => SingleChildScrollView(
+        padding: const EdgeInsets.all(32),
+        child: ConstrainedBox(
+          constraints: BoxConstraints(minHeight: box.maxHeight - 64),
+          child: Column(
+            mainAxisAlignment: MainAxisAlignment.center,
+            children: [
+              Illustration(
+                'welcome',
+                size: (box.maxHeight * 0.3).clamp(96.0, 200.0),
+                fallback: Container(
+                  width: 132,
+                  height: 132,
+                  decoration: BoxDecoration(
+                    color: Brand.vermilion,
+                    borderRadius: BorderRadius.circular(36),
+                  ),
+                  alignment: Alignment.center,
+                  child: const Text(
+                    '15',
+                    style: TextStyle(
+                      fontSize: 64,
+                      fontWeight: FontWeight.w800,
+                      color: Colors.white,
+                      height: 1.1,
+                    ),
+                  ),
+                ),
               ),
-            ),
+              const SizedBox(height: 32),
+              Text(
+                l.onbWelcomeTitle,
+                textAlign: TextAlign.center,
+                style: context.text.headlineMedium?.copyWith(
+                  fontWeight: FontWeight.w800,
+                ),
+              ),
+              const SizedBox(height: 12),
+              Text(
+                l.onbWelcomeBody,
+                textAlign: TextAlign.center,
+                style: context.text.bodyLarge,
+              ),
+            ],
           ),
-          const SizedBox(height: 32),
-          Text(
-            l.onbWelcomeTitle,
-            textAlign: TextAlign.center,
-            style: context.text.headlineMedium?.copyWith(
-              fontWeight: FontWeight.w800,
-            ),
-          ),
-          const SizedBox(height: 12),
-          Text(
-            l.onbWelcomeBody,
-            textAlign: TextAlign.center,
-            style: context.text.bodyLarge,
-          ),
-        ],
+        ),
       ),
     );
   }
@@ -215,7 +225,7 @@ class _LanguagePage extends ConsumerWidget {
                 onTap: () => ref
                     .read(settingsProvider.notifier)
                     .update((s) => s.copyWith(languageId: lang.id)),
-                leading: Text(lang.flag, style: const TextStyle(fontSize: 32)),
+                leading: LanguageEmblem(id: lang.id, flag: lang.flag),
                 title: Text(
                   lang.name,
                   style: const TextStyle(fontWeight: FontWeight.w700),

@@ -10,7 +10,7 @@ final RegExp _han = RegExp(r'[一-鿿]');
 
 /// Script text coloured as a learning aid: Chinese by tone when
 /// [romanization] lines up character-for-character with the text, and a
-/// German noun's [article] by gender.
+/// noun's [article] by gender (German, French).
 class ScriptText extends ConsumerWidget {
   const ScriptText(
     this.text, {
@@ -49,7 +49,12 @@ class ScriptText extends ConsumerWidget {
     final r = romanization;
     final art = article;
     if (colorize && art != null && text.startsWith('$art ')) {
-      final tint = colors.genderColor(art);
+      final articles = ref.watch(
+        contentProvider.select(
+          (c) => c.asData?.value.pack.articles ?? const ['der', 'die', 'das'],
+        ),
+      );
+      final tint = colors.genderColor(art, articles);
       if (tint != null) {
         return Text.rich(
           TextSpan(

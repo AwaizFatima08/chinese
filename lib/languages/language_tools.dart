@@ -24,7 +24,7 @@ abstract class LanguageTools {
       switch (pack.id) {
         'zh' => ChineseTools(PinyinLookup(words)),
         'ko' => KoreanTools(),
-        _ => TextTools(words),
+        _ => TextTools(words, articles: pack.articles, locale: pack.id),
       };
 }
 
@@ -56,10 +56,16 @@ class ChineseTools implements LanguageTools {
       lookup.similarity(target, heard);
 }
 
-/// Alphabetic languages (German): words are separated by spaces and the
-/// recogniser returns text, so answers are judged on normalised spelling.
+/// Alphabetic languages (German, French): words are separated by spaces and
+/// the recogniser returns text, so answers are judged on normalised spelling.
+/// French is judged without accents (the recogniser may drop them) and with
+/// elisions split (`l'homme` is `l` and `homme`).
 class TextTools implements LanguageTools {
-  TextTools(Iterable<Word> words) {
+  TextTools(
+    Iterable<Word> words, {
+    this.articles = const ['der', 'die', 'das'],
+    this.locale = 'de',
+  }) {
     for (final w in words) {
       // Words that are never capitalised mid-sentence, so a capital at the
       // start of a sentence can be lowered to hide the hint.
@@ -70,8 +76,156 @@ class TextTools implements LanguageTools {
     }
   }
 
-  /// Closed-class words a sentence may start with (articles, pronouns,
-  /// question words, common adverbs and conjunctions).
+  /// The articles that mark gender in this language.
+  final List<String> articles;
+
+  /// Language id: `de` or `fr`.
+  final String locale;
+
+  bool get _french => locale == 'fr';
+
+  /// Closed-class words a French sentence may start with.
+  static const _closedClassFr = {
+    'je',
+    'j',
+    'tu',
+    'il',
+    'elle',
+    'on',
+    'nous',
+    'vous',
+    'ils',
+    'elles',
+    'le',
+    'la',
+    'l',
+    'les',
+    'un',
+    'une',
+    'des',
+    'du',
+    'mon',
+    'ma',
+    'mes',
+    'ton',
+    'ta',
+    'tes',
+    'son',
+    'sa',
+    'ses',
+    'notre',
+    'nos',
+    'votre',
+    'vos',
+    'leur',
+    'leurs',
+    'ce',
+    'c',
+    'cet',
+    'cette',
+    'ces',
+    'qui',
+    'que',
+    'qu',
+    'quoi',
+    'où',
+    'quand',
+    'comment',
+    'pourquoi',
+    'combien',
+    'quel',
+    'quelle',
+    'quels',
+    'quelles',
+    'est-ce',
+    'si',
+    's',
+    'et',
+    'mais',
+    'ou',
+    'donc',
+    'car',
+    'dans',
+    'sur',
+    'sous',
+    'avec',
+    'pour',
+    'sans',
+    'chez',
+    'en',
+    'à',
+    'de',
+    'd',
+    'au',
+    'aux',
+    'ne',
+    'n',
+    'm',
+    't',
+    'me',
+    'te',
+    'se',
+    'ici',
+    'là',
+    "aujourd'hui",
+    'demain',
+    'hier',
+    'maintenant',
+    'toujours',
+    'souvent',
+    'jamais',
+    'parfois',
+    'bientôt',
+    'puis',
+    'ensuite',
+    'alors',
+    'aussi',
+    'très',
+    'beaucoup',
+    'peu',
+    'trop',
+    'plus',
+    'moins',
+    'tout',
+    'tous',
+    'toute',
+    'toutes',
+    'rien',
+    'personne',
+    'chaque',
+    'plusieurs',
+    'quelques',
+    'après',
+    'avant',
+    'pendant',
+    'depuis',
+    'vers',
+    'entre',
+    'devant',
+    'derrière',
+    'bien',
+    'mal',
+    'oui',
+    'non',
+    'voici',
+    'voilà',
+    'y',
+    'lui',
+    'eux',
+    'moi',
+    'toi',
+    'ça',
+    'pas',
+    'même',
+    'autre',
+    'autres',
+    'cela',
+    'ceci',
+    'celui',
+  };
+
+  /// Closed-class words a German sentence may start with (articles,
+  /// pronouns, question words, common adverbs and conjunctions).
   static const _closedClass = {
     'der',
     'die',
@@ -156,7 +310,10 @@ class TextTools implements LanguageTools {
     'manche',
   };
 
-  late final Set<String> _lowercaseWords = {..._lowercase, ..._closedClass};
+  late final Set<String> _lowercaseWords = {
+    ..._lowercase,
+    ...(_french ? _closedClassFr : _closedClass),
+  };
   final Set<String> _lowercase = {};
 
   static final RegExp _edge = RegExp(
@@ -171,9 +328,20 @@ class TextTools implements LanguageTools {
       if (t.isNotEmpty) tiles.add(t);
     }
     if (tiles.isNotEmpty) {
-      final lower = tiles.first.toLowerCase();
-      if (lower != tiles.first && _lowercaseWords.contains(lower)) {
-        tiles[0] = lower;
+      final first = tiles.first;
+      final lower = first.toLowerCase();
+      final apostrophe = RegExp(r"['’]");
+      if (lower != first) {
+        if (first.contains(apostrophe)) {
+          // j'aime, L'été: only the first letter is lowered, and only when
+          // the little word before the apostrophe is a closed-class word.
+          final stem = lower.split(apostrophe).first;
+          if (_french && _lowercaseWords.contains(stem)) {
+            tiles[0] = first[0].toLowerCase() + first.substring(1);
+          }
+        } else if (_lowercaseWords.contains(lower)) {
+          tiles[0] = lower;
+        }
       }
     }
     return tiles;
@@ -199,6 +367,46 @@ class TextTools implements LanguageTools {
     '20': 'zwanzig',
     '100': 'hundert',
   };
+
+  static const _digitsFr = {
+    '0': 'zero',
+    '1': 'un',
+    '2': 'deux',
+    '3': 'trois',
+    '4': 'quatre',
+    '5': 'cinq',
+    '6': 'six',
+    '7': 'sept',
+    '8': 'huit',
+    '9': 'neuf',
+    '10': 'dix',
+    '11': 'onze',
+    '12': 'douze',
+    '20': 'vingt',
+    '100': 'cent',
+  };
+
+  static const _accentFrom = 'àâäéèêëîïôöùûüÿç';
+  static const _accentTo = 'aaaeeeeiioouuuyc';
+
+  /// French: lower case without accents (the recogniser may drop them),
+  /// `œ` as `oe`, apostrophes and hyphens as spaces, digits as words.
+  static List<String> tokensFr(String s) {
+    final b = StringBuffer();
+    for (final ch
+        in s.toLowerCase().replaceAll('œ', 'oe').replaceAll('æ', 'ae').runes) {
+      final c = String.fromCharCode(ch);
+      final i = _accentFrom.indexOf(c);
+      b.write(i >= 0 ? _accentTo[i] : c);
+    }
+    final cleaned = b.toString().replaceAll(RegExp(r'[^a-z0-9\s]'), ' ');
+    return [
+      for (final t in cleaned.split(RegExp(r'\s+')))
+        if (t.isNotEmpty) _digitsFr[t] ?? t,
+    ];
+  }
+
+  List<String> _tokens(String s) => _french ? tokensFr(s) : tokens(s);
 
   /// Lower-case, `ß` as `ss`, no punctuation; digits as words.
   static List<String> tokens(String s) {
@@ -240,8 +448,8 @@ class TextTools implements LanguageTools {
 
   @override
   SpeechMatch matchWord({required Word word, required String heard}) {
-    final target = tokens(word.lemma);
-    final said = tokens(heard);
+    final target = _tokens(word.lemma);
+    final said = _tokens(heard);
     if (target.isEmpty || said.isEmpty) return SpeechMatch.miss;
     for (var start = 0; start + target.length <= said.length; start++) {
       var all = true;
@@ -255,7 +463,7 @@ class TextTools implements LanguageTools {
       final article = word.article;
       if (article != null && start > 0) {
         final before = said[start - 1];
-        if (const {'der', 'die', 'das'}.contains(before) && before != article) {
+        if (articles.contains(before) && before != article) {
           return SpeechMatch.close;
         }
       }
@@ -275,8 +483,8 @@ class TextTools implements LanguageTools {
 
   @override
   double similarity(String target, String heard) {
-    final t = tokens(target);
-    final h = tokens(heard);
+    final t = _tokens(target);
+    final h = _tokens(heard);
     if (t.isEmpty || h.isEmpty) return 0;
     var prev = List<int>.filled(h.length + 1, 0);
     for (var i = 1; i <= t.length; i++) {

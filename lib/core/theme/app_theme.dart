@@ -32,7 +32,7 @@ class AppColors extends ThemeExtension<AppColors> {
   /// Colours for tones 1-4 and neutral (index 4).
   final List<Color> tones;
 
-  /// Colours for the articles der, die, das (in that order).
+  /// Colours for the articles in pack order (der, die, das; un, une).
   final List<Color> genders;
   final Color gold;
 
@@ -72,13 +72,15 @@ class AppColors extends ThemeExtension<AppColors> {
     gold: Brand.gold,
   );
 
-  /// Colour for the article [article] (`der`, `die`, `das`), or null.
-  Color? genderColor(String article) => switch (article.toLowerCase()) {
-    'der' => genders[0],
-    'die' => genders[1],
-    'das' => genders[2],
-    _ => null,
-  };
+  /// Colour for the article [article], by its place in the pack's
+  /// [articles] (`der, die, das` or `un, une`), or null.
+  Color? genderColor(
+    String article, [
+    List<String> articles = const ['der', 'die', 'das'],
+  ]) {
+    final i = articles.indexOf(article.toLowerCase());
+    return i >= 0 && i < genders.length ? genders[i] : null;
+  }
 
   /// Colour for [tone] (1-4; anything else is neutral).
   Color toneColor(int tone) => tones[(tone >= 1 && tone <= 4) ? tone - 1 : 4];

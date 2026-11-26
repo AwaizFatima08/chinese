@@ -1,0 +1,86 @@
+# pos|word|note: replaces the generated note (empty removes it)
+adjective|rose|Plural: roses
+noun|fils|Plural: les fils
+noun|part|
+noun|mari|
+noun|général|Plural: les généraux
+noun|geste|
+noun|ombre|
+noun|seigneur|
+noun|oiseau|Plural: les oiseaux
+noun|poste|Also masculine: un poste (job)
+noun|témoin|Feminine: une témoin
+noun|chauffeur|
+noun|prêtre|
+verb|enfuir|Reflexive verb: s'enfuir
+verb|refaire|Irregular verb
+verb|abattre|Irregular verb
+verb|faillir|Irregular verb
+verb|habituer|Often reflexive: s'habituer à
+verb|rapprocher|Often reflexive: se rapprocher de
+verb|baigner|Often reflexive: se baigner
+verb|survivre|Irregular verb
+noun|aise|Mostly in: à l'aise
+noun|période|
+noun|serpent|
+noun|cochon|
+noun|vieillard|
+noun|sergent|
+noun|chevalier|
+noun|pipe|
+noun|voyou|
+verb|écrouler|Reflexive verb
+verb|emparer|Reflexive verb
+verb|évanouir|Reflexive: s'évanouir
+noun|marin|
+noun|vase|
+noun|liquide|
+noun|portier|
+noun|partenaire|Feminine: une partenaire
+noun|maire|Feminine: une maire
+noun|touriste|Feminine: une touriste
+verb|effondrer|Reflexive: s'effondrer
+verb|dérouler|Common: se dérouler
+noun|bouquin|Informal word for livre
+verb|grouiller|Informal: se grouiller = to hurry
+noun|pose|
+noun|bonhomme|Plural: les bonshommes
+noun|serviteur|Feminine: une servante
+noun|procureur|Feminine: une procureure
+noun|dragon|
+verb|exclure|Irregular verb
+noun|office|
+noun|veau|Plural: les veaux
+noun|pape|
+noun|bourreau|Plural: les bourreaux
+verb|agenouiller|Reflexive: s'agenouiller
+noun|ciseau|
+noun|pub|Also masculine: un pub (a bar)
+noun|poêle|Also masculine: un poêle (stove)
+noun|cafard|
+noun|barbier|
+noun|notaire|un notaire (m) · une notaire (f)
+noun|crêpe|Also masculine with another meaning
+noun|écureuil|
+noun|gang|
+adjective|glacial|Feminine: glaciale · Plural: glacials
+noun|corbeau|Plural: les corbeaux
+noun|matelot|
+verb|accroupir|Reflexive: s'accroupir
+verb|élancer|Reflexive: s'élancer
+noun|militant|Feminine: une militante
+noun|aïeul|Feminine: une aïeule · Plural: les aïeux
+noun|chemisier|
+noun|couturier|
+verb|frire|Irregular verb
+verb|méprendre|Reflexive verb: se méprendre
+noun|gentilhomme|Plural: les gentilshommes
+noun|martyre|
+noun|loque|
+verb|cramponner|Reflexive verb
+verb|blottir|Reflexive verb
+verb|empresser|Reflexive verb
+noun|chaton|
+noun|fan|Feminine: une fan
+noun|zèbre|
+noun|successeur|

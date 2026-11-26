@@ -255,6 +255,7 @@
     }
   },
   "exTypeHint": "Nouns start with a capital letter.",
+  "exTypeAccents": "Mind the accents: they change the word.",
   "exSpokenNothing": "I did not hear anything. Try again.",
   "exSelfCheckBody": "Speech check is not available on this phone. Listen, say it aloud, then tap below.",
   "exSelfCheckDone": "I said it",
@@ -366,6 +367,17 @@
   "setFeatureTones": "tones",
   "setFeatureGenders": "genders",
   "setColorTonesBody": "Each tone gets its own colour. The marks are always shown too.",
+  "setColorGendersBody2": "{a} is blue, {b} is red. The words are always shown too.",
+  "@setColorGendersBody2": {
+    "placeholders": {
+      "a": {
+        "type": "String"
+      },
+      "b": {
+        "type": "String"
+      }
+    }
+  },
   "setColorGendersBody": "der is blue, die is red, das is green. The words are always shown too.",
   "setHaptics": "Vibration feedback",
   "setPath": "Path",

@@ -1,0 +1,83 @@
+# pos|word|why: words the review judged unsuitable
+noun|travers|rare noun, mostly fixed phrases
+verb|désoler|Duplicate of désolé; participle drives use
+noun|bonne|Dated, condescending term for maid
+adverb|lors|only used in fixed phrases
+noun|lunette|duplicate of les lunettes
+noun|mise|rare alone; fixed phrases only
+verb|parfaire|literary verb; examples use parfait
+verb|pisser|vulgar verb
+verb|jouir|sexual primary modern sense
+adjective|compris|participle of comprendre
+noun|passe|ambiguous, sexual sense, no examples
+pronoun|lesquels|plural inflected form of lequel
+verb|sacrer|rare verb; examples are adjective sacré
+noun|faîte|rare literary spelling variant
+noun|adjudant|narrow military rank
+noun|crétin|insult, offensive term
+adjective|pris|inflected participle of prendre
+noun|tronche|vulgar slang for face
+verb|saurer|not a real standalone word
+noun|bouge|slang, obscure
+noun|sieur|archaic title, obscure
+noun|monseigneur|obscure honorific title
+noun|servant|rare; servante is the usual word
+noun|capote|mainly slang for condom
+adjective|ras|rare adjective, fixed phrases only
+noun|führer|proper name, Nazi title
+noun|outre|obscure noun; examples use outre
+noun|bouffe|slang, not standard word
+noun|blanche|obscure music term
+adjective|donné|past participle, not standalone
+verb|égorger|graphic violence, rare word
+noun|came|obscure technical term, drug slang
+noun|clin|only occurs in fixed phrase
+pronoun|duquel|inflected contraction of lequel
+noun|girl|anglicism, not standard French
+noun|saute|not a real standalone noun
+noun|coco|only in noix de coco; slang
+noun|gitan|ethnic term, may offend
+verb|lover|rare literary reflexive verb
+verb|piper|obscure idiom verb
+noun|bougre|slang, obscure
+adjective|portant|participle, not standalone adjective
+noun|froc|vulgar slang
+noun|altesse|rare royal title
+adjective|arrêté|participle, better as arrêter
+noun|mi|prefix or music note
+noun|coke|drug slang, obscure
+noun|minet|informal slang, poor examples
+noun|crotte|scatological, vulgar noun
+verb|damer|obscure checkers term
+noun|lady|English borrowing, not French
+noun|metteur|only part of metteur en scène
+noun|brigadier|obscure military/police rank
+noun|go|niche board-game term
+verb|gerber|vulgar slang for vomit
+noun|insu|only in fixed phrase à l'insu
+noun|képi|obscure military hat
+noun|baby|informal abbreviation of baby-foot
+noun|assise|rare technical noun
+noun|volupté|literary, sensual connotation
+adverb|ci|particle suffix, not standalone
+verb|shooter|slang, drug-related anglicism
+noun|lacs|plural of lac; rare snare
+noun|oublie|archaic, obscure word
+noun|loulou|informal, obscure
+noun|bourre|obscure; only in idiom
+adverb|par-ci|not standalone; only par-ci par-là
+noun|pige|slang; examples use piger
+noun|jouissance|mainly sexual or legal sense
+adjective|trouvé|participle of trouver
+noun|bienvenu|noun use rare; adjective
+noun|mark|proper name, obsolete currency
+noun|gaulois|historical ethnonym, proper name
+verb|dépourvoir|not a standalone verb
+noun|paillasse|obscure, vulgar slang sense
+noun|are|obscure unit of area
+noun|ras|only in fixed phrase à ras bord
+adjective|ferré|participle, only in voie ferrée
+noun|soviet|historical term, obscure
+noun|comte|obscure noble title
+noun|juif|religious term, not for a general course
+noun|majesté|royal title

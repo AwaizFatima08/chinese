@@ -1,0 +1,8 @@
+# word|m or f|article: gender fixes
+crêpe|f|une crêpe
+gang|m|un gang
+fan|m|un fan
+hérétique|m|un hérétique
+samba|f|une samba
+relâche|f|une relâche
+néon|m|un néon

@@ -1,6 +1,6 @@
 # Lingo15 — learn languages in 15 minutes a day
 
-Flutter **Android** app (package `com.homilabs.lingo15`, never change after the first Play upload). Three languages are in the app: Chinese (HSK 1–6), German (CEFR A1–C2) and Korean (TOPIK 1–6, version 1.2.0, see `docs/revision-3.md`); built to host more. Free, supported by AdMob ads. Working title: change `android:label`, `app_en.arb` (`appName`) and the icon script if renamed.
+Flutter **Android** app (package `com.homilabs.lingo15`, never change after the first Play upload). Four languages are in the app: Chinese (HSK 1–6), German (CEFR A1–C2), Korean (TOPIK 1–6, version 1.2.0, see `docs/revision-3.md`) and French (CEFR A1–C2, branch `feature/french`, see `docs/french.md`); built to host more. Free, supported by AdMob ads. Working title: change `android:label`, `app_en.arb` (`appName`) and the icon script if renamed.
 
 ## Locations
 - Root: `/mnt/storage/projects/Chinese`
@@ -34,6 +34,9 @@ Optional Google sign-in with a merge-based backup in Firestore, see `docs/fireba
 
 ## Korean pack (merged into main for 1.2.0)
 TOPIK 1–6, 7,550 words from the Korean Basic Dictionary (CC BY-SA, credited in About), 60 grammar points, Hangul typing, jamo-based speech judging (`KoreanTools`). Details and build steps: `docs/korean.md`; pipeline `scripts/build_content_ko.py` (needs the venv with wordfreq + mecab-ko-dic); English translations of dictionary sentences in `content_src/ko/dict_sentences_en.json`.
+
+## French pack (branch feature/french, 2026-11-25)
+CEFR A1–C2, 6,100 words, 60 grammar points. Sources: Lexique 3.83 (CC BY-SA, frequencies + all word forms), English Wiktionary via kaikki.org (CC BY-SA, meanings/gender/plurals), Tatoeba; FLELex is non-commercial and must not be used. Pipeline `scripts/build_content_fr.py` (needs `data/raw/fr`, 590 MB Wiktionary file, see `scripts/fetch_sources.sh`). Nouns show `un`/`une`; typing accepts missing accents; examples come only from sentences an AI reviewer passed (`content_src/fr/good_sentences.txt`). Details, review pass and limits: `docs/french.md`. A French speaker still has to review it before release.
 
 ## Speak English (shipped in 1.1.0)
 Speak tab (`lib/features/speak/`, `docs/speak.md`): offline pronunciation, stress, vocabulary, sentence, twister, scripted role-play and accent/intonation practice (`prosody.dart` compares the learner's recording with the TTS model voice: pitch, rhythm, pace; `record` package for capture). Content authored in `content_src/speak/*.py` -> `python3 scripts/build_speak_content.py` -> `assets/speak/*.json` (IPA from CMUdict, credited in About). Progress is stored as language `en`. No live AI by decision; on-device LLM is a documented later experiment.
