@@ -6,6 +6,7 @@ import 'package:go_router/go_router.dart';
 
 import '../../core/providers.dart';
 import '../../core/theme/app_theme.dart';
+import '../../core/widgets/illustration.dart';
 import '../../core/widgets/misc_widgets.dart';
 import '../../l10n/l10n.dart';
 import '../../languages/models.dart';
@@ -105,10 +106,14 @@ class _CompleteViewState extends ConsumerState<CompleteView>
           const Spacer(),
           ScaleTransition(
             scale: CurvedAnimation(parent: _pop, curve: Curves.elasticOut),
-            child: Icon(
-              Icons.emoji_events_rounded,
-              size: 96,
-              color: context.appColors.gold,
+            child: Illustration(
+              'trophy',
+              size: 132,
+              fallback: Icon(
+                Icons.emoji_events_rounded,
+                size: 96,
+                color: context.appColors.gold,
+              ),
             ),
           ),
           const SizedBox(height: 12),
