@@ -47,9 +47,10 @@ class SettingsScreen extends ConsumerWidget {
           ),
           _Section(l.setLearning),
           ListTile(
-            leading: Text(
-              content.pack.flag,
-              style: const TextStyle(fontSize: 28),
+            leading: LanguageEmblem(
+              id: content.pack.id,
+              flag: content.pack.flag,
+              size: 40,
             ),
             title: Text(l.setLanguage),
             subtitle: Text('${content.pack.name} · ${content.pack.nativeName}'),

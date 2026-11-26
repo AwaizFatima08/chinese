@@ -39,13 +39,9 @@ class SpeakButton extends ConsumerWidget {
                 : Colors.transparent,
             foregroundColor: scheme.onPrimaryContainer,
           ),
-          icon: AnimatedSwitcher(
-            duration: const Duration(milliseconds: 150),
-            child: Icon(
-              playing ? Icons.graphic_eq_rounded : icon,
-              key: ValueKey(playing),
-            ),
-          ),
+          // No AnimatedSwitcher: toggling quickly (auto-play, then a tap)
+          // produced duplicate keys inside its Stack.
+          icon: Icon(playing ? Icons.graphic_eq_rounded : icon),
         );
         if (label == null) return button;
         return Column(
