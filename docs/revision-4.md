@@ -1,6 +1,6 @@
 # Revision 4 (1.3.0, build 4): French and a new look — checklist before sending to Google Play
 
-Prepared 2026-11-26. **Not uploaded.** If 1.2.0 (build 3, Korean) was never submitted, this bundle replaces it: it contains everything in 1.2.0.
+Prepared 2026-11-26. **Uploaded and submitted for review by Homi on 2026-11-27** (listing text and release notes updated). If 1.2.0 (build 3, Korean) was never submitted, this bundle replaces it: it contains everything in 1.2.0.
 
 ## What is new
 - **French** (CEFR A1–C2, 6,100 words, 60 grammar points, accent keys, speech and typing), see `french.md`.
