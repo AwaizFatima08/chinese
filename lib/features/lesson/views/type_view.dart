@@ -102,9 +102,13 @@ class _TypeViewState extends ConsumerState<TypeView> {
     final start = sel.isValid ? sel.start : value.text.length;
     final end = sel.isValid ? sel.end : value.text.length;
     final text = value.text.replaceRange(start, end, letter);
-    _controller.value = TextEditingValue(
-      text: text,
-      selection: TextSelection.collapsed(offset: start + letter.length),
+    // setState too: onChanged only fires for the keyboard, and Check is
+    // enabled from the text (a word can be all key letters).
+    setState(
+      () => _controller.value = TextEditingValue(
+        text: text,
+        selection: TextSelection.collapsed(offset: start + letter.length),
+      ),
     );
   }
 
@@ -180,20 +184,20 @@ class _TypeViewState extends ConsumerState<TypeView> {
           ),
         ),
         const SizedBox(height: 20),
-        Row(
-          mainAxisAlignment: MainAxisAlignment.center,
+        // Wraps: French has 12 keys, more than one row on a small phone.
+        Wrap(
+          alignment: WrapAlignment.center,
+          spacing: 8,
+          runSpacing: 8,
           children: [
             for (final c in _special)
-              Padding(
-                padding: const EdgeInsets.symmetric(horizontal: 4),
-                child: OutlinedButton(
-                  onPressed: _checked ? null : () => _insert(c),
-                  style: OutlinedButton.styleFrom(
-                    minimumSize: const Size(56, 48),
-                    padding: EdgeInsets.zero,
-                  ),
-                  child: Text(c, style: const TextStyle(fontSize: 22)),
+              OutlinedButton(
+                onPressed: _checked ? null : () => _insert(c),
+                style: OutlinedButton.styleFrom(
+                  minimumSize: const Size(52, 48),
+                  padding: EdgeInsets.zero,
                 ),
+                child: Text(c, style: const TextStyle(fontSize: 22)),
               ),
           ],
         ),
@@ -203,7 +207,11 @@ class _TypeViewState extends ConsumerState<TypeView> {
           focusNode: _focus,
           enabled: !_checked,
           autocorrect: false,
-          enableSuggestions: false,
+          // Must stay true: Flutter sends enableSuggestions: false to Android
+          // as a visible-password field, and ColorOS (Oppo, Realme, OnePlus)
+          // then swaps in its own security keyboard with no Korean or Chinese
+          // input (seen on an Oppo, 2026-12-02).
+          enableSuggestions: true,
           textCapitalization: TextCapitalization.none,
           textInputAction: TextInputAction.done,
           onChanged: (_) => setState(() {}),

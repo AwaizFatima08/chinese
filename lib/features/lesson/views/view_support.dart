@@ -149,22 +149,25 @@ class OptionButton extends StatelessWidget {
                                 ? CrossAxisAlignment.center
                                 : CrossAxisAlignment.start,
                             children: [
-                              Text(
-                                label,
-                                textAlign: script
-                                    ? TextAlign.center
-                                    : TextAlign.start,
-                                style: TextStyle(
-                                  fontSize:
-                                      fontSize ??
-                                      (script
-                                          ? 34
-                                          : (_han.hasMatch(label) ? 22 : 17)),
-                                  fontWeight: script
-                                      ? FontWeight.w500
-                                      : FontWeight.w600,
-                                  color: fg,
-                                  height: 1.25,
+                              _ScriptFit(
+                                script: script,
+                                child: Text(
+                                  label,
+                                  textAlign: script
+                                      ? TextAlign.center
+                                      : TextAlign.start,
+                                  style: TextStyle(
+                                    fontSize:
+                                        fontSize ??
+                                        (script
+                                            ? 34
+                                            : (_han.hasMatch(label) ? 22 : 17)),
+                                    fontWeight: script
+                                        ? FontWeight.w500
+                                        : FontWeight.w600,
+                                    color: fg,
+                                    height: 1.25,
+                                  ),
                                 ),
                               ),
                               if (sublabel != null)
@@ -187,4 +190,18 @@ class OptionButton extends StatelessWidget {
       ),
     );
   }
+}
+
+/// A script option is one word in a fixed-height grid cell: it shrinks to
+/// fit rather than wrap onto a second line and overflow (a wide Latin word
+/// at 1.3x text).
+class _ScriptFit extends StatelessWidget {
+  const _ScriptFit({required this.script, required this.child});
+
+  final bool script;
+  final Widget child;
+
+  @override
+  Widget build(BuildContext context) =>
+      script ? FittedBox(fit: BoxFit.scaleDown, child: child) : child;
 }
